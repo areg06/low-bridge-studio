@@ -1,35 +1,36 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T15:46:17Z",
+  "heartbeatAt": "2026-12-11T15:49:22Z",
   "state": "running",
-  "phase": "Director's mobile request",
+  "phase": "First-player UX examination",
   "stopReason": null,
   "lastActivityAt": "2026-12-11T15:46:15Z",
   "current": [
     {
       "id": "",
-      "title": "Director's mobile request",
+      "title": "First-player UX examination",
       "role": "Production",
       "status": "in_progress",
-      "updatedAt": "2026-12-11T15:46:12Z"
+      "updatedAt": "2026-12-11T15:46:12Z",
+      "githubIssue": 1
     },
     {
       "id": "",
-      "title": "Recovery and saved progress",
+      "title": "Undo Receipt",
       "role": "Playtest and QA",
       "status": "in_progress",
       "updatedAt": "2026-12-11T15:42:31Z"
     },
     {
       "id": "",
-      "title": "Harbor puzzles and level progression",
+      "title": "First-player UX examination",
       "role": "Mobile UX",
       "status": "in_review",
       "updatedAt": "2026-12-11T15:41:31Z"
     },
     {
       "id": "",
-      "title": "Native iPhone build",
+      "title": "Channel Load Check",
       "role": "Native engineering",
       "status": "in_progress",
       "updatedAt": "2026-12-11T15:38:33Z"
@@ -38,14 +39,15 @@
   "completed": [
     {
       "id": "",
-      "title": "Director's mobile request",
+      "title": "Director’s mobile request",
       "role": "Production",
       "status": "done",
-      "updatedAt": "2026-12-11T15:46:15Z"
+      "updatedAt": "2026-12-11T15:46:15Z",
+      "githubIssue": 2
     },
     {
       "id": "",
-      "title": "Native mobile production",
+      "title": "Readable Ferry Load",
       "role": "Mobile interface",
       "status": "done",
       "updatedAt": "2026-12-11T15:37:33Z"
@@ -59,7 +61,7 @@
     },
     {
       "id": "",
-      "title": "Recovery and saved progress",
+      "title": "Undo Receipt",
       "role": "Native engineering",
       "status": "done",
       "updatedAt": "2026-12-11T15:31:00Z"
@@ -80,7 +82,7 @@
     },
     {
       "id": "",
-      "title": "Native mobile production",
+      "title": "Channel Load Check",
       "role": "Gameplay engineering",
       "status": "done",
       "updatedAt": "2026-12-11T15:26:19Z"

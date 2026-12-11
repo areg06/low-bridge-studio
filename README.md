@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> Director's mobile request
+> First-player UX examination
 >
-> Last check-in **11 Dec 2026, 19:46 Yerevan**.
-> Next check-in due by **11 Dec 2026, 20:01 Yerevan**.
+> Last check-in **11 Dec 2026, 19:49 Yerevan**.
+> Next check-in due by **11 Dec 2026, 20:04 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -20,32 +20,32 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 **4** active · **0** queued · **19** completed
 
-- **Director's mobile request**  
+- **[First-player UX examination](https://github.com/areg06/low-bridge-studio/issues/1)**  
   Production · In progress · 11 Dec 2026, 19:46 Yerevan
-- **Recovery and saved progress**  
+- **Undo Receipt**  
   Playtest and QA · In progress · 11 Dec 2026, 19:42 Yerevan
-- **Harbor puzzles and level progression**  
+- **First-player UX examination**  
   Mobile UX · In review · 11 Dec 2026, 19:41 Yerevan
-- **Native iPhone build**  
+- **Channel Load Check**  
   Native engineering · In progress · 11 Dec 2026, 19:38 Yerevan
 
 ## Recently completed
 
 Latest recorded activity **11 Dec 2026, 19:46 Yerevan**.
 
-- **Director's mobile request**  
+- **[Director’s mobile request](https://github.com/areg06/low-bridge-studio/issues/2)**  
   Production · Done · 11 Dec 2026, 19:46 Yerevan
-- **Native mobile production**  
+- **Readable Ferry Load**  
   Mobile interface · Done · 11 Dec 2026, 19:37 Yerevan
 - **Native mobile production**  
   Game design · Done · 11 Dec 2026, 19:33 Yerevan
-- **Recovery and saved progress**  
+- **Undo Receipt**  
   Native engineering · Done · 11 Dec 2026, 19:31 Yerevan
 - **Boarding and passenger feedback**  
   Mobile interface · Done · 11 Dec 2026, 19:29 Yerevan
 - **Native mobile production**  
   Game design · Done · 11 Dec 2026, 19:26 Yerevan
-- **Native mobile production**  
+- **Channel Load Check**  
   Gameplay engineering · Done · 11 Dec 2026, 19:26 Yerevan
 - **Native mobile production**  
   Game design · Done · 11 Dec 2026, 19:17 Yerevan
