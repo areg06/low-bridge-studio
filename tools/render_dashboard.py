@@ -81,7 +81,7 @@ def dashboard(data, now, has_report=False):
     else:
         kind, headline = "NOTE", "Studio state is unknown"
         explanation = clean(data.get("phase"), "The studio could not confirm its working state.")
-    lines = ["# Low Bridge studio", "", f"> [!{kind}]", f"> **{headline}**  ", f"> {explanation}"]
+    lines = ["# Low Bridge studio", "", f"> [!{kind}]", f"> **{headline}**", ">", f"> {explanation}"]
     if heartbeat:
         lines += [">", f"> Last check-in **{local_time(heartbeat)}**."]
         if state != "stopped" and due:

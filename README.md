@@ -1,7 +1,8 @@
 # Low Bridge studio
 
 > [!NOTE]
-> **Awaiting a reliable check-in**  
+> **Awaiting a reliable check-in**
+>
 > The studio has not reported a usable heartbeat yet.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
