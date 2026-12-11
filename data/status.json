@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T16:12:03Z",
+  "heartbeatAt": "2026-12-11T16:13:26Z",
   "state": "running",
-  "phase": "Undo Receipt",
+  "phase": "Channel Load Check",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T16:11:36Z",
+  "lastActivityAt": "2026-12-11T16:12:38Z",
   "current": [
     {
       "id": "",
@@ -31,15 +31,15 @@
       "id": "",
       "title": "Channel Load Check",
       "role": "Native engineering",
-      "status": "in_review",
-      "updatedAt": "2026-12-11T16:10:07Z"
+      "status": "todo",
+      "updatedAt": "2026-12-11T16:12:38Z"
     },
     {
       "id": "",
       "title": "First-player UX examination",
       "role": "Production",
       "status": "blocked",
-      "updatedAt": "2026-12-11T16:10:38Z",
+      "updatedAt": "2026-12-11T16:12:38Z",
       "githubIssue": 1
     },
     {
@@ -124,8 +124,8 @@
     }
   ],
   "counts": {
-    "active": 4,
-    "queued": 4,
+    "active": 3,
+    "queued": 5,
     "completed": 21
   },
   "staleAfterSeconds": 900
