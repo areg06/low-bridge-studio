@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T17:42:47Z",
+  "heartbeatAt": "2026-12-11T17:44:28Z",
   "state": "running",
   "phase": "Channel Load Check",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T17:42:43Z",
+  "lastActivityAt": "2026-12-11T17:43:36Z",
   "current": [
     {
       "id": "",
@@ -23,16 +23,16 @@
     {
       "id": "",
       "title": "Readable text after returning to the game",
-      "role": "Production",
+      "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-11T17:42:43Z"
+      "updatedAt": "2026-12-11T17:43:36Z"
     },
     {
       "id": "",
       "title": "Readable text after returning to the game",
-      "role": "Native engineering",
+      "role": "Production",
       "status": "blocked",
-      "updatedAt": "2026-12-11T17:41:32Z"
+      "updatedAt": "2026-12-11T17:42:43Z"
     },
     {
       "id": "",

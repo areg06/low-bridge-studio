@@ -5,8 +5,8 @@
 >
 > Channel Load Check
 >
-> Last check-in **11 Dec 2026, 21:42 Yerevan**.
-> Next check-in due by **11 Dec 2026, 21:57 Yerevan**.
+> Last check-in **11 Dec 2026, 21:44 Yerevan**.
+> Next check-in due by **11 Dec 2026, 21:59 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -25,9 +25,9 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 - **Channel Load Check**  
   Native engineering · In progress · 11 Dec 2026, 21:27 Yerevan
 - **Readable text after returning to the game**  
-  Production · Blocked · 11 Dec 2026, 21:42 Yerevan
+  Native engineering · Blocked · 11 Dec 2026, 21:43 Yerevan
 - **Readable text after returning to the game**  
-  Native engineering · Blocked · 11 Dec 2026, 21:41 Yerevan
+  Production · Blocked · 11 Dec 2026, 21:42 Yerevan
 - **Undo Receipt**  
   Playtest and QA · Blocked · 11 Dec 2026, 21:41 Yerevan
 - **[First-player UX fix plan](https://github.com/areg06/low-bridge-studio/issues/1)**  
@@ -35,7 +35,7 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Recently completed
 
-Latest recorded activity **11 Dec 2026, 21:42 Yerevan**.
+Latest recorded activity **11 Dec 2026, 21:43 Yerevan**.
 
 - **Replay and saved progress**  
   Game research · Done · 11 Dec 2026, 20:22 Yerevan
