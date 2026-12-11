@@ -1,18 +1,11 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T20:47:27Z",
+  "heartbeatAt": "2026-12-11T20:50:12Z",
   "state": "running",
   "phase": "New features are on hold for a release repair and independent iPhone QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T20:46:16Z",
+  "lastActivityAt": "2026-12-11T20:49:56Z",
   "current": [
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Mobile UX",
-      "status": "in_progress",
-      "updatedAt": "2026-12-11T20:46:16Z"
-    },
     {
       "id": "",
       "title": "Native mobile production",
@@ -26,6 +19,13 @@
       "role": "Native engineering",
       "status": "in_progress",
       "updatedAt": "2026-12-11T20:23:24Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Mobile UX",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T20:49:56Z"
     },
     {
       "id": "",
@@ -123,8 +123,8 @@
     }
   ],
   "counts": {
-    "active": 3,
-    "queued": 11,
+    "active": 2,
+    "queued": 12,
     "completed": 25
   },
   "staleAfterSeconds": 900
