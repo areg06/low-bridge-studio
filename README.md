@@ -5,8 +5,8 @@
 >
 > First-player UX fix plan · New features are on hold for release QA
 >
-> Last check-in **12 Dec 2026, 01:14 Yerevan**.
-> Next check-in due by **12 Dec 2026, 01:29 Yerevan**.
+> Last check-in **12 Dec 2026, 01:15 Yerevan**.
+> Next check-in due by **12 Dec 2026, 01:30 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -22,14 +22,14 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 - **[First-player UX fix plan](https://github.com/areg06/low-bridge-studio/issues/1)**  
   Production · Working · 12 Dec 2026, 01:11 Yerevan
-- **Native iPhone build**  
-  Native engineering · Working · 12 Dec 2026, 01:10 Yerevan
+- **Touch controls and accessibility**  
+  Mobile interface · Working · 12 Dec 2026, 01:11 Yerevan
 - **Readable text after returning to the game**  
-  Playtest and QA · Todo · 12 Dec 2026, 01:13 Yerevan
+  Playtest and QA · Todo · 12 Dec 2026, 01:14 Yerevan
 - **Readable text after returning to the game**  
   Production · In review · 12 Dec 2026, 01:13 Yerevan
-- **Touch controls and accessibility**  
-  Mobile interface · Awaiting worker · 12 Dec 2026, 01:11 Yerevan
+- **Native iPhone build**  
+  Native engineering · Blocked · 12 Dec 2026, 01:15 Yerevan
 - **Undo Receipt**  
   Playtest and QA · Blocked · 12 Dec 2026, 01:12 Yerevan
 - **Native mobile production**  
@@ -39,7 +39,7 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 01:13 Yerevan**.
+Latest recorded activity **12 Dec 2026, 01:15 Yerevan**.
 
 - **Bus Jam iPhone interface walkthrough**  
   Mobile UX · Done · 12 Dec 2026, 01:07 Yerevan

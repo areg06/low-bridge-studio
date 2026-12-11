@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T21:14:19Z",
+  "heartbeatAt": "2026-12-11T21:15:30Z",
   "state": "running",
   "phase": "First-player UX fix plan · New features are on hold for release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T21:13:11Z",
+  "lastActivityAt": "2026-12-11T21:15:22Z",
   "current": [
     {
       "id": "",
@@ -16,17 +16,17 @@
     },
     {
       "id": "",
-      "title": "Native iPhone build",
-      "role": "Native engineering",
+      "title": "Touch controls and accessibility",
+      "role": "Mobile interface",
       "status": "working",
-      "updatedAt": "2026-12-11T21:10:04Z"
+      "updatedAt": "2026-12-11T21:11:37Z"
     },
     {
       "id": "",
       "title": "Readable text after returning to the game",
       "role": "Playtest and QA",
       "status": "todo",
-      "updatedAt": "2026-12-11T21:13:11Z"
+      "updatedAt": "2026-12-11T21:14:53Z"
     },
     {
       "id": "",
@@ -37,10 +37,10 @@
     },
     {
       "id": "",
-      "title": "Touch controls and accessibility",
-      "role": "Mobile interface",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-11T21:11:37Z"
+      "title": "Native iPhone build",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T21:15:22Z"
     },
     {
       "id": "",
@@ -125,7 +125,7 @@
   "counts": {
     "active": 2,
     "queued": 1,
-    "blocked": 8,
+    "blocked": 9,
     "completed": 27
   },
   "staleAfterSeconds": 900
