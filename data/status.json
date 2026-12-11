@@ -1,132 +1,16 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T16:07:10Z",
-  "state": "running",
-  "phase": "First-player UX examination",
+  "heartbeatAt": "2026-12-11T16:09:17Z",
+  "state": "unknown",
+  "phase": "Studio connection unavailable",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T16:07:05Z",
-  "current": [
-    {
-      "id": "",
-      "title": "Channel Load Check",
-      "role": "Native engineering",
-      "status": "in_review",
-      "updatedAt": "2026-12-11T16:07:05Z"
-    },
-    {
-      "id": "",
-      "title": "First-player UX examination",
-      "role": "Mobile UX",
-      "status": "in_review",
-      "updatedAt": "2026-12-11T16:06:20Z"
-    },
-    {
-      "id": "",
-      "title": "Harbor puzzles and level progression",
-      "role": "Mobile interface",
-      "status": "in_progress",
-      "updatedAt": "2026-12-11T16:02:55Z"
-    },
-    {
-      "id": "",
-      "title": "Harbor puzzles and level progression",
-      "role": "Game research",
-      "status": "in_progress",
-      "updatedAt": "2026-12-11T16:02:35Z"
-    },
-    {
-      "id": "",
-      "title": "First-player UX examination",
-      "role": "Production",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T16:05:42Z",
-      "githubIssue": 1
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Production",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T16:03:20Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Production",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T16:03:11Z"
-    },
-    {
-      "id": "",
-      "title": "First-player experience",
-      "role": "Mobile UX",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T16:02:52Z"
-    }
-  ],
-  "completed": [
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Game design",
-      "status": "done",
-      "updatedAt": "2026-12-11T15:53:34Z"
-    },
-    {
-      "id": "",
-      "title": "Director’s mobile request",
-      "role": "Production",
-      "status": "done",
-      "updatedAt": "2026-12-11T15:46:15Z",
-      "githubIssue": 2
-    },
-    {
-      "id": "",
-      "title": "Readable Ferry Load",
-      "role": "Mobile interface",
-      "status": "done",
-      "updatedAt": "2026-12-11T15:37:33Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Game design",
-      "status": "done",
-      "updatedAt": "2026-12-11T15:33:17Z"
-    },
-    {
-      "id": "",
-      "title": "Undo Receipt",
-      "role": "Native engineering",
-      "status": "done",
-      "updatedAt": "2026-12-11T15:31:00Z"
-    },
-    {
-      "id": "",
-      "title": "Boarding and passenger feedback",
-      "role": "Mobile interface",
-      "status": "done",
-      "updatedAt": "2026-12-11T15:29:03Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Game design",
-      "status": "done",
-      "updatedAt": "2026-12-11T15:26:27Z"
-    },
-    {
-      "id": "",
-      "title": "Channel Load Check",
-      "role": "Gameplay engineering",
-      "status": "done",
-      "updatedAt": "2026-12-11T15:26:19Z"
-    }
-  ],
+  "lastActivityAt": null,
+  "current": [],
+  "completed": [],
   "counts": {
-    "active": 4,
-    "queued": 5,
-    "completed": 20
+    "active": 0,
+    "queued": 0,
+    "completed": 0
   },
   "staleAfterSeconds": 900
 }
