@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T16:14:49Z",
+  "heartbeatAt": "2026-12-11T16:16:20Z",
   "state": "running",
-  "phase": "First-player UX examination",
+  "phase": "Channel Load Check",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T16:14:33Z",
+  "lastActivityAt": "2026-12-11T16:15:47Z",
   "current": [
     {
       "id": "",
@@ -15,32 +15,32 @@
     },
     {
       "id": "",
-      "title": "Harbor puzzles and level progression",
+      "title": "Safe Harbor Browsing",
       "role": "Mobile interface",
       "status": "in_progress",
       "updatedAt": "2026-12-11T16:10:09Z"
     },
     {
       "id": "",
-      "title": "Harbor puzzles and level progression",
+      "title": "Replay and saved progress",
       "role": "Game research",
       "status": "in_progress",
       "updatedAt": "2026-12-11T16:10:09Z"
     },
     {
       "id": "",
-      "title": "First-player UX examination",
+      "title": "Channel Load Check",
+      "role": "Native engineering",
+      "status": "todo",
+      "updatedAt": "2026-12-11T16:15:47Z"
+    },
+    {
+      "id": "",
+      "title": "First-player UX fix plan",
       "role": "Production",
       "status": "todo",
       "updatedAt": "2026-12-11T16:14:33Z",
       "githubIssue": 1
-    },
-    {
-      "id": "",
-      "title": "Channel Load Check",
-      "role": "Native engineering",
-      "status": "todo",
-      "updatedAt": "2026-12-11T16:12:38Z"
     },
     {
       "id": "",
