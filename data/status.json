@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T17:48:01Z",
+  "heartbeatAt": "2026-12-11T18:12:34Z",
   "state": "running",
   "phase": "Channel Load Check",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T17:47:34Z",
+  "lastActivityAt": "2026-12-11T18:12:21Z",
   "current": [
     {
       "id": "",
@@ -17,22 +17,22 @@
       "id": "",
       "title": "Channel Load Check",
       "role": "Native engineering",
-      "status": "in_progress",
-      "updatedAt": "2026-12-11T17:27:05Z"
-    },
-    {
-      "id": "",
-      "title": "Readable text after returning to the game",
-      "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-11T17:47:34Z"
+      "updatedAt": "2026-12-11T18:12:21Z"
     },
     {
       "id": "",
       "title": "Undo Receipt",
       "role": "Playtest and QA",
       "status": "blocked",
-      "updatedAt": "2026-12-11T17:45:32Z"
+      "updatedAt": "2026-12-11T18:06:06Z"
+    },
+    {
+      "id": "",
+      "title": "Readable text after returning to the game",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T18:06:05Z"
     },
     {
       "id": "",
@@ -110,8 +110,8 @@
     }
   ],
   "counts": {
-    "active": 2,
-    "queued": 4,
+    "active": 1,
+    "queued": 5,
     "completed": 24
   },
   "staleAfterSeconds": 900
