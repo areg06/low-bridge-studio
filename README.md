@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> Readable text after returning to the game · New features are on hold for release QA
+> Native iPhone build · New features are on hold for release QA
 >
-> Last check-in **12 Dec 2026, 01:09 Yerevan**.
-> Next check-in due by **12 Dec 2026, 01:24 Yerevan**.
+> Last check-in **12 Dec 2026, 01:10 Yerevan**.
+> Next check-in due by **12 Dec 2026, 01:25 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,28 +18,28 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**2** active · **2** queued · **27** completed
+**1** active · **3** queued · **27** completed
 
-- **Readable text after returning to the game**  
-  Production · Working · 12 Dec 2026, 01:09 Yerevan
 - **Native iPhone build**  
-  Native engineering · Working · 12 Dec 2026, 01:04 Yerevan
+  Native engineering · Working · 12 Dec 2026, 01:10 Yerevan
 - **Readable text after returning to the game**  
-  Native engineering · Todo · 12 Dec 2026, 01:09 Yerevan
+  Playtest and QA · Todo · 12 Dec 2026, 01:10 Yerevan
+- **Readable text after returning to the game**  
+  Native engineering · Todo · 12 Dec 2026, 01:10 Yerevan
 - **Touch controls and accessibility**  
   Mobile interface · Backlog · 12 Dec 2026, 01:07 Yerevan
+- **Readable Ferry Load**  
+  Native engineering · Blocked · 12 Dec 2026, 01:10 Yerevan
+- **Channel Load Check**  
+  Native engineering · Blocked · 12 Dec 2026, 01:10 Yerevan
+- **Safe Harbor Browsing**  
+  Native engineering · Blocked · 12 Dec 2026, 01:10 Yerevan
 - **Native mobile production**  
   Game design · Blocked · 12 Dec 2026, 00:56 Yerevan
-- **Native mobile production**  
-  Mobile interface · Blocked · 12 Dec 2026, 00:56 Yerevan
-- **Channel Load Check**  
-  Native engineering · Blocked · 12 Dec 2026, 00:55 Yerevan
-- **Readable Ferry Load**  
-  Native engineering · Blocked · 12 Dec 2026, 00:55 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 01:09 Yerevan**.
+Latest recorded activity **12 Dec 2026, 01:10 Yerevan**.
 
 - **Bus Jam iPhone interface walkthrough**  
   Mobile UX · Done · 12 Dec 2026, 01:07 Yerevan
