@@ -1,17 +1,24 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T16:05:45Z",
+  "heartbeatAt": "2026-12-11T16:07:10Z",
   "state": "running",
   "phase": "First-player UX examination",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T16:05:42Z",
+  "lastActivityAt": "2026-12-11T16:07:05Z",
   "current": [
+    {
+      "id": "",
+      "title": "Channel Load Check",
+      "role": "Native engineering",
+      "status": "in_review",
+      "updatedAt": "2026-12-11T16:07:05Z"
+    },
     {
       "id": "",
       "title": "First-player UX examination",
       "role": "Mobile UX",
-      "status": "in_progress",
-      "updatedAt": "2026-12-11T16:04:32Z"
+      "status": "in_review",
+      "updatedAt": "2026-12-11T16:06:20Z"
     },
     {
       "id": "",
@@ -26,13 +33,6 @@
       "role": "Game research",
       "status": "in_progress",
       "updatedAt": "2026-12-11T16:02:35Z"
-    },
-    {
-      "id": "",
-      "title": "Channel Load Check",
-      "role": "Native engineering",
-      "status": "in_review",
-      "updatedAt": "2026-12-11T15:57:06Z"
     },
     {
       "id": "",

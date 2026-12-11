@@ -5,8 +5,8 @@
 >
 > First-player UX examination
 >
-> Last check-in **11 Dec 2026, 20:05 Yerevan**.
-> Next check-in due by **11 Dec 2026, 20:20 Yerevan**.
+> Last check-in **11 Dec 2026, 20:07 Yerevan**.
+> Next check-in due by **11 Dec 2026, 20:22 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -20,14 +20,14 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 **4** active · **5** queued · **20** completed
 
+- **Channel Load Check**  
+  Native engineering · In review · 11 Dec 2026, 20:07 Yerevan
 - **First-player UX examination**  
-  Mobile UX · In progress · 11 Dec 2026, 20:04 Yerevan
+  Mobile UX · In review · 11 Dec 2026, 20:06 Yerevan
 - **Harbor puzzles and level progression**  
   Mobile interface · In progress · 11 Dec 2026, 20:02 Yerevan
 - **Harbor puzzles and level progression**  
   Game research · In progress · 11 Dec 2026, 20:02 Yerevan
-- **Channel Load Check**  
-  Native engineering · In review · 11 Dec 2026, 19:57 Yerevan
 - **[First-player UX examination](https://github.com/areg06/low-bridge-studio/issues/1)**  
   Production · Blocked · 11 Dec 2026, 20:05 Yerevan
 - **Native mobile production**  
@@ -39,7 +39,7 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Recently completed
 
-Latest recorded activity **11 Dec 2026, 20:05 Yerevan**.
+Latest recorded activity **11 Dec 2026, 20:07 Yerevan**.
 
 - **Native mobile production**  
   Game design · Done · 11 Dec 2026, 19:53 Yerevan
