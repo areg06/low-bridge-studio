@@ -1,11 +1,32 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T18:17:35Z",
+  "heartbeatAt": "2026-12-11T18:19:01Z",
   "state": "running",
-  "phase": "Channel Load Check",
+  "phase": "Native mobile production",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T18:17:05Z",
+  "lastActivityAt": "2026-12-11T18:17:37Z",
   "current": [
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Game design",
+      "status": "in_progress",
+      "updatedAt": "2026-12-11T18:17:37Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "in_progress",
+      "updatedAt": "2026-12-11T18:17:36Z"
+    },
+    {
+      "id": "",
+      "title": "Readable Ferry Load",
+      "role": "Native engineering",
+      "status": "in_progress",
+      "updatedAt": "2026-12-11T18:17:36Z"
+    },
     {
       "id": "",
       "title": "Channel Load Check",
@@ -40,14 +61,6 @@
       "role": "Production",
       "status": "blocked",
       "updatedAt": "2026-12-11T17:42:43Z"
-    },
-    {
-      "id": "",
-      "title": "First-player UX fix plan",
-      "role": "Production",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T16:23:53Z",
-      "githubIssue": 1
     }
   ],
   "completed": [
@@ -110,7 +123,7 @@
     }
   ],
   "counts": {
-    "active": 1,
+    "active": 4,
     "queued": 5,
     "completed": 24
   },
