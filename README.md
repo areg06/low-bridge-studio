@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> Channel Load Check
+> Building the native iPhone app
 >
-> Last check-in **11 Dec 2026, 20:34 Yerevan**.
-> Next check-in due by **11 Dec 2026, 20:49 Yerevan**.
+> Last check-in **11 Dec 2026, 20:35 Yerevan**.
+> Next check-in due by **11 Dec 2026, 20:50 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,12 +18,12 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**1** active · **4** queued · **24** completed
+**2** active · **3** queued · **24** completed
 
+- **Channel Load Check**  
+  Native engineering · In review · 11 Dec 2026, 20:34 Yerevan
 - **Undo Receipt**  
   Playtest and QA · In progress · 11 Dec 2026, 20:28 Yerevan
-- **Channel Load Check**  
-  Native engineering · Todo · 11 Dec 2026, 20:34 Yerevan
 - **[First-player UX fix plan](https://github.com/areg06/low-bridge-studio/issues/1)**  
   Production · Blocked · 11 Dec 2026, 20:23 Yerevan
 - **Readable text after returning to the game**  
