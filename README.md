@@ -5,8 +5,8 @@
 >
 > Readable text after returning to the game · New features are on hold for release QA
 >
-> Last check-in **12 Dec 2026, 01:05 Yerevan**.
-> Next check-in due by **12 Dec 2026, 01:20 Yerevan**.
+> Last check-in **12 Dec 2026, 01:06 Yerevan**.
+> Next check-in due by **12 Dec 2026, 01:21 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,16 +18,16 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**2** active · **1** queued · **26** completed
+**3** active · **1** queued · **26** completed
 
 - **Readable text after returning to the game**  
-  Production · Working · 12 Dec 2026, 01:05 Yerevan
+  Production · Working · 12 Dec 2026, 01:06 Yerevan
+- **Bus Jam iPhone interface walkthrough**  
+  Mobile UX · Working · 12 Dec 2026, 01:05 Yerevan
 - **Native iPhone build**  
   Native engineering · Working · 12 Dec 2026, 01:04 Yerevan
 - **Readable text after returning to the game**  
   Native engineering · Todo · 12 Dec 2026, 01:05 Yerevan
-- **Bus Jam iPhone interface walkthrough**  
-  Mobile UX · Awaiting worker · 12 Dec 2026, 01:05 Yerevan
 - **Native mobile production**  
   Game design · Blocked · 12 Dec 2026, 00:56 Yerevan
 - **Native mobile production**  
@@ -39,7 +39,7 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 01:05 Yerevan**.
+Latest recorded activity **12 Dec 2026, 01:06 Yerevan**.
 
 - **Bus Jam iPhone interface research**  
   Game research · Done · 12 Dec 2026, 01:02 Yerevan
