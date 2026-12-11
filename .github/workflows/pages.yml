@@ -31,7 +31,9 @@ jobs:
           cp index.html styles.css app.js build/
           cp -R fonts build/fonts
           if [ -f data/status.json ]; then cp data/status.json build/data/; fi
+          printf '%s\n' '{"playerReport":false}' > build/data/availability.json
           if [ -f reports/first-player-journey.html ]; then
+            printf '%s\n' '{"playerReport":true}' > build/data/availability.json
             mkdir -p build/reports
             cp reports/first-player-journey.html build/reports/
             if [ -d reports/media ]; then cp -R reports/media build/reports/media; fi

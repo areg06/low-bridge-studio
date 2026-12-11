@@ -119,6 +119,10 @@ async function checkReport() {
   if (reportAvailable || Date.now()-lastReportProbe < 300000) return;
   lastReportProbe = Date.now();
   try {
+    const manifest = new URL("data/availability.json", document.baseURI);
+    manifest.searchParams.set("v", String(Math.floor(Date.now()/300000)));
+    const availability = await fetch(manifest, {cache:"no-store",signal:AbortSignal.timeout(8000)});
+    if (!availability.ok || !(await availability.json()).playerReport) return;
     const response = await fetch(publicReport, {method:"HEAD",cache:"no-store",signal:AbortSignal.timeout(8000)});
     reportAvailable = response.ok && (response.headers.get("content-type") || "").includes("text/html");
     if (reportAvailable) $("report").hidden = false;

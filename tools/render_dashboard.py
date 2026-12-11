@@ -104,7 +104,7 @@ def dashboard(data, now, has_report=False):
         lines += [f"Latest recorded activity **{local_time(activity)}**.", ""]
     lines += task_lines(data.get("completed"), True)
     if has_report:
-        lines += ["", "## Playtesting", "", "[Read the first-player journey and its iPhone evidence](reports/first-player-journey.html)"]
+        lines += ["", "## Playtesting", "", "[Read the first-player journey and its iPhone evidence](https://areg06.github.io/low-bridge-studio/reports/first-player-journey.html)"]
     lines += ["", "---", "", "The Mac updates this page as work changes. GitHub checks for missed updates independently. Refresh to see the latest report.", ""]
     return "\n".join(lines)
 
