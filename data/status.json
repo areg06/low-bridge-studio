@@ -1,11 +1,25 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T15:50:50Z",
+  "heartbeatAt": "2026-12-11T15:52:25Z",
   "state": "running",
-  "phase": "First-player UX examination",
+  "phase": "Harbor puzzles and level progression",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T15:50:37Z",
+  "lastActivityAt": "2026-12-11T15:51:17Z",
   "current": [
+    {
+      "id": "",
+      "title": "Harbor puzzles and level progression",
+      "role": "Mobile interface",
+      "status": "in_progress",
+      "updatedAt": "2026-12-11T15:51:17Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Game design",
+      "status": "in_progress",
+      "updatedAt": "2026-12-11T15:51:17Z"
+    },
     {
       "id": "",
       "title": "First-player UX examination",
@@ -96,7 +110,7 @@
     }
   ],
   "counts": {
-    "active": 3,
+    "active": 5,
     "queued": 1,
     "completed": 19
   },
