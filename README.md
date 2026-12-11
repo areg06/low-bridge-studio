@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> Touch controls and accessibility · New features are on hold for release QA
+> Readable text after returning to the game · New features are on hold for release QA
 >
-> Last check-in **12 Dec 2026, 01:20 Yerevan**.
-> Next check-in due by **12 Dec 2026, 01:35 Yerevan**.
+> Last check-in **12 Dec 2026, 03:25 Yerevan**.
+> Next check-in due by **12 Dec 2026, 03:40 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -20,26 +20,26 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 **1** active · **1** queued · **28** completed
 
-- **Touch controls and accessibility**  
-  Mobile interface · Working · 12 Dec 2026, 01:15 Yerevan
 - **Readable text after returning to the game**  
-  Playtest and QA · Todo · 12 Dec 2026, 01:16 Yerevan
+  Playtest and QA · Working · 12 Dec 2026, 02:59 Yerevan
+- **Touch controls and accessibility**  
+  Mobile interface · Todo · 12 Dec 2026, 02:13 Yerevan
 - **Undo Receipt**  
-  Playtest and QA · Blocked · 12 Dec 2026, 01:20 Yerevan
-- **[First-player UX fix plan](https://github.com/areg06/low-bridge-studio/issues/1)**  
-  Production · Blocked · 12 Dec 2026, 01:17 Yerevan
-- **Native iPhone build**  
-  Native engineering · Blocked · 12 Dec 2026, 01:15 Yerevan
-- **Native mobile production**  
-  Mobile interface · Blocked · 12 Dec 2026, 01:11 Yerevan
+  Playtest and QA · Blocked · 12 Dec 2026, 03:25 Yerevan
 - **Readable Ferry Load**  
-  Native engineering · Blocked · 12 Dec 2026, 01:10 Yerevan
+  Native engineering · Blocked · 12 Dec 2026, 03:15 Yerevan
 - **Channel Load Check**  
-  Native engineering · Blocked · 12 Dec 2026, 01:10 Yerevan
+  Native engineering · Blocked · 12 Dec 2026, 03:15 Yerevan
+- **Safe Harbor Browsing**  
+  Native engineering · Blocked · 12 Dec 2026, 03:15 Yerevan
+- **Channel Load Check**  
+  Playtest and QA · Blocked · 12 Dec 2026, 03:15 Yerevan
+- **Native mobile production**  
+  Mobile interface · Blocked · 12 Dec 2026, 03:15 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 01:20 Yerevan**.
+Latest recorded activity **12 Dec 2026, 03:25 Yerevan**.
 
 - **Readable text after returning to the game**  
   Production · Done · 12 Dec 2026, 01:16 Yerevan
