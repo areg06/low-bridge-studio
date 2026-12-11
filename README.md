@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> Channel Load Check
+> First-player UX fix plan
 >
-> Last check-in **11 Dec 2026, 20:20 Yerevan**.
-> Next check-in due by **11 Dec 2026, 20:35 Yerevan**.
+> Last check-in **11 Dec 2026, 20:21 Yerevan**.
+> Next check-in due by **11 Dec 2026, 20:36 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -26,23 +26,23 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
   Mobile interface · In progress · 11 Dec 2026, 20:10 Yerevan
 - **Replay and saved progress**  
   Game research · In progress · 11 Dec 2026, 20:10 Yerevan
+- **[First-player UX fix plan](https://github.com/areg06/low-bridge-studio/issues/1)**  
+  Production · Blocked · 11 Dec 2026, 20:21 Yerevan
+- **Readable text after returning to the game**  
+  Production · Blocked · 11 Dec 2026, 20:20 Yerevan
 - **Readable text after returning to the game**  
   Native engineering · Todo · 11 Dec 2026, 20:19 Yerevan
 - **Channel Load Check**  
   Native engineering · Todo · 11 Dec 2026, 20:15 Yerevan
-- **[First-player UX fix plan](https://github.com/areg06/low-bridge-studio/issues/1)**  
-  Production · Todo · 11 Dec 2026, 20:14 Yerevan
-- **Native mobile production**  
-  Production · Blocked · 11 Dec 2026, 20:03 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **11 Dec 2026, 20:19 Yerevan**.
+Latest recorded activity **11 Dec 2026, 20:21 Yerevan**.
 
+- **First-player UX examination**  
+  Mobile UX · Done · 11 Dec 2026, 20:20 Yerevan
 - **Readable text after returning to the game**  
   Production · Done · 11 Dec 2026, 20:19 Yerevan
-- **First-player UX examination**  
-  Mobile UX · Done · 11 Dec 2026, 20:11 Yerevan
 - **Native mobile production**  
   Game design · Done · 11 Dec 2026, 19:53 Yerevan
 - **[Director’s mobile request](https://github.com/areg06/low-bridge-studio/issues/2)**  

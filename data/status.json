@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T16:20:24Z",
+  "heartbeatAt": "2026-12-11T16:21:46Z",
   "state": "running",
-  "phase": "Channel Load Check",
+  "phase": "First-player UX fix plan",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T16:19:48Z",
+  "lastActivityAt": "2026-12-11T16:21:18Z",
   "current": [
     {
       "id": "",
@@ -29,6 +29,21 @@
     },
     {
       "id": "",
+      "title": "First-player UX fix plan",
+      "role": "Production",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T16:21:18Z",
+      "githubIssue": 1
+    },
+    {
+      "id": "",
+      "title": "Readable text after returning to the game",
+      "role": "Production",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T16:20:44Z"
+    },
+    {
+      "id": "",
       "title": "Readable text after returning to the game",
       "role": "Native engineering",
       "status": "todo",
@@ -40,37 +55,22 @@
       "role": "Native engineering",
       "status": "todo",
       "updatedAt": "2026-12-11T16:15:47Z"
-    },
-    {
-      "id": "",
-      "title": "First-player UX fix plan",
-      "role": "Production",
-      "status": "todo",
-      "updatedAt": "2026-12-11T16:14:33Z",
-      "githubIssue": 1
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Production",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T16:03:20Z"
     }
   ],
   "completed": [
+    {
+      "id": "",
+      "title": "First-player UX examination",
+      "role": "Mobile UX",
+      "status": "done",
+      "updatedAt": "2026-12-11T16:20:55Z"
+    },
     {
       "id": "",
       "title": "Readable text after returning to the game",
       "role": "Production",
       "status": "done",
       "updatedAt": "2026-12-11T16:19:07Z"
-    },
-    {
-      "id": "",
-      "title": "First-player UX examination",
-      "role": "Mobile UX",
-      "status": "done",
-      "updatedAt": "2026-12-11T16:11:36Z"
     },
     {
       "id": "",
