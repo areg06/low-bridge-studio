@@ -1,11 +1,18 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T20:52:45Z",
-  "state": "unknown",
-  "phase": "Worker activity unavailable",
+  "heartbeatAt": "2026-12-11T20:54:26Z",
+  "state": "running",
+  "phase": "New features are on hold for a release repair and independent iPhone QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T20:49:56Z",
+  "lastActivityAt": "2026-12-11T20:53:47Z",
   "current": [
+    {
+      "id": "",
+      "title": "Native iPhone build",
+      "role": "Native engineering",
+      "status": "in_progress",
+      "updatedAt": "2026-12-11T20:53:47Z"
+    },
     {
       "id": "",
       "title": "Native mobile production",
@@ -15,10 +22,10 @@
     },
     {
       "id": "",
-      "title": "Native iPhone build",
-      "role": "Native engineering",
-      "status": "in_progress",
-      "updatedAt": "2026-12-11T20:23:24Z"
+      "title": "Channel Load Check",
+      "role": "Playtest and QA",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T20:53:42Z"
     },
     {
       "id": "",
@@ -52,13 +59,6 @@
       "id": "",
       "title": "Undo Receipt",
       "role": "Playtest and QA",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T20:40:12Z"
-    },
-    {
-      "id": "",
-      "title": "Readable text after returning to the game",
-      "role": "Native engineering",
       "status": "blocked",
       "updatedAt": "2026-12-11T20:40:12Z"
     }
