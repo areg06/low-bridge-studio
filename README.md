@@ -5,8 +5,8 @@
 >
 > Native iPhone build
 >
-> Last check-in **12 Dec 2026, 00:23 Yerevan**.
-> Next check-in due by **12 Dec 2026, 00:38 Yerevan**.
+> Last check-in **12 Dec 2026, 00:40 Yerevan**.
+> Next check-in due by **12 Dec 2026, 00:55 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -23,23 +23,23 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 - **Native iPhone build**  
   Native engineering · In progress · 12 Dec 2026, 00:23 Yerevan
 - **Native mobile production**  
-  Mobile interface · Blocked · 12 Dec 2026, 00:21 Yerevan
-- **Native mobile production**  
-  Game design · Blocked · 12 Dec 2026, 00:21 Yerevan
-- **Safe Harbor Browsing**  
-  Native engineering · Blocked · 12 Dec 2026, 00:21 Yerevan
+  Mobile interface · Blocked · 12 Dec 2026, 00:40 Yerevan
+- **Readable Ferry Load**  
+  Native engineering · Blocked · 12 Dec 2026, 00:40 Yerevan
 - **Channel Load Check**  
-  Playtest and QA · Blocked · 12 Dec 2026, 00:21 Yerevan
-- **Readable text after returning to the game**  
-  Native engineering · Blocked · 12 Dec 2026, 00:21 Yerevan
+  Native engineering · Blocked · 12 Dec 2026, 00:40 Yerevan
 - **Undo Receipt**  
-  Playtest and QA · Blocked · 12 Dec 2026, 00:21 Yerevan
-- **Channel Load Check**  
-  Native engineering · Blocked · 12 Dec 2026, 00:21 Yerevan
+  Playtest and QA · Blocked · 12 Dec 2026, 00:40 Yerevan
+- **Readable text after returning to the game**  
+  Native engineering · Blocked · 12 Dec 2026, 00:40 Yerevan
+- **Safe Harbor Browsing**  
+  Native engineering · Blocked · 12 Dec 2026, 00:40 Yerevan
+- **Native mobile production**  
+  Game design · Blocked · 12 Dec 2026, 00:40 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 00:23 Yerevan**.
+Latest recorded activity **12 Dec 2026, 00:40 Yerevan**.
 
 - **Native mobile production**  
   Game design · Done · 11 Dec 2026, 22:19 Yerevan

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T20:23:47Z",
+  "heartbeatAt": "2026-12-11T20:40:21Z",
   "state": "running",
   "phase": "Native iPhone build",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T20:23:24Z",
+  "lastActivityAt": "2026-12-11T20:40:13Z",
   "current": [
     {
       "id": "",
@@ -18,49 +18,49 @@
       "title": "Native mobile production",
       "role": "Mobile interface",
       "status": "blocked",
-      "updatedAt": "2026-12-11T20:21:08Z"
+      "updatedAt": "2026-12-11T20:40:13Z"
     },
     {
       "id": "",
-      "title": "Native mobile production",
-      "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T20:21:08Z"
-    },
-    {
-      "id": "",
-      "title": "Safe Harbor Browsing",
+      "title": "Readable Ferry Load",
       "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-11T20:21:08Z"
+      "updatedAt": "2026-12-11T20:40:13Z"
     },
     {
       "id": "",
       "title": "Channel Load Check",
-      "role": "Playtest and QA",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T20:21:08Z"
-    },
-    {
-      "id": "",
-      "title": "Readable text after returning to the game",
       "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-11T20:21:07Z"
+      "updatedAt": "2026-12-11T20:40:12Z"
     },
     {
       "id": "",
       "title": "Undo Receipt",
       "role": "Playtest and QA",
       "status": "blocked",
-      "updatedAt": "2026-12-11T20:21:07Z"
+      "updatedAt": "2026-12-11T20:40:12Z"
     },
     {
       "id": "",
-      "title": "Channel Load Check",
+      "title": "Readable text after returning to the game",
       "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-11T20:21:07Z"
+      "updatedAt": "2026-12-11T20:40:12Z"
+    },
+    {
+      "id": "",
+      "title": "Safe Harbor Browsing",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T20:40:11Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Game design",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T20:40:11Z"
     }
   ],
   "completed": [
