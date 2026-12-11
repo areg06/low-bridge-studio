@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T16:27:17Z",
+  "heartbeatAt": "2026-12-11T16:28:50Z",
   "state": "running",
   "phase": "Channel Load Check",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T16:26:53Z",
+  "lastActivityAt": "2026-12-11T16:28:13Z",
   "current": [
     {
       "id": "",
       "title": "Channel Load Check",
       "role": "Native engineering",
-      "status": "in_progress",
-      "updatedAt": "2026-12-11T16:26:53Z"
+      "status": "in_review",
+      "updatedAt": "2026-12-11T16:28:13Z"
     },
     {
       "id": "",
       "title": "Undo Receipt",
       "role": "Playtest and QA",
       "status": "in_progress",
-      "updatedAt": "2026-12-11T16:26:34Z"
+      "updatedAt": "2026-12-11T16:28:06Z"
     },
     {
       "id": "",
