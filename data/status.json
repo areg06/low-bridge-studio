@@ -1,11 +1,18 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T16:16:20Z",
+  "heartbeatAt": "2026-12-11T16:19:02Z",
   "state": "running",
   "phase": "Channel Load Check",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T16:15:47Z",
+  "lastActivityAt": "2026-12-11T16:18:53Z",
   "current": [
+    {
+      "id": "",
+      "title": "Readable text after returning to the game",
+      "role": "Production",
+      "status": "in_review",
+      "updatedAt": "2026-12-11T16:18:53Z"
+    },
     {
       "id": "",
       "title": "Undo Receipt",
@@ -55,13 +62,6 @@
       "role": "Production",
       "status": "blocked",
       "updatedAt": "2026-12-11T16:03:11Z"
-    },
-    {
-      "id": "",
-      "title": "First-player experience",
-      "role": "Mobile UX",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T16:02:52Z"
     }
   ],
   "completed": [
@@ -124,8 +124,8 @@
     }
   ],
   "counts": {
-    "active": 3,
-    "queued": 5,
+    "active": 4,
+    "queued": 4,
     "completed": 21
   },
   "staleAfterSeconds": 900
