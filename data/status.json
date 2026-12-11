@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T16:32:47Z",
+  "heartbeatAt": "2026-12-11T16:34:10Z",
   "state": "running",
-  "phase": "Building the native iPhone app",
+  "phase": "Channel Load Check",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T16:28:13Z",
+  "lastActivityAt": "2026-12-11T16:34:01Z",
   "current": [
-    {
-      "id": "",
-      "title": "Channel Load Check",
-      "role": "Native engineering",
-      "status": "in_review",
-      "updatedAt": "2026-12-11T16:28:13Z"
-    },
     {
       "id": "",
       "title": "Undo Receipt",
       "role": "Playtest and QA",
       "status": "in_progress",
       "updatedAt": "2026-12-11T16:28:06Z"
+    },
+    {
+      "id": "",
+      "title": "Channel Load Check",
+      "role": "Native engineering",
+      "status": "todo",
+      "updatedAt": "2026-12-11T16:34:01Z"
     },
     {
       "id": "",
@@ -103,8 +103,8 @@
     }
   ],
   "counts": {
-    "active": 2,
-    "queued": 3,
+    "active": 1,
+    "queued": 4,
     "completed": 24
   },
   "staleAfterSeconds": 900
