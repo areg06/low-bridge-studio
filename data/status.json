@@ -1,66 +1,66 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T19:56:15Z",
+  "heartbeatAt": "2026-12-11T20:05:13Z",
   "state": "idle",
   "phase": "Waiting for the next production handoff",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T19:55:09Z",
+  "lastActivityAt": "2026-12-11T20:05:04Z",
   "current": [
     {
       "id": "",
       "title": "Native mobile production",
       "role": "Mobile interface",
       "status": "blocked",
-      "updatedAt": "2026-12-11T19:55:09Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T19:55:08Z"
-    },
-    {
-      "id": "",
-      "title": "Safe Harbor Browsing",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T19:55:08Z"
-    },
-    {
-      "id": "",
-      "title": "Channel Load Check",
-      "role": "Playtest and QA",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T19:55:08Z"
-    },
-    {
-      "id": "",
-      "title": "Readable text after returning to the game",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T19:49:56Z"
-    },
-    {
-      "id": "",
-      "title": "Undo Receipt",
-      "role": "Playtest and QA",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T19:49:56Z"
-    },
-    {
-      "id": "",
-      "title": "Channel Load Check",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T19:49:55Z"
+      "updatedAt": "2026-12-11T20:05:04Z"
     },
     {
       "id": "",
       "title": "Readable Ferry Load",
       "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-11T19:49:55Z"
+      "updatedAt": "2026-12-11T20:05:04Z"
+    },
+    {
+      "id": "",
+      "title": "Channel Load Check",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T20:05:04Z"
+    },
+    {
+      "id": "",
+      "title": "Undo Receipt",
+      "role": "Playtest and QA",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T20:05:04Z"
+    },
+    {
+      "id": "",
+      "title": "Readable text after returning to the game",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T20:05:04Z"
+    },
+    {
+      "id": "",
+      "title": "Channel Load Check",
+      "role": "Playtest and QA",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T20:05:03Z"
+    },
+    {
+      "id": "",
+      "title": "Safe Harbor Browsing",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T20:05:03Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Game design",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T20:05:03Z"
     }
   ],
   "completed": [
