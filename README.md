@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> Undo Receipt
+> Readable text after returning to the game
 >
-> Last check-in **11 Dec 2026, 20:39 Yerevan**.
-> Next check-in due by **11 Dec 2026, 20:54 Yerevan**.
+> Last check-in **11 Dec 2026, 20:40 Yerevan**.
+> Next check-in due by **11 Dec 2026, 20:55 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,25 +18,25 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**1** active · **4** queued · **25** completed
+**2** active · **4** queued · **24** completed
 
+- **Readable text after returning to the game**  
+  Native engineering · In progress · 11 Dec 2026, 20:39 Yerevan
 - **Undo Receipt**  
   Playtest and QA · In progress · 11 Dec 2026, 20:28 Yerevan
+- **Channel Load Check**  
+  Native engineering · Todo · 11 Dec 2026, 20:39 Yerevan
 - **Channel Load Check**  
   Playtest and QA · Todo · 11 Dec 2026, 20:38 Yerevan
 - **[First-player UX fix plan](https://github.com/areg06/low-bridge-studio/issues/1)**  
   Production · Blocked · 11 Dec 2026, 20:23 Yerevan
 - **Readable text after returning to the game**  
   Production · Blocked · 11 Dec 2026, 20:20 Yerevan
-- **Readable text after returning to the game**  
-  Native engineering · Todo · 11 Dec 2026, 20:19 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **11 Dec 2026, 20:38 Yerevan**.
+Latest recorded activity **11 Dec 2026, 20:39 Yerevan**.
 
-- **Channel Load Check**  
-  Native engineering · Done · 11 Dec 2026, 20:38 Yerevan
 - **Replay and saved progress**  
   Game research · Done · 11 Dec 2026, 20:22 Yerevan
 - **Safe Harbor Browsing**  
@@ -51,6 +51,8 @@ Latest recorded activity **11 Dec 2026, 20:38 Yerevan**.
   Production · Done · 11 Dec 2026, 19:46 Yerevan
 - **Readable Ferry Load**  
   Mobile interface · Done · 11 Dec 2026, 19:37 Yerevan
+- **Native mobile production**  
+  Game design · Done · 11 Dec 2026, 19:33 Yerevan
 
 ## Playtesting
 

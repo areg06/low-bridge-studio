@@ -1,17 +1,31 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T16:39:03Z",
+  "heartbeatAt": "2026-12-11T16:40:29Z",
   "state": "running",
-  "phase": "Undo Receipt",
+  "phase": "Readable text after returning to the game",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T16:38:48Z",
+  "lastActivityAt": "2026-12-11T16:39:19Z",
   "current": [
+    {
+      "id": "",
+      "title": "Readable text after returning to the game",
+      "role": "Native engineering",
+      "status": "in_progress",
+      "updatedAt": "2026-12-11T16:39:19Z"
+    },
     {
       "id": "",
       "title": "Undo Receipt",
       "role": "Playtest and QA",
       "status": "in_progress",
       "updatedAt": "2026-12-11T16:28:06Z"
+    },
+    {
+      "id": "",
+      "title": "Channel Load Check",
+      "role": "Native engineering",
+      "status": "todo",
+      "updatedAt": "2026-12-11T16:39:19Z"
     },
     {
       "id": "",
@@ -34,23 +48,9 @@
       "role": "Production",
       "status": "blocked",
       "updatedAt": "2026-12-11T16:20:44Z"
-    },
-    {
-      "id": "",
-      "title": "Readable text after returning to the game",
-      "role": "Native engineering",
-      "status": "todo",
-      "updatedAt": "2026-12-11T16:19:48Z"
     }
   ],
   "completed": [
-    {
-      "id": "",
-      "title": "Channel Load Check",
-      "role": "Native engineering",
-      "status": "done",
-      "updatedAt": "2026-12-11T16:38:48Z"
-    },
     {
       "id": "",
       "title": "Replay and saved progress",
@@ -100,12 +100,19 @@
       "role": "Mobile interface",
       "status": "done",
       "updatedAt": "2026-12-11T15:37:33Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Game design",
+      "status": "done",
+      "updatedAt": "2026-12-11T15:33:17Z"
     }
   ],
   "counts": {
-    "active": 1,
+    "active": 2,
     "queued": 4,
-    "completed": 25
+    "completed": 24
   },
   "staleAfterSeconds": 900
 }
