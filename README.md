@@ -5,8 +5,8 @@
 >
 > Native iPhone build
 >
-> Last check-in **12 Dec 2026, 00:40 Yerevan**.
-> Next check-in due by **12 Dec 2026, 00:55 Yerevan**.
+> Last check-in **12 Dec 2026, 00:45 Yerevan**.
+> Next check-in due by **12 Dec 2026, 01:00 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
