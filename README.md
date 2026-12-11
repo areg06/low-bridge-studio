@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> Native iPhone build · New features are on hold for release QA
+> First-player UX fix plan · New features are on hold for release QA
 >
-> Last check-in **12 Dec 2026, 01:10 Yerevan**.
-> Next check-in due by **12 Dec 2026, 01:25 Yerevan**.
+> Last check-in **12 Dec 2026, 01:11 Yerevan**.
+> Next check-in due by **12 Dec 2026, 01:26 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,8 +18,10 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**1** active · **3** queued · **27** completed
+**2** active · **2** queued · **27** completed
 
+- **[First-player UX fix plan](https://github.com/areg06/low-bridge-studio/issues/1)**  
+  Production · Working · 12 Dec 2026, 01:11 Yerevan
 - **Native iPhone build**  
   Native engineering · Working · 12 Dec 2026, 01:10 Yerevan
 - **Readable text after returning to the game**  
@@ -27,19 +29,17 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 - **Readable text after returning to the game**  
   Native engineering · Todo · 12 Dec 2026, 01:10 Yerevan
 - **Touch controls and accessibility**  
-  Mobile interface · Backlog · 12 Dec 2026, 01:07 Yerevan
+  Mobile interface · Awaiting worker · 12 Dec 2026, 01:11 Yerevan
+- **Native mobile production**  
+  Mobile interface · Blocked · 12 Dec 2026, 01:11 Yerevan
 - **Readable Ferry Load**  
   Native engineering · Blocked · 12 Dec 2026, 01:10 Yerevan
 - **Channel Load Check**  
   Native engineering · Blocked · 12 Dec 2026, 01:10 Yerevan
-- **Safe Harbor Browsing**  
-  Native engineering · Blocked · 12 Dec 2026, 01:10 Yerevan
-- **Native mobile production**  
-  Game design · Blocked · 12 Dec 2026, 00:56 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 01:10 Yerevan**.
+Latest recorded activity **12 Dec 2026, 01:11 Yerevan**.
 
 - **Bus Jam iPhone interface walkthrough**  
   Mobile UX · Done · 12 Dec 2026, 01:07 Yerevan
