@@ -1,18 +1,11 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T16:19:02Z",
+  "heartbeatAt": "2026-12-11T16:20:24Z",
   "state": "running",
   "phase": "Channel Load Check",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T16:18:53Z",
+  "lastActivityAt": "2026-12-11T16:19:48Z",
   "current": [
-    {
-      "id": "",
-      "title": "Readable text after returning to the game",
-      "role": "Production",
-      "status": "in_review",
-      "updatedAt": "2026-12-11T16:18:53Z"
-    },
     {
       "id": "",
       "title": "Undo Receipt",
@@ -36,6 +29,13 @@
     },
     {
       "id": "",
+      "title": "Readable text after returning to the game",
+      "role": "Native engineering",
+      "status": "todo",
+      "updatedAt": "2026-12-11T16:19:48Z"
+    },
+    {
+      "id": "",
       "title": "Channel Load Check",
       "role": "Native engineering",
       "status": "todo",
@@ -55,16 +55,16 @@
       "role": "Production",
       "status": "blocked",
       "updatedAt": "2026-12-11T16:03:20Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Production",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T16:03:11Z"
     }
   ],
   "completed": [
+    {
+      "id": "",
+      "title": "Readable text after returning to the game",
+      "role": "Production",
+      "status": "done",
+      "updatedAt": "2026-12-11T16:19:07Z"
+    },
     {
       "id": "",
       "title": "First-player UX examination",
@@ -114,19 +114,12 @@
       "role": "Mobile interface",
       "status": "done",
       "updatedAt": "2026-12-11T15:29:03Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Game design",
-      "status": "done",
-      "updatedAt": "2026-12-11T15:26:27Z"
     }
   ],
   "counts": {
-    "active": 4,
+    "active": 3,
     "queued": 4,
-    "completed": 21
+    "completed": 22
   },
   "staleAfterSeconds": 900
 }

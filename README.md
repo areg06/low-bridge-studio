@@ -5,8 +5,8 @@
 >
 > Channel Load Check
 >
-> Last check-in **11 Dec 2026, 20:19 Yerevan**.
-> Next check-in due by **11 Dec 2026, 20:34 Yerevan**.
+> Last check-in **11 Dec 2026, 20:20 Yerevan**.
+> Next check-in due by **11 Dec 2026, 20:35 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,29 +18,29 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**4** active · **4** queued · **21** completed
+**3** active · **4** queued · **22** completed
 
-- **Readable text after returning to the game**  
-  Production · In review · 11 Dec 2026, 20:18 Yerevan
 - **Undo Receipt**  
   Playtest and QA · In progress · 11 Dec 2026, 20:11 Yerevan
 - **Safe Harbor Browsing**  
   Mobile interface · In progress · 11 Dec 2026, 20:10 Yerevan
 - **Replay and saved progress**  
   Game research · In progress · 11 Dec 2026, 20:10 Yerevan
+- **Readable text after returning to the game**  
+  Native engineering · Todo · 11 Dec 2026, 20:19 Yerevan
 - **Channel Load Check**  
   Native engineering · Todo · 11 Dec 2026, 20:15 Yerevan
 - **[First-player UX fix plan](https://github.com/areg06/low-bridge-studio/issues/1)**  
   Production · Todo · 11 Dec 2026, 20:14 Yerevan
 - **Native mobile production**  
   Production · Blocked · 11 Dec 2026, 20:03 Yerevan
-- **Native mobile production**  
-  Production · Blocked · 11 Dec 2026, 20:03 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **11 Dec 2026, 20:18 Yerevan**.
+Latest recorded activity **11 Dec 2026, 20:19 Yerevan**.
 
+- **Readable text after returning to the game**  
+  Production · Done · 11 Dec 2026, 20:19 Yerevan
 - **First-player UX examination**  
   Mobile UX · Done · 11 Dec 2026, 20:11 Yerevan
 - **Native mobile production**  
@@ -55,8 +55,6 @@ Latest recorded activity **11 Dec 2026, 20:18 Yerevan**.
   Native engineering · Done · 11 Dec 2026, 19:31 Yerevan
 - **Boarding and passenger feedback**  
   Mobile interface · Done · 11 Dec 2026, 19:29 Yerevan
-- **Native mobile production**  
-  Game design · Done · 11 Dec 2026, 19:26 Yerevan
 
 ## Playtesting
 
