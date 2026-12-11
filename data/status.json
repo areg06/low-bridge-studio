@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T20:57:08Z",
+  "heartbeatAt": "2026-12-11T20:58:19Z",
   "state": "running",
   "phase": "New features are on hold for a release repair and independent iPhone QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T20:56:29Z",
+  "lastActivityAt": "2026-12-11T20:57:39Z",
   "current": [
     {
       "id": "",
       "title": "Native iPhone build",
       "role": "Native engineering",
       "status": "in_progress",
-      "updatedAt": "2026-12-11T20:53:47Z"
+      "updatedAt": "2026-12-11T20:57:33Z"
     },
     {
       "id": "",
@@ -69,6 +69,13 @@
       "title": "Native mobile production",
       "role": "Game design",
       "status": "done",
+      "updatedAt": "2026-12-11T20:57:39Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Game design",
+      "status": "done",
       "updatedAt": "2026-12-11T18:19:46Z"
     },
     {
@@ -98,13 +105,6 @@
       "role": "Production",
       "status": "done",
       "updatedAt": "2026-12-11T16:19:07Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Game design",
-      "status": "done",
-      "updatedAt": "2026-12-11T15:53:34Z"
     },
     {
       "id": "",
