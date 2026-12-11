@@ -1,52 +1,52 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T18:56:14Z",
-  "state": "running",
-  "phase": "Channel Load Check",
+  "heartbeatAt": "2026-12-11T19:14:21Z",
+  "state": "idle",
+  "phase": "Waiting for the next production handoff",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T18:55:39Z",
+  "lastActivityAt": "2026-12-11T19:14:15Z",
   "current": [
     {
       "id": "",
       "title": "Channel Load Check",
       "role": "Playtest and QA",
-      "status": "in_progress",
-      "updatedAt": "2026-12-11T18:17:05Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Mobile interface",
       "status": "blocked",
-      "updatedAt": "2026-12-11T18:55:39Z"
-    },
-    {
-      "id": "",
-      "title": "Readable Ferry Load",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T18:55:38Z"
-    },
-    {
-      "id": "",
-      "title": "Channel Load Check",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T18:54:08Z"
-    },
-    {
-      "id": "",
-      "title": "Undo Receipt",
-      "role": "Playtest and QA",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T18:54:08Z"
+      "updatedAt": "2026-12-11T19:14:15Z"
     },
     {
       "id": "",
       "title": "Readable text after returning to the game",
       "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-11T18:54:08Z"
+      "updatedAt": "2026-12-11T19:14:13Z"
+    },
+    {
+      "id": "",
+      "title": "Undo Receipt",
+      "role": "Playtest and QA",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T19:14:13Z"
+    },
+    {
+      "id": "",
+      "title": "Channel Load Check",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T19:14:13Z"
+    },
+    {
+      "id": "",
+      "title": "Readable Ferry Load",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T19:14:13Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T19:14:12Z"
     },
     {
       "id": "",
@@ -124,8 +124,8 @@
     }
   ],
   "counts": {
-    "active": 1,
-    "queued": 7,
+    "active": 0,
+    "queued": 8,
     "completed": 25
   },
   "staleAfterSeconds": 900
