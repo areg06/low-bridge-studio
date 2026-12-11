@@ -1,22 +1,15 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T15:52:25Z",
+  "heartbeatAt": "2026-12-11T15:54:02Z",
   "state": "running",
   "phase": "Harbor puzzles and level progression",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T15:51:17Z",
+  "lastActivityAt": "2026-12-11T15:53:34Z",
   "current": [
     {
       "id": "",
       "title": "Harbor puzzles and level progression",
       "role": "Mobile interface",
-      "status": "in_progress",
-      "updatedAt": "2026-12-11T15:51:17Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Game design",
       "status": "in_progress",
       "updatedAt": "2026-12-11T15:51:17Z"
     },
@@ -51,6 +44,13 @@
     }
   ],
   "completed": [
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Game design",
+      "status": "done",
+      "updatedAt": "2026-12-11T15:53:34Z"
+    },
     {
       "id": "",
       "title": "Director’s mobile request",
@@ -100,19 +100,12 @@
       "role": "Gameplay engineering",
       "status": "done",
       "updatedAt": "2026-12-11T15:26:19Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Game design",
-      "status": "done",
-      "updatedAt": "2026-12-11T15:17:19Z"
     }
   ],
   "counts": {
-    "active": 5,
+    "active": 4,
     "queued": 1,
-    "completed": 19
+    "completed": 20
   },
   "staleAfterSeconds": 900
 }
