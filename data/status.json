@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T16:24:30Z",
+  "heartbeatAt": "2026-12-11T16:25:52Z",
   "state": "running",
-  "phase": "Channel Load Check",
+  "phase": "Undo Receipt",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T16:23:53Z",
+  "lastActivityAt": "2026-12-11T16:25:51Z",
   "current": [
     {
       "id": "",
       "title": "Undo Receipt",
       "role": "Playtest and QA",
       "status": "in_progress",
-      "updatedAt": "2026-12-11T16:11:25Z"
+      "updatedAt": "2026-12-11T16:25:51Z"
     },
     {
       "id": "",

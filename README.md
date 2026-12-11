@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> Channel Load Check
+> Undo Receipt
 >
-> Last check-in **11 Dec 2026, 20:24 Yerevan**.
-> Next check-in due by **11 Dec 2026, 20:39 Yerevan**.
+> Last check-in **11 Dec 2026, 20:25 Yerevan**.
+> Next check-in due by **11 Dec 2026, 20:40 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -21,7 +21,7 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 **1** active · **4** queued · **24** completed
 
 - **Undo Receipt**  
-  Playtest and QA · In progress · 11 Dec 2026, 20:11 Yerevan
+  Playtest and QA · In progress · 11 Dec 2026, 20:25 Yerevan
 - **[First-player UX fix plan](https://github.com/areg06/low-bridge-studio/issues/1)**  
   Production · Blocked · 11 Dec 2026, 20:23 Yerevan
 - **Readable text after returning to the game**  
@@ -33,7 +33,7 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Recently completed
 
-Latest recorded activity **11 Dec 2026, 20:23 Yerevan**.
+Latest recorded activity **11 Dec 2026, 20:25 Yerevan**.
 
 - **Replay and saved progress**  
   Game research · Done · 11 Dec 2026, 20:22 Yerevan
