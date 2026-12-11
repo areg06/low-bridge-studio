@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T15:49:22Z",
+  "heartbeatAt": "2026-12-11T15:50:50Z",
   "state": "running",
   "phase": "First-player UX examination",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T15:46:15Z",
+  "lastActivityAt": "2026-12-11T15:50:37Z",
   "current": [
     {
       "id": "",
@@ -13,13 +13,6 @@
       "status": "in_progress",
       "updatedAt": "2026-12-11T15:46:12Z",
       "githubIssue": 1
-    },
-    {
-      "id": "",
-      "title": "Undo Receipt",
-      "role": "Playtest and QA",
-      "status": "in_progress",
-      "updatedAt": "2026-12-11T15:42:31Z"
     },
     {
       "id": "",
@@ -34,6 +27,13 @@
       "role": "Native engineering",
       "status": "in_progress",
       "updatedAt": "2026-12-11T15:38:33Z"
+    },
+    {
+      "id": "",
+      "title": "Undo Receipt",
+      "role": "Playtest and QA",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T15:50:37Z"
     }
   ],
   "completed": [
@@ -96,8 +96,8 @@
     }
   ],
   "counts": {
-    "active": 4,
-    "queued": 0,
+    "active": 3,
+    "queued": 1,
     "completed": 19
   },
   "staleAfterSeconds": 900
