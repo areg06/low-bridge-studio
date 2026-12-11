@@ -1,19 +1,11 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T21:16:39Z",
+  "heartbeatAt": "2026-12-11T21:17:51Z",
   "state": "running",
-  "phase": "First-player UX fix plan · New features are on hold for release QA",
+  "phase": "Touch controls and accessibility · New features are on hold for release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T21:16:14Z",
+  "lastActivityAt": "2026-12-11T21:17:02Z",
   "current": [
-    {
-      "id": "",
-      "title": "First-player UX fix plan",
-      "role": "Production",
-      "status": "working",
-      "updatedAt": "2026-12-11T21:15:53Z",
-      "githubIssue": 1
-    },
     {
       "id": "",
       "title": "Touch controls and accessibility",
@@ -26,7 +18,15 @@
       "title": "Readable text after returning to the game",
       "role": "Playtest and QA",
       "status": "todo",
-      "updatedAt": "2026-12-11T21:14:53Z"
+      "updatedAt": "2026-12-11T21:16:43Z"
+    },
+    {
+      "id": "",
+      "title": "First-player UX fix plan",
+      "role": "Production",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T21:17:02Z",
+      "githubIssue": 1
     },
     {
       "id": "",
@@ -123,9 +123,9 @@
     }
   ],
   "counts": {
-    "active": 2,
+    "active": 1,
     "queued": 1,
-    "blocked": 9,
+    "blocked": 10,
     "completed": 28
   },
   "staleAfterSeconds": 900
