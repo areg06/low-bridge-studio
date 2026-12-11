@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T20:50:12Z",
-  "state": "running",
-  "phase": "New features are on hold for a release repair and independent iPhone QA",
+  "heartbeatAt": "2026-12-11T20:52:45Z",
+  "state": "unknown",
+  "phase": "Worker activity unavailable",
   "stopReason": null,
   "lastActivityAt": "2026-12-11T20:49:56Z",
   "current": [

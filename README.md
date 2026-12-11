@@ -1,12 +1,12 @@
 # Low Bridge studio
 
-> [!TIP]
-> **Studio is running**
+> [!NOTE]
+> **Studio state is unknown**
 >
-> New features are on hold for a release repair and independent iPhone QA
+> Worker activity unavailable
 >
-> Last check-in **12 Dec 2026, 00:50 Yerevan**.
-> Next check-in due by **12 Dec 2026, 01:05 Yerevan**.
+> Last check-in **12 Dec 2026, 00:52 Yerevan**.
+> Next check-in due by **12 Dec 2026, 01:07 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
