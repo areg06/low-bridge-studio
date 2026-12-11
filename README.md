@@ -58,6 +58,10 @@ Latest recorded activity **11 Dec 2026, 20:11 Yerevan**.
 - **Native mobile production**  
   Game design · Done · 11 Dec 2026, 19:26 Yerevan
 
+## Playtesting
+
+[Read the first-player journey and its iPhone evidence](https://areg06.github.io/low-bridge-studio/reports/first-player-journey.html)
+
 ---
 
 The Mac updates this page as work changes. GitHub checks for missed updates independently. Refresh to see the latest report.
