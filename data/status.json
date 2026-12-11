@@ -1,24 +1,31 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T18:54:19Z",
+  "heartbeatAt": "2026-12-11T18:56:14Z",
   "state": "running",
   "phase": "Channel Load Check",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T18:54:08Z",
+  "lastActivityAt": "2026-12-11T18:55:39Z",
   "current": [
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Mobile interface",
-      "status": "in_progress",
-      "updatedAt": "2026-12-11T18:54:08Z"
-    },
     {
       "id": "",
       "title": "Channel Load Check",
       "role": "Playtest and QA",
       "status": "in_progress",
       "updatedAt": "2026-12-11T18:17:05Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T18:55:39Z"
+    },
+    {
+      "id": "",
+      "title": "Readable Ferry Load",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T18:55:38Z"
     },
     {
       "id": "",
@@ -37,13 +44,6 @@
     {
       "id": "",
       "title": "Readable text after returning to the game",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T18:54:08Z"
-    },
-    {
-      "id": "",
-      "title": "Readable Ferry Load",
       "role": "Native engineering",
       "status": "blocked",
       "updatedAt": "2026-12-11T18:54:08Z"
@@ -124,8 +124,8 @@
     }
   ],
   "counts": {
-    "active": 2,
-    "queued": 6,
+    "active": 1,
+    "queued": 7,
     "completed": 25
   },
   "staleAfterSeconds": 900
