@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "heartbeatAt": "2026-12-11T15:46:17Z",
+  "state": "running",
+  "phase": "Director's mobile request",
+  "stopReason": null,
+  "lastActivityAt": "2026-12-11T15:46:15Z",
+  "current": [
+    {
+      "id": "",
+      "title": "Director's mobile request",
+      "role": "Production",
+      "status": "in_progress",
+      "updatedAt": "2026-12-11T15:46:12Z"
+    },
+    {
+      "id": "",
+      "title": "Recovery and saved progress",
+      "role": "Playtest and QA",
+      "status": "in_progress",
+      "updatedAt": "2026-12-11T15:42:31Z"
+    },
+    {
+      "id": "",
+      "title": "Harbor puzzles and level progression",
+      "role": "Mobile UX",
+      "status": "in_review",
+      "updatedAt": "2026-12-11T15:41:31Z"
+    },
+    {
+      "id": "",
+      "title": "Native iPhone build",
+      "role": "Native engineering",
+      "status": "in_progress",
+      "updatedAt": "2026-12-11T15:38:33Z"
+    }
+  ],
+  "completed": [
+    {
+      "id": "",
+      "title": "Director's mobile request",
+      "role": "Production",
+      "status": "done",
+      "updatedAt": "2026-12-11T15:46:15Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "done",
+      "updatedAt": "2026-12-11T15:37:33Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Game design",
+      "status": "done",
+      "updatedAt": "2026-12-11T15:33:17Z"
+    },
+    {
+      "id": "",
+      "title": "Recovery and saved progress",
+      "role": "Native engineering",
+      "status": "done",
+      "updatedAt": "2026-12-11T15:31:00Z"
+    },
+    {
+      "id": "",
+      "title": "Boarding and passenger feedback",
+      "role": "Mobile interface",
+      "status": "done",
+      "updatedAt": "2026-12-11T15:29:03Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Game design",
+      "status": "done",
+      "updatedAt": "2026-12-11T15:26:27Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Gameplay engineering",
+      "status": "done",
+      "updatedAt": "2026-12-11T15:26:19Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Game design",
+      "status": "done",
+      "updatedAt": "2026-12-11T15:17:19Z"
+    }
+  ],
+  "counts": {
+    "active": 4,
+    "queued": 0,
+    "completed": 19
+  },
+  "staleAfterSeconds": 900
+}
