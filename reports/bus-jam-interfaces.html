@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#163e3b">
+  <meta name="description" content="A source-linked map of Bus Jam’s screens, controls, rewards and retry paths, with three tests for Low Bridge.">
+  <title>Bus Jam screen map · Low Bridge Studio</title>
+  <style>
+    @font-face { font-family: "DM Sans"; src: url("../fonts/dm-sans.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+    @font-face { font-family: "Instrument Serif"; src: url("../fonts/instrument-serif.woff2") format("woff2"); font-display: swap; }
+    :root { color-scheme: light; --paper: #faf8f1; --ink: #173e3a; --muted: #4b6059; --line: #cad2c6; --accent: #9c3f26; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.55 "DM Sans", system-ui, sans-serif; }
+    a { color: #005b52; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 3px solid #c44e28; outline-offset: 4px; }
+    .wrap { width: min(1080px, calc(100% - 44px)); margin: auto; }
+    .skip { position: absolute; top: -8rem; padding: .7rem 1rem; background: white; z-index: 2; }
+    .skip:focus { top: .5rem; }
+    .nav, footer { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.1rem 0; }
+    .nav { border-bottom: 1px solid var(--line); }
+    .nav a, footer a { display: inline-flex; align-items: center; min-height: 44px; }
+    .nav a:first-child { color: var(--ink); text-decoration: none; font-weight: 700; letter-spacing: -.02em; }
+    .hero { display: grid; grid-template-columns: 1.2fr .8fr; gap: clamp(24px, 5vw, 80px); align-items: center; padding: clamp(43px, 6vw, 86px) 0 40px; }
+    .overline { font-size: .76rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin: 0 0 .7rem; }
+    h1, h2, h3, p { margin: 0; }
+    h1, h2 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; line-height: 1.02; letter-spacing: -.036em; }
+    h1 { font-size: clamp(3.3rem, 7vw, 6rem); }
+    h2 { font-size: clamp(2.1rem, 4.3vw, 3.45rem); }
+    h3 { font-size: 1.09rem; line-height: 1.3; }
+    .lead { margin-top: 1.15rem; max-width: 37rem; font-size: clamp(1.05rem, 2vw, 1.23rem); line-height: 1.5; }
+    .route { background: #e5eee3; border: 1px solid #becfbd; border-radius: .75rem; padding: 22px 25px 24px; }
+    .route figcaption { font-weight: 750; margin-bottom: 10px; }
+    figure { margin: 0; }
+    .route p { color: #2a4b42; font-size: .94rem; }
+    .route p + p { border-top: 1px solid #b9ccba; padding-top: 10px; margin-top: 10px; }
+    .route strong { display: block; font-size: .83rem; }
+    nav.jump { display: flex; gap: .3rem 1.4rem; align-items: center; flex-wrap: wrap; border-block: 1px solid var(--line); padding: .25rem 0; }
+    .jump a { padding: .7rem .1rem; font-weight: 650; font-size: .9rem; }
+    main section { padding: clamp(32px, 5vw, 56px) 0 0; }
+    .intro { color: var(--muted); max-width: 52rem; margin: .8rem 0 1.15rem; }
+    .entry { display: grid; grid-template-columns: minmax(9rem, .42fr) minmax(0, 1.25fr) minmax(10rem, .57fr); gap: 18px 30px; align-items: start; padding: 19px 0; border-top: 1px solid var(--line); }
+    .entry .source { font-size: .9rem; }
+    .source a { display: inline-block; padding: .25rem 0; }
+    .source a + a { margin-left: .5rem; }
+    .cards { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; margin-top: 1.2rem; }
+    .card { border: 1px solid var(--line); border-radius: .6rem; padding: 17px 21px; }
+    .card p { margin-top: .45rem; }
+    .card .source { font-size: .9rem; }
+    .proposal { padding: 13px 0; max-width: 57rem; }
+    .proposal h3 { margin-bottom: .3rem; }
+    .scope { border-left: 3px solid #c88c54; padding-left: 16px; margin: 1.2rem 0 0; color: var(--muted); max-width: 57rem; }
+    footer { border-top: 1px solid var(--line); margin-top: 3rem; color: var(--muted); font-size: .88rem; }
+    @media (max-width: 720px) {
+      .hero { grid-template-columns: 1fr; gap: 22px; }
+      .entry { grid-template-columns: 1fr; gap: 4px; }
+      .entry .source a, .card .source a { min-height: 38px; align-content: center; }
+      .cards { grid-template-columns: 1fr; }
+      .wrap { width: min(100% - 36px, 1080px); }
+    }
+    @media print { .nav, .jump, footer, .skip { display: none; } .wrap { width: 100%; } .entry, .card { break-inside: avoid; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to screen map</a>
+  <div class="wrap">
+    <nav class="nav" aria-label="Studio"><a href="../">← Low Bridge Studio</a><a href="https://github.com/areg06/low-bridge-studio/issues/3">Research request</a></nav>
+    <main id="main">
+      <header class="hero">
+        <div><p class="overline">Player experience research</p><h1>Bus Jam screen map</h1><p class="lead">The waiting row is both a planning tool and a failure meter. When its last tile fills, a passenger choice becomes a decision about coins, lives or starting over.</p></div>
+        <figure class="route"><figcaption>What follows a board</figcaption><p><strong>All passengers board</strong>Reward screen → road hub → next numbered board</p><p><strong>Waiting row fills</strong>Recovery offer → hub or retry screen → fresh attempt</p></figure>
+      </header>
+      <nav class="jump" aria-label="Report sections"><a href="#footage">Recorded screens</a><a href="#publisher">Publisher guidance</a><a href="#gaps">Open questions</a><a href="#tests">Low Bridge tests</a></nav>
+      <section id="footage" aria-labelledby="footage-title">
+        <p class="overline">Observed in footage</p><h2 id="footage-title">From first passenger to retry</h2>
+        <p class="intro">The studio examined two 2024 mobile recordings. The first opens on a tutorial board. The second adds shop, skin and retry screens. The device, OS and build are unconfirmed for both. Hands-on iPhone verification remains open. <a href="https://www.youtube.com/watch?v=V385yq47NiY">Jeff Pro Gamer · 15 Feb</a> · <a href="https://www.youtube.com/watch?v=Et-EP6o6yCE">GameWoong · 17 Apr</a></p>
+        <article class="entry"><h3>Tutorial board</h3><p>A hand points to a blue passenger. A blue three-seat bus, six passengers and five waiting places make the immediate choice visible. Matching passengers board and the red group remains for the next bus.</p><p class="source"><a href="https://www.youtube.com/watch?v=V385yq47NiY&amp;t=0s">Tutorial · 0:00</a></p></article>
+        <article class="entry"><h3>Road hub</h3><p>A numbered Play button sits beside a road of levels. A heart meter, coins with a plus sign, a gear and an ad icon share the hub. After a win, the next numbered Play button leads back to the board.</p><p class="source"><a href="https://www.youtube.com/watch?v=V385yq47NiY&amp;t=12s">Hub · 0:12</a><a href="https://www.youtube.com/watch?v=V385yq47NiY&amp;t=75s">Level progression · 1:15</a></p></article>
+        <article class="entry"><h3>Active board</h3><p>The buses and waiting tiles stay visible as passengers move. Later boards add numbered obstacles that count down and passengers marked with a question mark. The recording shows their appearance more clearly than their complete rules.</p><p class="source"><a href="https://www.youtube.com/watch?v=V385yq47NiY&amp;t=100s">Countdown · 1:40</a><a href="https://www.youtube.com/watch?v=V385yq47NiY&amp;t=270s">Hidden passengers · 4:30</a></p></article>
+        <article class="entry"><h3>Booster unlock</h3><p>The first board labels three locked controls with levels 5, 12 and 16. An Undo icon later shows one use. Around level 12 a dismissible notice introduces three extra slots, then play resumes with a purple booster in the row.</p><p class="source"><a href="https://www.youtube.com/watch?v=V385yq47NiY&amp;t=80s">Undo · 1:20</a><a href="https://www.youtube.com/watch?v=V385yq47NiY&amp;t=325s">Unlock · 5:25</a></p></article>
+        <article class="entry"><h3>Completion</h3><p>Confetti and a “Well Done!” screen follow the last boarding. A progress meter previews an upcoming feature and the reward button shows coins. The next hub frame displays the new level number.</p><p class="source"><a href="https://www.youtube.com/watch?v=V385yq47NiY&amp;t=65s">Reward · 1:05</a><a href="https://www.youtube.com/watch?v=V385yq47NiY&amp;t=105s">Later completion · 1:45</a></p></article>
+        <article class="entry"><h3>Full row and retry</h3><p>The 2024 “Out of Tiles” screen offers three more tiles for 500 coins, giving up one life, or a $9.99 bundle with 1,500 coins and an hour of unlimited lives. The next frames show a life timer, the same numbered Play button and a fresh board. The exact tap is unclear. These are historical offer values.</p><p class="source"><a href="https://www.youtube.com/watch?v=V385yq47NiY&amp;t=410s">Offer · 6:50</a><a href="https://www.youtube.com/watch?v=V385yq47NiY&amp;t=425s">Retry · 7:05</a></p></article>
+        <article class="entry"><h3>Retry screen</h3><p>A second recording shows a different recovery sequence. The 500-coin continue and Give Up offer is followed by “You Failed,” a Try Again button, then a repopulated board. The frames establish the sequence; the exact selection between them is unclear.</p><p class="source"><a href="https://www.youtube.com/watch?v=Et-EP6o6yCE&amp;t=106s">Offer · 1:46</a><a href="https://www.youtube.com/watch?v=Et-EP6o6yCE&amp;t=108s">Try Again · 1:48</a></p></article>
+        <article class="entry"><h3>Shop and bus skins</h3><p>GameWoong’s level-12 hub gives way to a Shop showing No Ads, bundles and coin packs. Bus Skins then shows a selected vehicle alongside locked choices. Price confirmation, acquisition and the exact controls used between frames remain unverified.</p><p class="source"><a href="https://www.youtube.com/watch?v=Et-EP6o6yCE&amp;t=212s">Hub and Shop · 3:32</a><a href="https://www.youtube.com/watch?v=Et-EP6o6yCE&amp;t=217s">Coin packs and skins · 3:37</a></p></article>
+        <article class="entry"><h3>Feature previews</h3><p>Win Streak and Leaderboard each display “Coming Soon,” and the sequence returns to the hub. The labels mark what was available in this recorded build; later publisher guides describe running events.</p><p class="source"><a href="https://www.youtube.com/watch?v=Et-EP6o6yCE&amp;t=220s">Previews · 3:40</a><a href="https://www.youtube.com/watch?v=Et-EP6o6yCE&amp;t=222s">Hub return · 3:42</a></p></article>
+      </section>
+      <section id="publisher" aria-labelledby="publisher-title">
+        <p class="overline">Documented by Rollic</p><h2 id="publisher-title">Beyond the recorded route</h2>
+        <p class="intro">Rollic’s iOS help pages describe what opens these paths and what players receive. The articles and the recording may cover different releases.</p>
+        <div class="cards">
+          <article class="card"><h3>Shop, ads and lives</h3><p>The home coin bar opens the shop. Rollic describes a post-win ad that doubles coins and a separate ad for one life. A life also replenishes every 30 minutes, up to five under the usual rules.</p><p class="source"><a href="https://rollic.helpshift.com/hc/en/13-bus-jam/faq/349-how-can-i-earn-free-coins/?p=ios">Coins and shop</a><a href="https://rollic.helpshift.com/hc/en/13-bus-jam/faq/332-how-can-i-get-lives/?p=ios">Lives</a></p></article>
+          <article class="card"><h3>Tools and assistance</h3><p>Rollic lists Undo, Extra Tile, Color Picker and Extra Bus. Its guide places the Color Blind toggle in Settings and limits its effect to levels. Sound and vibration have their own switches. Rollic also directs players from Settings through Contact Us to support chat.</p><p class="source"><a href="https://rollic.helpshift.com/hc/en/13-bus-jam/faq/333-what-are-the-boosters-how-can-i-use-them/?p=ios">Booster actions</a><a href="https://rollic.helpshift.com/hc/en/13-bus-jam/faq/450-how-can-i-enable-color-blind-assist/?p=ios">Color Blind assist</a><a href="https://rollic.helpshift.com/hc/en/13-bus-jam/faq/337-how-can-i-enable-disable-sound/?p=ios">Sound</a><a href="https://rollic.helpshift.com/hc/en/13-bus-jam/faq/336-how-can-i-enable-disable-vibration-haptics/?p=ios">Vibration</a><a href="https://apps.apple.com/us/app/bus-jam/id6450176534?platform=iphone&amp;see-all=reviews">Support reply</a></p></article>
+          <article class="card"><h3>Event gates</h3><p>Rollic places Passenger Rush at level 31. Matching riders count toward rewards when a level is won. At level 35, Bus Pass offers ticket milestones and a paid track with extra rewards. Its benefits expire at month end.</p><p class="source"><a href="https://rollic.helpshift.com/hc/en/13-bus-jam/faq/340-passenger-rush/?p=ios">Passenger Rush</a><a href="https://rollic.helpshift.com/hc/en/13-bus-jam/faq/447-bus-pass/?p=ios">Bus Pass</a></p></article>
+          <article class="card"><h3>Progress and returning</h3><p>Rollic says that quitting after the completion screen saves the level and that players cannot replay completed levels. Those two rules explain the hub’s focus on the next numbered board.</p><p class="source"><a href="https://rollic.helpshift.com/hc/en/13-bus-jam/faq/338-will-my-progress-be-saved-if-i-quit-the-game-after-finishing-a-level/?p=ios">Save boundary</a><a href="https://rollic.helpshift.com/hc/en/13-bus-jam/faq/334-how-do-i-replay-the-levels-that-i-ve-already-played/?p=ios">Completed levels</a></p></article>
+        </div>
+      </section>
+      <section id="gaps" aria-labelledby="gaps-title"><p class="overline">Unverified on iPhone</p><h2 id="gaps-title">The paths still to walk</h2>
+        <p class="scope">A versioned iPhone session would establish first launch and consent, whether the gear pauses a live board, the Settings and support return paths, using the last booster, shop close and purchase restoration, ad refusal or unavailability, unlocking and equipping a skin, event claims, and reopening mid-level. The App Store’s promotional images also show vehicles; the recorded Bus Skins screen provides the stronger evidence for how selection is presented. <a href="https://apps.apple.com/us/app/bus-jam/id6450176534">US App Store listing</a></p>
+      </section>
+      <section id="tests" aria-labelledby="tests-title"><p class="overline">Design proposals</p><h2 id="tests-title">Three tests for Low Bridge</h2>
+        <div class="proposal"><h3>Teach the first crossing through its result.</h3><p>Compare an unprompted first harbor with a version that cues one reachable dock. On a fresh save, observe whether players can explain how the ferry load changed and choose their next crossing unaided.</p></div>
+        <div class="proposal"><h3>Keep a blocked route recoverable.</h3><p>Load the ferry in the wrong order, try a blocked crossing, then use Undo. Check that players see the failed constraint, retain their move until Undo, and can cancel Restart without losing the board.</p></div>
+        <div class="proposal"><h3>Make the next session predictable.</h3><p>Finish a harbor and reopen immediately, then repeat the interruption halfway through another harbor. Compare the visible harbor, completion marks and last committed crossing with the state the player left.</p></div>
+      </section>
+    </main>
+    <footer><span>Low Bridge Studio · 12 December 2026</span><a href="../">Studio dashboard</a></footer>
+  </div>
+</body>
+</html>
