@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T21:01:42Z",
+  "heartbeatAt": "2026-12-11T21:03:07Z",
   "state": "running",
-  "phase": "New features are on hold for a release repair and independent iPhone QA",
+  "phase": "Native iPhone build · New features are on hold for release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T21:01:40Z",
+  "lastActivityAt": "2026-12-11T21:02:36Z",
   "current": [
     {
       "id": "",
       "title": "Native iPhone build",
       "role": "Native engineering",
-      "status": "in_progress",
-      "updatedAt": "2026-12-11T21:00:22Z"
+      "status": "working",
+      "updatedAt": "2026-12-11T21:02:36Z"
     },
     {
       "id": "",
-      "title": "Native mobile production",
-      "role": "Game research",
-      "status": "in_progress",
-      "updatedAt": "2026-12-11T20:46:16Z"
+      "title": "Readable text after returning to the game",
+      "role": "Production",
+      "status": "working",
+      "updatedAt": "2026-12-11T21:02:11Z"
     },
     {
       "id": "",
@@ -29,10 +29,10 @@
     },
     {
       "id": "",
-      "title": "Native mobile production",
+      "title": "Bus Jam iPhone interface walkthrough",
       "role": "Mobile UX",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T20:56:29Z"
+      "status": "awaiting_worker",
+      "updatedAt": "2026-12-11T21:02:24Z"
     },
     {
       "id": "",
@@ -64,6 +64,13 @@
     }
   ],
   "completed": [
+    {
+      "id": "",
+      "title": "Bus Jam iPhone interface research",
+      "role": "Game research",
+      "status": "done",
+      "updatedAt": "2026-12-11T21:02:04Z"
+    },
     {
       "id": "",
       "title": "Native mobile production",
@@ -113,19 +120,13 @@
       "status": "done",
       "updatedAt": "2026-12-11T15:46:15Z",
       "githubIssue": 2
-    },
-    {
-      "id": "",
-      "title": "Readable Ferry Load",
-      "role": "Mobile interface",
-      "status": "done",
-      "updatedAt": "2026-12-11T15:37:33Z"
     }
   ],
   "counts": {
     "active": 2,
-    "queued": 12,
-    "completed": 25
+    "queued": 1,
+    "blocked": 9,
+    "completed": 26
   },
   "staleAfterSeconds": 900
 }

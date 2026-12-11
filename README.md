@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> New features are on hold for a release repair and independent iPhone QA
+> Native iPhone build · New features are on hold for release QA
 >
-> Last check-in **12 Dec 2026, 01:01 Yerevan**.
-> Next check-in due by **12 Dec 2026, 01:16 Yerevan**.
+> Last check-in **12 Dec 2026, 01:03 Yerevan**.
+> Next check-in due by **12 Dec 2026, 01:18 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,16 +18,16 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**2** active · **12** queued · **25** completed
+**2** active · **1** queued · **26** completed
 
 - **Native iPhone build**  
-  Native engineering · In progress · 12 Dec 2026, 01:00 Yerevan
-- **Native mobile production**  
-  Game research · In progress · 12 Dec 2026, 00:46 Yerevan
+  Native engineering · Working · 12 Dec 2026, 01:02 Yerevan
+- **Readable text after returning to the game**  
+  Production · Working · 12 Dec 2026, 01:02 Yerevan
 - **Readable text after returning to the game**  
   Native engineering · Todo · 12 Dec 2026, 01:01 Yerevan
-- **Native mobile production**  
-  Mobile UX · Blocked · 12 Dec 2026, 00:56 Yerevan
+- **Bus Jam iPhone interface walkthrough**  
+  Mobile UX · Awaiting worker · 12 Dec 2026, 01:02 Yerevan
 - **Native mobile production**  
   Game design · Blocked · 12 Dec 2026, 00:56 Yerevan
 - **Native mobile production**  
@@ -39,8 +39,10 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 01:01 Yerevan**.
+Latest recorded activity **12 Dec 2026, 01:02 Yerevan**.
 
+- **Bus Jam iPhone interface research**  
+  Game research · Done · 12 Dec 2026, 01:02 Yerevan
 - **Native mobile production**  
   Game design · Done · 12 Dec 2026, 00:57 Yerevan
 - **Native mobile production**  
@@ -55,8 +57,6 @@ Latest recorded activity **12 Dec 2026, 01:01 Yerevan**.
   Production · Done · 11 Dec 2026, 20:19 Yerevan
 - **[Director’s mobile request](https://github.com/areg06/low-bridge-studio/issues/2)**  
   Production · Done · 11 Dec 2026, 19:46 Yerevan
-- **Readable Ferry Load**  
-  Mobile interface · Done · 11 Dec 2026, 19:37 Yerevan
 
 ## Playtesting
 
