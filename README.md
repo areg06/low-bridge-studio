@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> Native mobile production
+> Channel Load Check
 >
-> Last check-in **11 Dec 2026, 22:36 Yerevan**.
-> Next check-in due by **11 Dec 2026, 22:51 Yerevan**.
+> Last check-in **11 Dec 2026, 22:54 Yerevan**.
+> Next check-in due by **11 Dec 2026, 23:09 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,20 +18,20 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**3** active · **5** queued · **25** completed
+**2** active · **6** queued · **25** completed
 
 - **Native mobile production**  
-  Mobile interface · In progress · 11 Dec 2026, 22:17 Yerevan
-- **Readable Ferry Load**  
-  Native engineering · In progress · 11 Dec 2026, 22:17 Yerevan
+  Mobile interface · In progress · 11 Dec 2026, 22:54 Yerevan
 - **Channel Load Check**  
   Playtest and QA · In progress · 11 Dec 2026, 22:17 Yerevan
-- **Readable text after returning to the game**  
-  Native engineering · Blocked · 11 Dec 2026, 22:36 Yerevan
-- **Undo Receipt**  
-  Playtest and QA · Blocked · 11 Dec 2026, 22:36 Yerevan
 - **Channel Load Check**  
-  Native engineering · Blocked · 11 Dec 2026, 22:36 Yerevan
+  Native engineering · Blocked · 11 Dec 2026, 22:54 Yerevan
+- **Undo Receipt**  
+  Playtest and QA · Blocked · 11 Dec 2026, 22:54 Yerevan
+- **Readable text after returning to the game**  
+  Native engineering · Blocked · 11 Dec 2026, 22:54 Yerevan
+- **Readable Ferry Load**  
+  Native engineering · Blocked · 11 Dec 2026, 22:54 Yerevan
 - **Readable text after returning to the game**  
   Production · Blocked · 11 Dec 2026, 21:42 Yerevan
 - **[First-player UX fix plan](https://github.com/areg06/low-bridge-studio/issues/1)**  
@@ -39,7 +39,7 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Recently completed
 
-Latest recorded activity **11 Dec 2026, 22:36 Yerevan**.
+Latest recorded activity **11 Dec 2026, 22:54 Yerevan**.
 
 - **Native mobile production**  
   Game design · Done · 11 Dec 2026, 22:19 Yerevan

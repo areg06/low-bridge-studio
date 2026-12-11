@@ -1,24 +1,17 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T18:36:44Z",
+  "heartbeatAt": "2026-12-11T18:54:19Z",
   "state": "running",
-  "phase": "Native mobile production",
+  "phase": "Channel Load Check",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T18:36:23Z",
+  "lastActivityAt": "2026-12-11T18:54:08Z",
   "current": [
     {
       "id": "",
       "title": "Native mobile production",
       "role": "Mobile interface",
       "status": "in_progress",
-      "updatedAt": "2026-12-11T18:17:36Z"
-    },
-    {
-      "id": "",
-      "title": "Readable Ferry Load",
-      "role": "Native engineering",
-      "status": "in_progress",
-      "updatedAt": "2026-12-11T18:17:36Z"
+      "updatedAt": "2026-12-11T18:54:08Z"
     },
     {
       "id": "",
@@ -29,24 +22,31 @@
     },
     {
       "id": "",
-      "title": "Readable text after returning to the game",
+      "title": "Channel Load Check",
       "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-11T18:36:23Z"
+      "updatedAt": "2026-12-11T18:54:08Z"
     },
     {
       "id": "",
       "title": "Undo Receipt",
       "role": "Playtest and QA",
       "status": "blocked",
-      "updatedAt": "2026-12-11T18:36:23Z"
+      "updatedAt": "2026-12-11T18:54:08Z"
     },
     {
       "id": "",
-      "title": "Channel Load Check",
+      "title": "Readable text after returning to the game",
       "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-11T18:36:23Z"
+      "updatedAt": "2026-12-11T18:54:08Z"
+    },
+    {
+      "id": "",
+      "title": "Readable Ferry Load",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T18:54:08Z"
     },
     {
       "id": "",
@@ -124,8 +124,8 @@
     }
   ],
   "counts": {
-    "active": 3,
-    "queued": 5,
+    "active": 2,
+    "queued": 6,
     "completed": 25
   },
   "staleAfterSeconds": 900
