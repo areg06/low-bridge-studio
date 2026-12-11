@@ -1,0 +1,21 @@
+name: Give the studio a task
+description: Request a change to Low Bridge or suggest an improvement.
+labels: ["studio-task"]
+body:
+  - type: markdown
+    attributes:
+      value: "This request is public. The studio director’s requests enter production automatically. Visitor suggestions stay here for the director to review."
+  - type: textarea
+    id: request
+    attributes:
+      label: What should change?
+      description: Describe the player experience or the issue you encountered.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: How would you know it worked?
+      description: Include an example or what you expect to see.
+    validations:
+      required: false

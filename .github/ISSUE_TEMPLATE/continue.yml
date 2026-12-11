@@ -1,0 +1,15 @@
+name: Continue the studio
+description: Director control to resume the production loop.
+title: "Continue studio"
+labels: ["studio-continue"]
+body:
+  - type: markdown
+    attributes:
+      value: "Only the repository owner can activate this command. Keep the prefilled issue title exactly as shown."
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Continue production
+      options:
+        - label: Resume the studio's production loop.
+          required: true

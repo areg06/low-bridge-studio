@@ -1,0 +1,39 @@
+name: Recheck studio heartbeat
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - reports/first-player-journey.html
+      - tools/render_dashboard.py
+permissions:
+  contents: write
+concurrency:
+  group: refresh-studio-markdown
+  cancel-in-progress: false
+jobs:
+  freshness:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Update the landing page if its public status changed
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3; do
+            git fetch --depth=1 origin main
+            git reset --hard origin/main
+            python3 tools/render_dashboard.py > README.md
+            if git diff --quiet -- README.md; then exit 0; fi
+            git add README.md
+            git commit -m 'Refresh studio dashboard'
+            if git push origin HEAD:main; then exit 0; fi
+            sleep "$attempt"
+          done
+          exit 1

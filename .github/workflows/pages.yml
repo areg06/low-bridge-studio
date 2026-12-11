@@ -1,0 +1,46 @@
+name: Publish studio page
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - index.html
+      - app.js
+      - styles.css
+      - fonts/**
+      - reports/**
+      - .github/workflows/pages.yml
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: studio-pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/configure-pages@v6
+      - name: Stage the public dashboard
+        shell: bash
+        run: |
+          set -eu
+          mkdir -p build/data
+          cp index.html styles.css app.js build/
+          cp -R fonts build/fonts
+          if [ -f data/status.json ]; then cp data/status.json build/data/; fi
+          if [ -f reports/first-player-journey.html ]; then
+            mkdir -p build/reports
+            cp reports/first-player-journey.html build/reports/
+            if [ -d reports/media ]; then cp -R reports/media build/reports/media; fi
+          fi
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: build
+      - uses: actions/deploy-pages@v5
+        id: deployment

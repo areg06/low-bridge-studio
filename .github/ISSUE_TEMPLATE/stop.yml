@@ -1,0 +1,15 @@
+name: Stop the studio
+description: Director control to stop the production loop.
+title: "Stop studio"
+labels: ["studio-stop"]
+body:
+  - type: markdown
+    attributes:
+      value: "Only the repository owner can activate this command. Keep the prefilled issue title exactly as shown. The studio stops taking work and cancels outstanding production jobs."
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Stop production
+      options:
+        - label: Stop the studio and cancel its outstanding jobs.
+          required: true
