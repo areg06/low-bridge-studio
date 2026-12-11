@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T20:54:26Z",
+  "heartbeatAt": "2026-12-11T20:55:55Z",
   "state": "running",
   "phase": "New features are on hold for a release repair and independent iPhone QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T20:53:47Z",
+  "lastActivityAt": "2026-12-11T20:55:54Z",
   "current": [
     {
       "id": "",
@@ -22,45 +22,45 @@
     },
     {
       "id": "",
-      "title": "Channel Load Check",
-      "role": "Playtest and QA",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T20:53:42Z"
-    },
-    {
-      "id": "",
       "title": "Native mobile production",
       "role": "Mobile UX",
       "status": "blocked",
-      "updatedAt": "2026-12-11T20:49:56Z"
+      "updatedAt": "2026-12-11T20:55:54Z"
     },
     {
       "id": "",
-      "title": "Native mobile production",
-      "role": "Mobile interface",
+      "title": "Channel Load Check",
+      "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-11T20:40:13Z"
+      "updatedAt": "2026-12-11T20:55:14Z"
     },
     {
       "id": "",
       "title": "Readable Ferry Load",
       "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-11T20:40:13Z"
+      "updatedAt": "2026-12-11T20:55:13Z"
     },
     {
       "id": "",
-      "title": "Channel Load Check",
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T20:55:13Z"
+    },
+    {
+      "id": "",
+      "title": "Safe Harbor Browsing",
       "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-11T20:40:12Z"
+      "updatedAt": "2026-12-11T20:55:13Z"
     },
     {
       "id": "",
-      "title": "Undo Receipt",
-      "role": "Playtest and QA",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T20:40:12Z"
+      "title": "Readable text after returning to the game",
+      "role": "Native engineering",
+      "status": "todo",
+      "updatedAt": "2026-12-11T20:54:45Z"
     }
   ],
   "completed": [
