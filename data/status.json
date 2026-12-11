@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T16:21:46Z",
+  "heartbeatAt": "2026-12-11T16:23:08Z",
   "state": "running",
   "phase": "First-player UX fix plan",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T16:21:18Z",
+  "lastActivityAt": "2026-12-11T16:22:55Z",
   "current": [
     {
       "id": "",
@@ -12,20 +12,6 @@
       "role": "Playtest and QA",
       "status": "in_progress",
       "updatedAt": "2026-12-11T16:11:25Z"
-    },
-    {
-      "id": "",
-      "title": "Safe Harbor Browsing",
-      "role": "Mobile interface",
-      "status": "in_progress",
-      "updatedAt": "2026-12-11T16:10:09Z"
-    },
-    {
-      "id": "",
-      "title": "Replay and saved progress",
-      "role": "Game research",
-      "status": "in_progress",
-      "updatedAt": "2026-12-11T16:10:09Z"
     },
     {
       "id": "",
@@ -58,6 +44,20 @@
     }
   ],
   "completed": [
+    {
+      "id": "",
+      "title": "Replay and saved progress",
+      "role": "Game research",
+      "status": "done",
+      "updatedAt": "2026-12-11T16:22:55Z"
+    },
+    {
+      "id": "",
+      "title": "Safe Harbor Browsing",
+      "role": "Mobile interface",
+      "status": "done",
+      "updatedAt": "2026-12-11T16:22:01Z"
+    },
     {
       "id": "",
       "title": "First-player UX examination",
@@ -100,26 +100,12 @@
       "role": "Game design",
       "status": "done",
       "updatedAt": "2026-12-11T15:33:17Z"
-    },
-    {
-      "id": "",
-      "title": "Undo Receipt",
-      "role": "Native engineering",
-      "status": "done",
-      "updatedAt": "2026-12-11T15:31:00Z"
-    },
-    {
-      "id": "",
-      "title": "Boarding and passenger feedback",
-      "role": "Mobile interface",
-      "status": "done",
-      "updatedAt": "2026-12-11T15:29:03Z"
     }
   ],
   "counts": {
-    "active": 3,
+    "active": 1,
     "queued": 4,
-    "completed": 22
+    "completed": 24
   },
   "staleAfterSeconds": 900
 }
