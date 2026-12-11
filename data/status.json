@@ -1,18 +1,11 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T18:19:01Z",
+  "heartbeatAt": "2026-12-11T18:20:30Z",
   "state": "running",
   "phase": "Native mobile production",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T18:17:37Z",
+  "lastActivityAt": "2026-12-11T18:19:53Z",
   "current": [
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Game design",
-      "status": "in_progress",
-      "updatedAt": "2026-12-11T18:17:37Z"
-    },
     {
       "id": "",
       "title": "Native mobile production",
@@ -39,7 +32,7 @@
       "title": "Channel Load Check",
       "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-11T18:15:53Z"
+      "updatedAt": "2026-12-11T18:19:53Z"
     },
     {
       "id": "",
@@ -61,9 +54,24 @@
       "role": "Production",
       "status": "blocked",
       "updatedAt": "2026-12-11T17:42:43Z"
+    },
+    {
+      "id": "",
+      "title": "First-player UX fix plan",
+      "role": "Production",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T16:23:53Z",
+      "githubIssue": 1
     }
   ],
   "completed": [
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Game design",
+      "status": "done",
+      "updatedAt": "2026-12-11T18:19:46Z"
+    },
     {
       "id": "",
       "title": "Replay and saved progress",
@@ -113,19 +121,12 @@
       "role": "Mobile interface",
       "status": "done",
       "updatedAt": "2026-12-11T15:37:33Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Game design",
-      "status": "done",
-      "updatedAt": "2026-12-11T15:33:17Z"
     }
   ],
   "counts": {
-    "active": 4,
+    "active": 3,
     "queued": 5,
-    "completed": 24
+    "completed": 25
   },
   "staleAfterSeconds": 900
 }
