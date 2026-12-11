@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T16:04:18Z",
+  "heartbeatAt": "2026-12-11T16:05:45Z",
   "state": "running",
   "phase": "First-player UX examination",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T16:04:12Z",
+  "lastActivityAt": "2026-12-11T16:05:42Z",
   "current": [
     {
       "id": "",
       "title": "First-player UX examination",
       "role": "Mobile UX",
-      "status": "in_review",
-      "updatedAt": "2026-12-11T16:04:12Z"
+      "status": "in_progress",
+      "updatedAt": "2026-12-11T16:04:32Z"
     },
     {
       "id": "",
@@ -38,8 +38,8 @@
       "id": "",
       "title": "First-player UX examination",
       "role": "Production",
-      "status": "in_progress",
-      "updatedAt": "2026-12-11T15:46:12Z",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T16:05:42Z",
       "githubIssue": 1
     },
     {
@@ -124,8 +124,8 @@
     }
   ],
   "counts": {
-    "active": 5,
-    "queued": 4,
+    "active": 4,
+    "queued": 5,
     "completed": 20
   },
   "staleAfterSeconds": 900
