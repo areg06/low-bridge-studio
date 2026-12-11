@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T15:57:54Z",
+  "heartbeatAt": "2026-12-11T15:59:23Z",
   "state": "running",
-  "phase": "Building the native iPhone app",
+  "phase": "Harbor puzzles and level progression",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T15:57:06Z",
+  "lastActivityAt": "2026-12-11T15:58:07Z",
   "current": [
+    {
+      "id": "",
+      "title": "First-player UX examination",
+      "role": "Mobile UX",
+      "status": "in_review",
+      "updatedAt": "2026-12-11T15:58:07Z"
+    },
     {
       "id": "",
       "title": "Channel Load Check",
       "role": "Native engineering",
       "status": "in_review",
       "updatedAt": "2026-12-11T15:57:06Z"
-    },
-    {
-      "id": "",
-      "title": "First-player UX examination",
-      "role": "Mobile UX",
-      "status": "in_progress",
-      "updatedAt": "2026-12-11T15:56:47Z"
     },
     {
       "id": "",
