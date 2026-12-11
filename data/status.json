@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T16:10:41Z",
+  "heartbeatAt": "2026-12-11T16:12:03Z",
   "state": "running",
-  "phase": "First-player UX examination",
+  "phase": "Undo Receipt",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T16:10:38Z",
+  "lastActivityAt": "2026-12-11T16:11:36Z",
   "current": [
     {
       "id": "",
-      "title": "First-player UX examination",
-      "role": "Mobile UX",
+      "title": "Undo Receipt",
+      "role": "Playtest and QA",
       "status": "in_progress",
-      "updatedAt": "2026-12-11T16:10:32Z"
+      "updatedAt": "2026-12-11T16:11:25Z"
     },
     {
       "id": "",
@@ -67,6 +67,13 @@
   "completed": [
     {
       "id": "",
+      "title": "First-player UX examination",
+      "role": "Mobile UX",
+      "status": "done",
+      "updatedAt": "2026-12-11T16:11:36Z"
+    },
+    {
+      "id": "",
       "title": "Native mobile production",
       "role": "Game design",
       "status": "done",
@@ -114,19 +121,12 @@
       "role": "Game design",
       "status": "done",
       "updatedAt": "2026-12-11T15:26:27Z"
-    },
-    {
-      "id": "",
-      "title": "Channel Load Check",
-      "role": "Gameplay engineering",
-      "status": "done",
-      "updatedAt": "2026-12-11T15:26:19Z"
     }
   ],
   "counts": {
     "active": 4,
-    "queued": 5,
-    "completed": 20
+    "queued": 4,
+    "completed": 21
   },
   "staleAfterSeconds": 900
 }
