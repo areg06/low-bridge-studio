@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> Channel Load Check
+> Building the native iPhone app
 >
-> Last check-in **11 Dec 2026, 20:28 Yerevan**.
-> Next check-in due by **11 Dec 2026, 20:43 Yerevan**.
+> Last check-in **11 Dec 2026, 20:32 Yerevan**.
+> Next check-in due by **11 Dec 2026, 20:47 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 

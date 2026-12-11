@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T16:28:50Z",
+  "heartbeatAt": "2026-12-11T16:32:47Z",
   "state": "running",
-  "phase": "Channel Load Check",
+  "phase": "Building the native iPhone app",
   "stopReason": null,
   "lastActivityAt": "2026-12-11T16:28:13Z",
   "current": [
