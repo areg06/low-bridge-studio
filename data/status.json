@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T21:13:09Z",
+  "heartbeatAt": "2026-12-11T21:14:19Z",
   "state": "running",
   "phase": "First-player UX fix plan · New features are on hold for release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T21:12:12Z",
+  "lastActivityAt": "2026-12-11T21:13:11Z",
   "current": [
     {
       "id": "",
@@ -26,14 +26,14 @@
       "title": "Readable text after returning to the game",
       "role": "Playtest and QA",
       "status": "todo",
-      "updatedAt": "2026-12-11T21:10:36Z"
+      "updatedAt": "2026-12-11T21:13:11Z"
     },
     {
       "id": "",
       "title": "Readable text after returning to the game",
-      "role": "Native engineering",
-      "status": "todo",
-      "updatedAt": "2026-12-11T21:10:34Z"
+      "role": "Production",
+      "status": "in_review",
+      "updatedAt": "2026-12-11T21:13:10Z"
     },
     {
       "id": "",
@@ -124,7 +124,7 @@
   ],
   "counts": {
     "active": 2,
-    "queued": 2,
+    "queued": 1,
     "blocked": 8,
     "completed": 27
   },
