@@ -1,11 +1,25 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T20:45:59Z",
+  "heartbeatAt": "2026-12-11T20:47:27Z",
   "state": "running",
-  "phase": "Native iPhone build",
+  "phase": "New features are on hold for a release repair and independent iPhone QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T20:40:13Z",
+  "lastActivityAt": "2026-12-11T20:46:16Z",
   "current": [
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Mobile UX",
+      "status": "in_progress",
+      "updatedAt": "2026-12-11T20:46:16Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Game research",
+      "status": "in_progress",
+      "updatedAt": "2026-12-11T20:46:16Z"
+    },
     {
       "id": "",
       "title": "Native iPhone build",
@@ -47,20 +61,6 @@
       "role": "Native engineering",
       "status": "blocked",
       "updatedAt": "2026-12-11T20:40:12Z"
-    },
-    {
-      "id": "",
-      "title": "Safe Harbor Browsing",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T20:40:11Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T20:40:11Z"
     }
   ],
   "completed": [
@@ -123,7 +123,7 @@
     }
   ],
   "counts": {
-    "active": 1,
+    "active": 3,
     "queued": 11,
     "completed": 25
   },
