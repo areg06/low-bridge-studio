@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> Harbor puzzles and level progression
+> Building the native iPhone app
 >
-> Last check-in **11 Dec 2026, 19:59 Yerevan**.
-> Next check-in due by **11 Dec 2026, 20:14 Yerevan**.
+> Last check-in **11 Dec 2026, 20:02 Yerevan**.
+> Next check-in due by **11 Dec 2026, 20:17 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,8 +18,10 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**4** active · **1** queued · **20** completed
+**5** active · **1** queued · **20** completed
 
+- **Harbor puzzles and level progression**  
+  Game research · In progress · 11 Dec 2026, 20:02 Yerevan
 - **First-player UX examination**  
   Mobile UX · In review · 11 Dec 2026, 19:58 Yerevan
 - **Channel Load Check**  
@@ -33,7 +35,7 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Recently completed
 
-Latest recorded activity **11 Dec 2026, 19:58 Yerevan**.
+Latest recorded activity **11 Dec 2026, 20:02 Yerevan**.
 
 - **Native mobile production**  
   Game design · Done · 11 Dec 2026, 19:53 Yerevan

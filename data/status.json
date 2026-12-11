@@ -1,11 +1,18 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T15:59:23Z",
+  "heartbeatAt": "2026-12-11T16:02:51Z",
   "state": "running",
-  "phase": "Harbor puzzles and level progression",
+  "phase": "Building the native iPhone app",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T15:58:07Z",
+  "lastActivityAt": "2026-12-11T16:02:35Z",
   "current": [
+    {
+      "id": "",
+      "title": "Harbor puzzles and level progression",
+      "role": "Game research",
+      "status": "in_progress",
+      "updatedAt": "2026-12-11T16:02:35Z"
+    },
     {
       "id": "",
       "title": "First-player UX examination",
@@ -103,7 +110,7 @@
     }
   ],
   "counts": {
-    "active": 4,
+    "active": 5,
     "queued": 1,
     "completed": 20
   },
