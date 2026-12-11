@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T17:45:55Z",
+  "heartbeatAt": "2026-12-11T17:48:01Z",
   "state": "running",
   "phase": "Channel Load Check",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T17:45:32Z",
+  "lastActivityAt": "2026-12-11T17:47:34Z",
   "current": [
     {
       "id": "",
@@ -22,17 +22,17 @@
     },
     {
       "id": "",
+      "title": "Readable text after returning to the game",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T17:47:34Z"
+    },
+    {
+      "id": "",
       "title": "Undo Receipt",
       "role": "Playtest and QA",
       "status": "blocked",
       "updatedAt": "2026-12-11T17:45:32Z"
-    },
-    {
-      "id": "",
-      "title": "Readable text after returning to the game",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T17:43:36Z"
     },
     {
       "id": "",
