@@ -1,24 +1,17 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T21:06:43Z",
+  "heartbeatAt": "2026-12-11T21:07:57Z",
   "state": "running",
   "phase": "Readable text after returning to the game · New features are on hold for release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T21:06:35Z",
+  "lastActivityAt": "2026-12-11T21:07:55Z",
   "current": [
     {
       "id": "",
       "title": "Readable text after returning to the game",
       "role": "Production",
       "status": "working",
-      "updatedAt": "2026-12-11T21:06:35Z"
-    },
-    {
-      "id": "",
-      "title": "Bus Jam iPhone interface walkthrough",
-      "role": "Mobile UX",
-      "status": "working",
-      "updatedAt": "2026-12-11T21:05:54Z"
+      "updatedAt": "2026-12-11T21:07:45Z"
     },
     {
       "id": "",
@@ -26,6 +19,13 @@
       "role": "Native engineering",
       "status": "working",
       "updatedAt": "2026-12-11T21:04:11Z"
+    },
+    {
+      "id": "",
+      "title": "Touch controls and accessibility",
+      "role": "Mobile interface",
+      "status": "backlog",
+      "updatedAt": "2026-12-11T21:07:08Z"
     },
     {
       "id": "",
@@ -64,6 +64,13 @@
     }
   ],
   "completed": [
+    {
+      "id": "",
+      "title": "Bus Jam iPhone interface walkthrough",
+      "role": "Mobile UX",
+      "status": "done",
+      "updatedAt": "2026-12-11T21:07:55Z"
+    },
     {
       "id": "",
       "title": "Bus Jam iPhone interface research",
@@ -112,21 +119,13 @@
       "role": "Production",
       "status": "done",
       "updatedAt": "2026-12-11T16:19:07Z"
-    },
-    {
-      "id": "",
-      "title": "Director’s mobile request",
-      "role": "Production",
-      "status": "done",
-      "updatedAt": "2026-12-11T15:46:15Z",
-      "githubIssue": 2
     }
   ],
   "counts": {
-    "active": 3,
-    "queued": 1,
+    "active": 2,
+    "queued": 2,
     "blocked": 9,
-    "completed": 26
+    "completed": 27
   },
   "staleAfterSeconds": 900
 }
