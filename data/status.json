@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T16:13:26Z",
+  "heartbeatAt": "2026-12-11T16:14:49Z",
   "state": "running",
-  "phase": "Channel Load Check",
+  "phase": "First-player UX examination",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T16:12:38Z",
+  "lastActivityAt": "2026-12-11T16:14:33Z",
   "current": [
     {
       "id": "",
@@ -29,18 +29,18 @@
     },
     {
       "id": "",
+      "title": "First-player UX examination",
+      "role": "Production",
+      "status": "todo",
+      "updatedAt": "2026-12-11T16:14:33Z",
+      "githubIssue": 1
+    },
+    {
+      "id": "",
       "title": "Channel Load Check",
       "role": "Native engineering",
       "status": "todo",
       "updatedAt": "2026-12-11T16:12:38Z"
-    },
-    {
-      "id": "",
-      "title": "First-player UX examination",
-      "role": "Production",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T16:12:38Z",
-      "githubIssue": 1
     },
     {
       "id": "",
