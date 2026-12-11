@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T21:15:30Z",
+  "heartbeatAt": "2026-12-11T21:16:39Z",
   "state": "running",
   "phase": "First-player UX fix plan · New features are on hold for release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T21:15:22Z",
+  "lastActivityAt": "2026-12-11T21:16:14Z",
   "current": [
     {
       "id": "",
       "title": "First-player UX fix plan",
       "role": "Production",
       "status": "working",
-      "updatedAt": "2026-12-11T21:11:56Z",
+      "updatedAt": "2026-12-11T21:15:53Z",
       "githubIssue": 1
     },
     {
@@ -19,7 +19,7 @@
       "title": "Touch controls and accessibility",
       "role": "Mobile interface",
       "status": "working",
-      "updatedAt": "2026-12-11T21:11:37Z"
+      "updatedAt": "2026-12-11T21:15:38Z"
     },
     {
       "id": "",
@@ -27,13 +27,6 @@
       "role": "Playtest and QA",
       "status": "todo",
       "updatedAt": "2026-12-11T21:14:53Z"
-    },
-    {
-      "id": "",
-      "title": "Readable text after returning to the game",
-      "role": "Production",
-      "status": "in_review",
-      "updatedAt": "2026-12-11T21:13:10Z"
     },
     {
       "id": "",
@@ -62,9 +55,23 @@
       "role": "Native engineering",
       "status": "blocked",
       "updatedAt": "2026-12-11T21:10:14Z"
+    },
+    {
+      "id": "",
+      "title": "Channel Load Check",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T21:10:14Z"
     }
   ],
   "completed": [
+    {
+      "id": "",
+      "title": "Readable text after returning to the game",
+      "role": "Production",
+      "status": "done",
+      "updatedAt": "2026-12-11T21:16:14Z"
+    },
     {
       "id": "",
       "title": "Bus Jam iPhone interface walkthrough",
@@ -113,20 +120,13 @@
       "role": "Mobile UX",
       "status": "done",
       "updatedAt": "2026-12-11T16:20:55Z"
-    },
-    {
-      "id": "",
-      "title": "Readable text after returning to the game",
-      "role": "Production",
-      "status": "done",
-      "updatedAt": "2026-12-11T16:19:07Z"
     }
   ],
   "counts": {
     "active": 2,
     "queued": 1,
     "blocked": 9,
-    "completed": 27
+    "completed": 28
   },
   "staleAfterSeconds": 900
 }

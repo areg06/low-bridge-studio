@@ -5,8 +5,8 @@
 >
 > First-player UX fix plan · New features are on hold for release QA
 >
-> Last check-in **12 Dec 2026, 01:15 Yerevan**.
-> Next check-in due by **12 Dec 2026, 01:30 Yerevan**.
+> Last check-in **12 Dec 2026, 01:16 Yerevan**.
+> Next check-in due by **12 Dec 2026, 01:31 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,16 +18,14 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**2** active · **1** queued · **27** completed
+**2** active · **1** queued · **28** completed
 
 - **[First-player UX fix plan](https://github.com/areg06/low-bridge-studio/issues/1)**  
-  Production · Working · 12 Dec 2026, 01:11 Yerevan
+  Production · Working · 12 Dec 2026, 01:15 Yerevan
 - **Touch controls and accessibility**  
-  Mobile interface · Working · 12 Dec 2026, 01:11 Yerevan
+  Mobile interface · Working · 12 Dec 2026, 01:15 Yerevan
 - **Readable text after returning to the game**  
   Playtest and QA · Todo · 12 Dec 2026, 01:14 Yerevan
-- **Readable text after returning to the game**  
-  Production · In review · 12 Dec 2026, 01:13 Yerevan
 - **Native iPhone build**  
   Native engineering · Blocked · 12 Dec 2026, 01:15 Yerevan
 - **Undo Receipt**  
@@ -36,11 +34,15 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
   Mobile interface · Blocked · 12 Dec 2026, 01:11 Yerevan
 - **Readable Ferry Load**  
   Native engineering · Blocked · 12 Dec 2026, 01:10 Yerevan
+- **Channel Load Check**  
+  Native engineering · Blocked · 12 Dec 2026, 01:10 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 01:15 Yerevan**.
+Latest recorded activity **12 Dec 2026, 01:16 Yerevan**.
 
+- **Readable text after returning to the game**  
+  Production · Done · 12 Dec 2026, 01:16 Yerevan
 - **Bus Jam iPhone interface walkthrough**  
   Mobile UX · Done · 12 Dec 2026, 01:07 Yerevan
 - **Bus Jam iPhone interface research**  
@@ -55,8 +57,6 @@ Latest recorded activity **12 Dec 2026, 01:15 Yerevan**.
   Mobile interface · Done · 11 Dec 2026, 20:22 Yerevan
 - **First-player UX examination**  
   Mobile UX · Done · 11 Dec 2026, 20:20 Yerevan
-- **Readable text after returning to the game**  
-  Production · Done · 11 Dec 2026, 20:19 Yerevan
 
 ## Playtesting
 
