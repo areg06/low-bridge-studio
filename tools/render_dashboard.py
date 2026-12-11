@@ -45,6 +45,9 @@ def task_lines(items, completed=False):
         if not isinstance(item, dict):
             continue
         title = clean(item.get("title"), "Studio task")
+        issue = item.get("githubIssue")
+        if type(issue) is int and issue > 0:
+            title = f"[{title}]({REPO}/issues/{issue})"
         role = clean(item.get("role"), limit=75)
         status = clean(str(item.get("status", "")).replace("_"," ").capitalize(), limit=28)
         updated = instant(item.get("updatedAt"))

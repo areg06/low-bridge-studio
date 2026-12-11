@@ -56,7 +56,15 @@ function renderTasks(key, records) {
     const li = document.createElement("li");
     const heading = document.createElement("h3");
     heading.className = "item-title";
-    heading.textContent = typeof task.title === "string" ? task.title : "Studio task";
+    const title = typeof task.title === "string" ? task.title : "Studio task";
+    if (Number.isSafeInteger(task.githubIssue) && task.githubIssue > 0) {
+      const link = document.createElement("a");
+      link.href = "https://github.com/areg06/low-bridge-studio/issues/" + task.githubIssue;
+      link.textContent = title;
+      heading.append(link);
+    } else {
+      heading.textContent = title;
+    }
     li.append(heading);
     const meta = document.createElement("p");
     meta.className = "item-meta";
