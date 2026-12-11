@@ -1,38 +1,45 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T16:51:28Z",
+  "heartbeatAt": "2026-12-11T17:41:41Z",
   "state": "running",
   "phase": "Readable text after returning to the game",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T16:45:36Z",
+  "lastActivityAt": "2026-12-11T17:41:32Z",
   "current": [
+    {
+      "id": "",
+      "title": "Channel Load Check",
+      "role": "Playtest and QA",
+      "status": "in_progress",
+      "updatedAt": "2026-12-11T17:41:32Z"
+    },
+    {
+      "id": "",
+      "title": "Channel Load Check",
+      "role": "Native engineering",
+      "status": "in_progress",
+      "updatedAt": "2026-12-11T17:27:05Z"
+    },
+    {
+      "id": "",
+      "title": "Readable text after returning to the game",
+      "role": "Production",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T17:41:32Z"
+    },
     {
       "id": "",
       "title": "Readable text after returning to the game",
       "role": "Native engineering",
-      "status": "in_progress",
-      "updatedAt": "2026-12-11T16:45:36Z"
+      "status": "blocked",
+      "updatedAt": "2026-12-11T17:41:32Z"
     },
     {
       "id": "",
       "title": "Undo Receipt",
       "role": "Playtest and QA",
-      "status": "in_progress",
-      "updatedAt": "2026-12-11T16:28:06Z"
-    },
-    {
-      "id": "",
-      "title": "Channel Load Check",
-      "role": "Native engineering",
-      "status": "todo",
-      "updatedAt": "2026-12-11T16:39:19Z"
-    },
-    {
-      "id": "",
-      "title": "Channel Load Check",
-      "role": "Playtest and QA",
-      "status": "todo",
-      "updatedAt": "2026-12-11T16:38:42Z"
+      "status": "blocked",
+      "updatedAt": "2026-12-11T17:41:32Z"
     },
     {
       "id": "",
@@ -41,13 +48,6 @@
       "status": "blocked",
       "updatedAt": "2026-12-11T16:23:53Z",
       "githubIssue": 1
-    },
-    {
-      "id": "",
-      "title": "Readable text after returning to the game",
-      "role": "Production",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T16:20:44Z"
     }
   ],
   "completed": [
