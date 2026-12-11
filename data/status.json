@@ -1,11 +1,25 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T16:02:51Z",
+  "heartbeatAt": "2026-12-11T16:04:18Z",
   "state": "running",
-  "phase": "Building the native iPhone app",
+  "phase": "First-player UX examination",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T16:02:35Z",
+  "lastActivityAt": "2026-12-11T16:04:12Z",
   "current": [
+    {
+      "id": "",
+      "title": "First-player UX examination",
+      "role": "Mobile UX",
+      "status": "in_review",
+      "updatedAt": "2026-12-11T16:04:12Z"
+    },
+    {
+      "id": "",
+      "title": "Harbor puzzles and level progression",
+      "role": "Mobile interface",
+      "status": "in_progress",
+      "updatedAt": "2026-12-11T16:02:55Z"
+    },
     {
       "id": "",
       "title": "Harbor puzzles and level progression",
@@ -15,24 +29,10 @@
     },
     {
       "id": "",
-      "title": "First-player UX examination",
-      "role": "Mobile UX",
-      "status": "in_review",
-      "updatedAt": "2026-12-11T15:58:07Z"
-    },
-    {
-      "id": "",
       "title": "Channel Load Check",
       "role": "Native engineering",
       "status": "in_review",
       "updatedAt": "2026-12-11T15:57:06Z"
-    },
-    {
-      "id": "",
-      "title": "Harbor puzzles and level progression",
-      "role": "Mobile interface",
-      "status": "in_progress",
-      "updatedAt": "2026-12-11T15:51:17Z"
     },
     {
       "id": "",
@@ -44,10 +44,24 @@
     },
     {
       "id": "",
-      "title": "Undo Receipt",
-      "role": "Playtest and QA",
+      "title": "Native mobile production",
+      "role": "Production",
       "status": "blocked",
-      "updatedAt": "2026-12-11T15:50:37Z"
+      "updatedAt": "2026-12-11T16:03:20Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Production",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T16:03:11Z"
+    },
+    {
+      "id": "",
+      "title": "First-player experience",
+      "role": "Mobile UX",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T16:02:52Z"
     }
   ],
   "completed": [
@@ -111,7 +125,7 @@
   ],
   "counts": {
     "active": 5,
-    "queued": 1,
+    "queued": 4,
     "completed": 20
   },
   "staleAfterSeconds": 900
