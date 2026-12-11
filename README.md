@@ -1,12 +1,12 @@
 # Low Bridge studio
 
-> [!NOTE]
-> **Studio state is unknown**
+> [!TIP]
+> **Studio is running**
 >
-> Studio connection unavailable
+> First-player UX examination
 >
-> Last check-in **11 Dec 2026, 20:09 Yerevan**.
-> Next check-in due by **11 Dec 2026, 20:24 Yerevan**.
+> Last check-in **11 Dec 2026, 20:10 Yerevan**.
+> Next check-in due by **11 Dec 2026, 20:25 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,13 +18,45 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**0** active · **0** queued · **0** completed
+**4** active · **5** queued · **20** completed
 
-No current tasks in this update.
+- **First-player UX examination**  
+  Mobile UX · In progress · 11 Dec 2026, 20:10 Yerevan
+- **Harbor puzzles and level progression**  
+  Mobile interface · In progress · 11 Dec 2026, 20:10 Yerevan
+- **Harbor puzzles and level progression**  
+  Game research · In progress · 11 Dec 2026, 20:10 Yerevan
+- **Channel Load Check**  
+  Native engineering · In review · 11 Dec 2026, 20:10 Yerevan
+- **[First-player UX examination](https://github.com/areg06/low-bridge-studio/issues/1)**  
+  Production · Blocked · 11 Dec 2026, 20:10 Yerevan
+- **Native mobile production**  
+  Production · Blocked · 11 Dec 2026, 20:03 Yerevan
+- **Native mobile production**  
+  Production · Blocked · 11 Dec 2026, 20:03 Yerevan
+- **First-player experience**  
+  Mobile UX · Blocked · 11 Dec 2026, 20:02 Yerevan
 
 ## Recently completed
 
-No completed tasks in this update.
+Latest recorded activity **11 Dec 2026, 20:10 Yerevan**.
+
+- **Native mobile production**  
+  Game design · Done · 11 Dec 2026, 19:53 Yerevan
+- **[Director’s mobile request](https://github.com/areg06/low-bridge-studio/issues/2)**  
+  Production · Done · 11 Dec 2026, 19:46 Yerevan
+- **Readable Ferry Load**  
+  Mobile interface · Done · 11 Dec 2026, 19:37 Yerevan
+- **Native mobile production**  
+  Game design · Done · 11 Dec 2026, 19:33 Yerevan
+- **Undo Receipt**  
+  Native engineering · Done · 11 Dec 2026, 19:31 Yerevan
+- **Boarding and passenger feedback**  
+  Mobile interface · Done · 11 Dec 2026, 19:29 Yerevan
+- **Native mobile production**  
+  Game design · Done · 11 Dec 2026, 19:26 Yerevan
+- **Channel Load Check**  
+  Gameplay engineering · Done · 11 Dec 2026, 19:26 Yerevan
 
 ---
 
