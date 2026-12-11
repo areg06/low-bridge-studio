@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T20:55:55Z",
+  "heartbeatAt": "2026-12-11T20:57:08Z",
   "state": "running",
   "phase": "New features are on hold for a release repair and independent iPhone QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T20:55:54Z",
+  "lastActivityAt": "2026-12-11T20:56:29Z",
   "current": [
     {
       "id": "",
@@ -25,7 +25,21 @@
       "title": "Native mobile production",
       "role": "Mobile UX",
       "status": "blocked",
-      "updatedAt": "2026-12-11T20:55:54Z"
+      "updatedAt": "2026-12-11T20:56:29Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Game design",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T20:56:12Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "blocked",
+      "updatedAt": "2026-12-11T20:56:11Z"
     },
     {
       "id": "",
@@ -47,20 +61,6 @@
       "role": "Mobile interface",
       "status": "blocked",
       "updatedAt": "2026-12-11T20:55:13Z"
-    },
-    {
-      "id": "",
-      "title": "Safe Harbor Browsing",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T20:55:13Z"
-    },
-    {
-      "id": "",
-      "title": "Readable text after returning to the game",
-      "role": "Native engineering",
-      "status": "todo",
-      "updatedAt": "2026-12-11T20:54:45Z"
     }
   ],
   "completed": [
