@@ -1,170 +1,78 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#173f3b">
-  <meta name="description" content="A walkthrough of Low Bridge’s iPhone campaign, with harbor charts, playthrough captures and puzzle verification.">
-  <title>Inside the harbor campaign · Low Bridge Studio</title>
-  <style>
-    @font-face {font-family:"DM Sans";src:url("../fonts/dm-sans.woff2") format("woff2");font-weight:100 900;font-display:swap}
-    @font-face {font-family:"Instrument Serif";src:url("../fonts/instrument-serif.woff2") format("woff2");font-display:swap}
-    :root {--paper:#faf8f0;--ink:#173f3b;--muted:#526963;--line:#cbd3c6;--sea:#dce5d9;--rust:#96432a;color-scheme:light}
-    * {box-sizing:border-box}
-    body {margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "DM Sans",system-ui,sans-serif}
-    h1,h2,h3,p,figure,ul,dl,dd {margin:0}
-    a {color:#145b52;text-underline-offset:.2em;text-decoration-thickness:1px}
-    a:hover {text-decoration-thickness:2px}
-    a:focus-visible {outline:3px solid #c8542c;outline-offset:4px}
-    .frame {width:min(1070px,calc(100% - 52px));margin-inline:auto}
-    .skip {position:absolute;top:-6rem;left:1rem;background:white;padding:12px;z-index:2}
-    .skip:focus {top:1rem}
-    .nav,footer {display:flex;justify-content:space-between;align-items:center;gap:24px;padding:17px 0}
-    .nav {border-bottom:1px solid var(--line)}
-    .nav a,footer a {display:inline-flex;align-items:center;min-height:44px}
-    .identity {font-weight:750;color:var(--ink);text-decoration:none;letter-spacing:-.025em}
-    .hero {display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:clamp(28px,6vw,90px);padding:clamp(30px,6vw,76px) 0}
-    .intro {max-width:660px}
-    .kicker {margin-bottom:15px;color:var(--rust);font-size:.76rem;font-weight:750;letter-spacing:.12em;text-transform:uppercase}
-    h1,h2,h3 {font-family:"Instrument Serif",Georgia,serif;line-height:1.03;font-weight:400;letter-spacing:-.035em}
-    h1 {font-size:clamp(3.45rem,7vw,6.1rem);max-width:10ch}
-    h2 {font-size:clamp(2.25rem,4.5vw,3.8rem)}
-    h3 {font-size:clamp(1.75rem,2.7vw,2.7rem)}
-    .lead {font-size:clamp(1.08rem,2vw,1.32rem);line-height:1.5;max-width:50ch;margin-top:24px}
-    .anchors {display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px}
-    .anchors a {display:inline-flex;align-items:center;min-height:44px;font-weight:650}
-    .screen {display:block;width:fit-content;max-width:100%;margin-inline:auto}
-    .screen img {display:block;width:min(100%,254px);height:auto;border:1px solid #aebfb3;border-radius:12px;background:var(--sea);box-shadow:0 8px 26px #173f3b12}
-    .hero .screen img {width:min(100%,236px)}
-    .hero figure {border-left:1px solid var(--line);padding:0 0 0 2rem}
-    .hero figcaption {margin:.8rem auto 0;text-align:center;font-size:.87rem;color:var(--muted)}
-    section {border-top:1px solid var(--line);padding:clamp(30px,4.5vw,54px) 0}
-    .sectionhead {max-width:71ch;margin-bottom:28px}
-    .sectionhead p {margin-top:1rem;color:var(--muted)}
-    .gallery {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,3vw,37px)}
-    .gallery figure {display:grid;align-content:start;grid-template-rows:auto 1fr;background:#eef0e6;padding:clamp(18px,3.2vw,40px);border-top:2px solid var(--ink)}
-    .gallery figcaption {grid-row:1;padding-bottom:22px}
-    .gallery p {color:var(--muted);margin-top:.55rem;max-width:41ch}
-    .gallery .screen {align-self:end}
-    .retest {max-width:76ch;margin-top:24px;color:var(--muted)}
-    .chart {display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(24px,5vw,68px)}
-    .chart p,.method p,.sources p {margin-top:1em;max-width:70ch}
-    .chart .screen {margin-block:0}
-    .numbers {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:25px 0 18px;padding:15px 0;border-block:1px solid var(--line)}
-    .numbers div+div {border-left:1px solid var(--line);padding-left:16px}
-    .numbers dt {color:var(--muted);font-size:.82rem}
-    .numbers dd {font-family:"Instrument Serif",Georgia,serif;font-size:2.4rem;line-height:1.15}
-    .sources ul {padding:12px 0 0 1.2rem;max-width:74ch}
-    .sources li {margin:.55rem 0}
-    footer {border-top:1px solid var(--line);color:var(--muted);font-size:.94rem;padding-bottom:28px}
-    @media(max-width:700px) {
-      .frame {width:calc(100% - 38px)}
-      .hero,.chart {grid-template-columns:1fr;gap:22px}
-      .hero figure {border-left:0;border-top:1px solid var(--line);padding:22px 0 0}
-      .hero .screen img {width:min(100%,215px)}
-      .gallery {grid-template-columns:1fr}
-      .gallery figure {padding:22px}
-      .screen img {width:min(100%,228px)}
-      .chart .screen {margin-top:6px}
-      .nav,footer {gap:12px}
-    }
-  </style>
-</head>
-<body>
-<a class="skip" href="#main">Skip to campaign walkthrough</a>
-<nav class="nav frame" aria-label="Report navigation">
-  <a class="identity" href="../">← Low Bridge Studio</a>
-  <a href="https://github.com/areg06/low-bridge-studio/issues/4">Campaign request ↗</a>
-</nav>
-<main id="main" class="frame">
-  <header class="hero">
-    <div class="intro">
-      <p class="kicker">iPhone campaign walkthrough</p>
-      <h1>Inside the harbor campaign.</h1>
-      <p class="lead">A ferry leaves Junction empty. Before it can sail home, you must choose which docks to visit and how much weight to take through each channel.</p>
-      <div class="anchors"><a href="#voyage">Follow a voyage ↓</a><a href="#campaign">Explore the campaign ↓</a></div>
-    </div>
-    <figure>
-      <a class="screen" href="media/campaign-home.webp"><img width="880" height="1908" src="media/campaign-home.webp" alt="Ferry Ticket Office showing zero coins, Raincoat Pier, Play, Harbor chart, Settings and Help."></a>
-      <figcaption>A fresh save at the Ferry Ticket Office, with Raincoat Pier as the first departure and zero coins in the till.</figcaption>
-    </figure>
-  </header>
-  <section id="voyage" aria-labelledby="voyage-title">
-    <div class="sectionhead">
-      <h2 id="voyage-title">A voyage from the office</h2>
-      <p>These captures follow an iPhone 16 simulator running iOS 18.2. The four opening harbors finished in 4, 5, 5 and 12 crossings. The images below follow the first voyage and a separate attempt that spent its crossing allowance.</p>
-    </div>
-    <div class="gallery">
-      <figure>
-        <a class="screen" href="media/campaign-lesson.webp"><img loading="lazy" width="880" height="1908" src="media/campaign-lesson.webp" alt="Fill the ferry explains that the +2 flag means two matching riders will board and both full ferries must sail home."></a>
-        <figcaption><h3>Learn the first crossing</h3><p>Play opened “Fill the ferry.” The lesson explained the +2 flag at Town quay. Sail opened Raincoat Pier with an empty red ferry, nine crossings and the quay ready to tap.</p></figcaption>
-      </figure>
-      <figure>
-        <a class="screen" href="media/campaign-sail.webp"><img loading="lazy" width="880" height="1908" src="media/campaign-sail.webp" alt="Raincoat Pier after the first crossing, with the two-seat red ferry full at Town quay."></a>
-        <figcaption><h3>Board the matching riders</h3><p>One crossing brought the red ferry to Town quay. The two red riders boarded together, filling both seats. The blue riders waited for their own ferry.</p></figcaption>
-      </figure>
-      <figure>
-        <a class="screen" href="media/campaign-win.webp"><img loading="lazy" width="880" height="1908" src="media/campaign-win.webp" alt="Raincoat Pier complete with four crossings, a ten-coin first-clear reward and next, replay and chart choices."></a>
-        <figcaption><h3>Bring the riders home</h3><p>Red and blue each sailed to Town quay and then home. After four crossings, the first clear awarded 10 coins. The completion screen offered Next, Replay and Chart.</p></figcaption>
-      </figure>
-      <figure>
-        <a class="screen" href="media/campaign-loss.webp"><img loading="lazy" width="880" height="1908" src="media/campaign-loss.webp" alt="Raincoat Pier out of crossings at nine moves, with a forty-coin balance, a twenty-coin extension, an optional ad and free retry."></a>
-        <figcaption><h3>Recover a lost voyage</h3><p>At nine crossings, the player could retry for free, spend 20 coins for three more crossings, or choose an optional ad. The pictured save held 40 coins. A double tap on the coin extension charged 20 once. After relaunch the same ferry had crossed 9 of 12 times, with 20 coins left.</p></figcaption>
-      </figure>
-    </div>
-    <p class="retest"><strong>Rewarded replay.</strong> In a separate run with 10 coins, an ad from Google’s official test inventory returned the same voyage at 9 of 12 crossings. The player finished on the twelfth crossing and kept the 10 coins already earned for this harbor.</p>
-    <p class="retest"><strong>Interrupted voyage.</strong> In another run the app closed during an optional test ad, before the reward was earned. On relaunch, the voyage was still at 9 of 9 crossings with the same 10 coins. The creative offered no early-dismiss control before granting its reward. Voluntary early dismissal and a provider no-fill response remain unverified on this build.</p>
-  </section>
-  <section aria-labelledby="sign-title" class="chart">
-    <div>
-      <h2 id="sign-title">The signs at Dogleg Reach</h2>
-      <p>At the second harbor, the ferry carries four. “Up to 1” limits the load it can take back from Island. The other channels require “3 or more” and “4 aboard.” Picking up the wrong group first can strand the ferry. The player can Undo and try a different order.</p>
-      <p>During playtesting, Island art covered part of the first sign. The corrected board leaves the whole sign visible below the dock.</p>
-    </div>
-    <a class="screen" href="media/campaign-signs.webp"><img loading="lazy" width="880" height="1908" src="media/campaign-signs.webp" alt="Dogleg Reach with Up to 1 below Island, 3 or more and 4 aboard marked on their respective channels."></a>
-  </section>
-  <section id="campaign" aria-labelledby="campaign-title">
-    <div class="chart">
-      <div>
-        <p class="kicker">The harbor chart</p><h2 id="campaign-title">From Pilot Waters to the Last Headland</h2>
-        <dl class="numbers">
-          <div><dt>Harbors</dt><dd>104</dd></div>
-          <div><dt>Chapters</dt><dd>11</dd></div>
-          <div><dt>Optimal crossings</dt><dd>4–16</dd></div>
-        </dl>
-        <p>Four hand-built harbors open the campaign. The next hundred use 27 channel layouts. A different load limit can change which dock you must visit first, or make a previously safe return trip impossible.</p>
-        <p>The chart pictured here restored all four Pilot Waters clears from a returning player’s save. QA matched all 104 displayed names across eleven chart pages. A fresh player could browse every chapter, while tapping the locked final harbor kept the chart open.</p>
-      </div>
-      <a class="screen" href="media/campaign-chart.webp"><img loading="lazy" width="880" height="1908" src="media/campaign-chart.webp" alt="The Pilot Waters chart lists four cleared harbors on chapter one of eleven."></a>
-    </div>
-  </section>
-  <section aria-labelledby="outer-title">
-    <div class="sectionhead"><h2 id="outer-title">Beyond Pilot Waters</h2></div>
-    <div class="gallery">
-      <figure>
-        <a class="screen" href="media/campaign-region.webp"><img loading="lazy" width="880" height="1908" src="media/campaign-region.webp" alt="Reedmouth chart with Reed Bank, Eel Weir and Rush Cut named on the board, and channel limits of one and two."></a>
-        <figcaption><h3>The Reed Estuary</h3><p>Reedmouth opens the second chapter. Reed Bank, Eel Weir and Rush Cut have their own boarding counts. The signed channels allow loads up to one and two.</p></figcaption>
-      </figure>
-      <figure>
-        <a class="screen" href="media/campaign-final.webp"><img loading="lazy" width="880" height="1908" src="media/campaign-final.webp" alt="Voyage complete in Harbor of Lights after ten crossings, with 1,040 coins."></a>
-        <figcaption><h3>Harbor of Lights</h3><p>QA started a separate save with the preceding 103 harbors marked clear and 1,030 coins. Both ferries then sailed the final harbor in ten actual crossings. “Voyage complete!” appeared, with all 104 clears saved and 1,040 coins.</p></figcaption>
-      </figure>
-    </div>
-  </section>
-  <section class="method" aria-labelledby="rules-title">
-    <h2 id="rules-title">How the puzzles were checked</h2>
-    <p>The automated rules check sailed all 104 harbors to completion in 1,046 crossings. It saved halfway through each optimal route, reloaded the voyage and finished it. An independent search tried every legal move needed to prove the shortest crossing count for each harbor.</p>
-    <p>Measured difficulty rises across all 104 entries. The ordering considers how many legal crossings the solver must inspect, how many choices make victory impossible without Undo, and how many alternatives appear along optimal routes. A later puzzle can have a shorter winning route and still take more search to find.</p>
-  </section>
-  <section class="sources" aria-labelledby="research-title">
-    <h2 id="research-title">Where the flow came from</h2>
-    <ul>
-      <li>The earlier Low Bridge playtest followed a first-time player from launch through boarding, recovery and replay. <a href="first-player-journey.html">Read the first-player journey.</a></li>
-      <li>The Bus Jam study mapped the transitions between play, reward and home. <a href="bus-jam-interfaces.html#ios">Read the iOS screen map.</a> <a href="https://www.youtube.com/watch?v=GjO8vM9NAKA&amp;t=9s">First boarding at 0:09.</a> <a href="https://www.youtube.com/watch?v=GjO8vM9NAKA&amp;t=19s">Reward at 0:19.</a> <a href="https://www.youtube.com/watch?v=GjO8vM9NAKA&amp;t=23s">Home at 0:23.</a></li>
-      <li>A second recording showed the route from an offer back to a playable attempt. <a href="https://www.youtube.com/watch?v=V385yq47NiY&amp;t=410s">Offer at 6:50.</a> <a href="https://www.youtube.com/watch?v=V385yq47NiY&amp;t=425s">Retry at 7:05.</a></li>
-    </ul>
-  </section>
-</main>
-<footer class="frame"><span>Low Bridge Studio</span><a href="../">Studio dashboard ↑</a></footer>
-</body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#173f3b"><meta name="description" content="Explore the native Low Bridge iPhone campaign and compare its flow with time-stamped Bus Jam footage."><title>The harbor campaign, screen by screen · Low Bridge Studio</title><style>
+@font-face{font-family:"DM Sans";src:url("../fonts/dm-sans.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url("../fonts/instrument-serif.woff2") format("woff2");font-display:swap}
+:root{--ink:#173f3b;--muted:#536962;--paper:#faf8f0;--line:#c6d0c2;--sage:#e5eadf;--rust:#91452e;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 "DM Sans",system-ui,sans-serif}
+h1,h2,h3,p,figure,dl,dd,ul{margin:0}a{color:#135a53;text-underline-offset:.18em}a:focus-visible,button:focus-visible{outline:3px solid #bf542d;outline-offset:4px}
+.wrap{width:min(1110px,calc(100% - 52px));margin:auto}.skip{position:absolute;top:-8rem;padding:12px;background:white}.skip:focus{top:0}
+nav,footer{display:flex;align-items:center;justify-content:space-between;gap:14px;border-bottom:1px solid var(--line);padding:13px 0}nav a,footer a{display:inline-flex;align-items:center;min-height:44px}.brand{font-weight:750;text-decoration:none;color:var(--ink)}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;line-height:1.03;font-weight:400;letter-spacing:-.035em}h1{font-size:clamp(3.8rem,7vw,6.8rem);max-width:10ch}h2{font-size:clamp(2.35rem,4.4vw,3.8rem);max-width:24ch}h3{font-size:clamp(1.65rem,2.3vw,2.15rem)}
+.hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(210px,.65fr);align-items:center;gap:clamp(24px,4vw,75px);padding:clamp(36px,5vw,75px) 0}.kicker{color:var(--rust);font-size:.8rem;font-weight:750;letter-spacing:.10em;text-transform:uppercase;margin-bottom:13px}
+.lead{font-size:clamp(1.13rem,1.75vw,1.36rem);margin:24px 0;max-width:49ch}.hero figure{border-left:1px solid var(--line);padding-left:clamp(14px,3vw,38px);text-align:center}.hero figcaption{margin-top:10px;color:var(--muted);font-size:.88rem}
+.numbers{display:flex;gap:30px;flex-wrap:wrap;margin-top:28px}.numbers dt{font-size:.83rem;color:var(--muted)}.numbers dd{font-family:"Instrument Serif",Georgia,serif;font-size:2.55rem;line-height:1.1}
+.contents{border-block:1px solid var(--line);display:flex;gap:3px 22px;flex-wrap:wrap;padding:9px 0}.contents a{display:inline-flex;align-items:center;min-height:42px;font-weight:650;font-size:.94rem}
+.section{padding:clamp(32px,4vw,56px) 0;border-bottom:1px solid var(--line)}.intro{max-width:73ch;margin:13px 0 24px;color:var(--muted)}.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,238px),1fr));gap:26px 19px}.tiles:has(figure:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}
+.tile{display:flex;flex-direction:column;align-items:stretch;background:#ecf0e6;border-top:2px solid var(--ink);padding:15px;min-width:0}.tile .capture{align-self:center}.capture{display:block;width:fit-content;max-width:100%;margin:auto}.capture img{display:block;width:auto;max-width:100%;height:clamp(275px,22vw,352px);border-radius:9px;border:1px solid #aab9a9;box-shadow:0 3px 14px #163e3816}.hero img{height:clamp(305px,28vw,455px)}
+.tile figcaption{margin-top:19px}.tile p{margin:8px 0 12px;color:var(--muted);font-size:.94rem}.reference{font-size:.83rem;line-height:1.45}.notes p,.notes ul{max-width:79ch;margin-top:1rem}.notes li{margin:.5rem 0}.notes h3{margin-top:1.5rem}
+footer{border-top:0;border-bottom:0;padding-bottom:32px}.viewer{border:0;padding:0;background:#173833;color:#fff;width:100vw;max-width:100vw;height:100vh;max-height:100vh;height:100dvh;max-height:100dvh}.viewer::backdrop{background:#162d29}.viewer[open]{display:flex;flex-direction:column;align-items:center}.view-bar{width:min(100%,920px);min-height:58px;display:flex;align-items:center;justify-content:space-between;gap:15px;padding:8px 16px}.view-bar .source{color:#fff;white-space:nowrap}.viewer img{display:block;width:100%;height:0;flex:1;object-fit:contain;min-height:0}.viewer button{color:#fff;background:#2b5048;border:1px solid #70928a;border-radius:5px;font:inherit;min-height:42px;padding:6px 13px;cursor:pointer}.viewer button:disabled{opacity:.45}.view-nav{display:flex;gap:6px}.viewer p{font-weight:650}body:has(.viewer[open]){overflow:hidden}
+.comparison h1{max-width:16ch}.comparison h2{font-size:clamp(1.8rem,2.9vw,2.7rem);margin:26px 0 16px}.comparison .lead{max-width:64ch}.compare-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2.6vw,34px);max-width:850px}.compare-pair figure{background:var(--sage);padding:clamp(10px,1.5vw,20px);border-top:2px solid var(--ink);min-width:0}.compare-pair .capture img{width:auto;max-width:100%;height:clamp(350px,38vw,500px)}.compare-pair figcaption{margin-top:12px}.compare-pair figcaption span{display:block;font-size:.9rem;color:var(--muted)}.comparison-foot{margin-top:18px;max-width:76ch}.gallery-title{font-size:clamp(2.8rem,5vw,4.8rem);max-width:16ch}.layout-version,.tile p.layout-version{font-size:.78rem;color:var(--muted);margin:.75em 0}.layout-version{max-width:53ch}@media(max-width:680px){.compare-pair .capture img{width:100%;height:auto;max-width:220px}.compare-pair .capture{width:100%}.compare-pair figcaption span{font-size:.81rem}.wrap{width:calc(100% - 34px)}.hero{grid-template-columns:1fr;gap:22px}.hero figure{border-left:0;border-top:1px solid var(--line);padding:20px 0 0}.hero img{height:340px}.tiles,.tiles:has(figure:nth-child(3):last-child){grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 10px}.tile{padding:10px}.capture img{height:auto;width:100%;max-width:160px}.hero .capture img{width:auto;height:340px;max-width:none}.tile p{font-size:.9rem}.reference{font-size:.81rem}.section{padding:34px 0}.numbers{gap:22px}}
+@media(max-width:420px){.tiles,.tiles:has(figure:nth-child(3):last-child){grid-template-columns:1fr}.tile{display:grid;grid-template-columns:minmax(92px,.78fr) minmax(0,1.22fr);gap:14px;align-items:center;padding:12px}.tile figcaption{margin:0}.capture img{width:100%;max-width:150px}.tile p{line-height:1.4;margin:6px 0}.view-bar{font-size:.9rem;gap:8px}}
+</style></head><body><a class="skip" href="#main">Skip to walkthrough</a><nav class="wrap"><a class="brand" href="../">← Low Bridge Studio</a><a href="https://github.com/areg06/low-bridge-studio/issues/4">Campaign request ↗</a></nav><main class="wrap" id="main">
+<section id="dogleg-before-after" class="section comparison"><p class="kicker">iPhone board update</p><h1>Dogleg before and after.</h1><p class="lead">The updated Dogleg board uses compact channel limits and makes dock labels optional in Help. Compare the same ferry and rider positions before the first move and after one pickup.</p>
+<h2>At departure</h2><div class="compare-pair">
+<figure><a class="capture" data-title="Before · At departure" href="media/dogleg-readability/before-opening.webp" aria-label="Enlarge Before"><img width="1179" height="2556" src="media/dogleg-readability/before-opening.webp" alt="Dogleg Reach using the earlier board layout. Earlier layout · 0 of 9 crossings, red ferry empty."></a><figcaption><strong>Before</strong><span>Earlier layout · 0 of 9 crossings, red ferry empty.</span></figcaption></figure>
+<figure><a class="capture" data-title="After · At departure" href="media/dogleg-readability/after-opening.webp" aria-label="Enlarge After"><img width="1179" height="2556" src="media/dogleg-readability/after-opening.webp" alt="Dogleg Reach with compact route signs. Board update · 0 of 9 crossings, red ferry empty."></a><figcaption><strong>After</strong><span>Board update · 0 of 9 crossings, red ferry empty.</span></figcaption></figure>
+</div>
+<h2>After the Town quay pickup</h2><div class="compare-pair">
+<figure><a class="capture" data-title="Before · After the Town quay pickup" href="media/dogleg-readability/before-pickup.webp" aria-label="Enlarge Before"><img width="1179" height="2556" src="media/dogleg-readability/before-pickup.webp" alt="Dogleg Reach using the earlier board layout. Earlier layout · 1 of 9 crossings, one rider aboard."></a><figcaption><strong>Before</strong><span>Earlier layout · 1 of 9 crossings, one rider aboard.</span></figcaption></figure>
+<figure><a class="capture" data-title="After · After the Town quay pickup" href="media/dogleg-readability/after-pickup.webp" aria-label="Enlarge After"><img width="1179" height="2556" src="media/dogleg-readability/after-pickup.webp" alt="Dogleg Reach with compact route signs. Board update · 1 of 9 crossings, one rider aboard."></a><figcaption><strong>After</strong><span>Board update · 1 of 9 crossings, one rider aboard.</span></figcaption></figure>
+</div>
+<h2>Optional dock labels</h2><div class="compare-pair">
+<figure><a class="capture" data-title="Help setting · Optional dock labels" href="media/dogleg-readability/help.webp" aria-label="Enlarge Help setting"><img width="1179" height="2556" src="media/dogleg-readability/help.webp" alt="The updated Help sheet contains the compact sign guide and a Board labels toggle."></a><figcaption><strong>Help setting</strong><span>New layout · Board labels starts off in Help.</span></figcaption></figure>
+<figure><a class="capture" data-title="Labels on · Optional dock labels" href="media/dogleg-readability/details.webp" aria-label="Enlarge Labels on"><img width="1179" height="2556" src="media/dogleg-readability/details.webp" alt="Dogleg Reach after enabling the optional board labels."></a><figcaption><strong>Labels on</strong><span>New layout · the same harbor with dock labels enabled.</span></figcaption></figure>
+</div>
+<p class="comparison-foot">The earlier native layout is revision ff386bc. The board update is revision ddc787f. Open either phone capture at full size, then use Previous or Next to switch between matched frames. <a href="#campaign-frames">Open the campaign gallery ↓</a></p></section>
+<header id="campaign-frames" class="hero"><div><p class="kicker">Campaign gallery · original layout</p><h2 class="gallery-title">The harbor campaign, screen by screen.</h2><p class="lead">Follow a ferry from the first boarding lesson to the last harbor. Open a frame to inspect the full iPhone screen or move through the gallery.</p><dl class="numbers"><div><dt>Harbors</dt><dd>104</dd></div><div><dt>Chapters</dt><dd>11</dd></div><div><dt>Optimal crossings</dt><dd>4–16</dd></div></dl><p class="layout-version">These campaign frames use the preceding native layout, revision ff386bc. The comparison above shows the board update.</p></div><figure><a class="capture" data-title="Home" href="media/campaign-voyages/home.webp" aria-label="Enlarge Home"><img width="1179" height="2556" src="media/campaign-voyages/home.webp" alt="Fresh Low Bridge home on a winding teal harbor channel, with zero of 104 harbors cleared, zero coins, a ferry at the current stop and Play."></a><figcaption>Home<br><a class="reference" href="https://www.youtube.com/watch?v=Et-EP6o6yCE&amp;t=11s">Bus Jam · Campaign hub at 0:11</a></figcaption></figure></header>
+<div class="contents" aria-label="Walkthrough sections"><a href="#departure">Start a voyage</a><a href="#controls">Pause and controls</a><a href="#results">Wins, losses and free recovery</a><a href="#chance">When three crossings can help</a><a href="#save">Saved progress and the final harbor</a><a href="#verification">Verification</a></div>
+<section class="section" id="departure"><h2>Start a voyage</h2><p class="intro">The opening chapter teaches ferry loads, channel limits and shared docks over four ad-free voyages.</p><div class="tiles">
+<figure class="tile" id="frame-returning-home"><a class="capture" data-title="Returning to Home" href="media/campaign-voyages/returning-home.webp" aria-label="Enlarge Returning to Home"><img loading="lazy" width="1179" height="2556" src="media/campaign-voyages/returning-home.webp" alt="With two harbors cleared and 20 coins saved, Home offered Continue at Low Bridge. The route map still showed the rest of the campaign."></a><figcaption><h3>Returning to Home</h3><p>With two harbors cleared and 20 coins saved, Home offered Continue at Low Bridge. The route map still showed the rest of the campaign.</p><p class="layout-version">Campaign layout · ff386bc</p><a class="reference" href="https://www.youtube.com/watch?v=Et-EP6o6yCE&amp;t=222s">Bus Jam · Campaign hub at 3:42</a></figcaption></figure>
+<figure class="tile" id="frame-chart"><a class="capture" data-title="Route chart" href="media/campaign-voyages/chart.webp" aria-label="Enlarge Route chart"><img loading="lazy" width="1179" height="2556" src="media/campaign-voyages/chart.webp" alt="Browse the harbor stops and choose an available voyage."></a><figcaption><h3>Route chart</h3><p>Browse the harbor stops and choose an available voyage.</p><p class="layout-version">Campaign layout · ff386bc</p><a class="reference" href="https://www.youtube.com/watch?v=Et-EP6o6yCE&amp;t=212s">Bus Jam · Closest template · route hub at 3:32</a></figcaption></figure>
+<figure class="tile" id="frame-lesson"><a class="capture" data-title="Raincoat Pier lesson" href="media/campaign-voyages/lesson.webp" aria-label="Enlarge Raincoat Pier lesson"><img loading="lazy" width="1179" height="2556" src="media/campaign-voyages/lesson.webp" alt="The first lesson points to Town quay and explains that two matching riders board together. Sail opens the live board."></a><figcaption><h3>Raincoat Pier lesson</h3><p>The first lesson points to Town quay and explains that two matching riders board together. Sail opens the live board.</p><p class="layout-version">Campaign layout · ff386bc</p><a class="reference" href="https://www.youtube.com/watch?v=Et-EP6o6yCE&amp;t=2s">Bus Jam · Opening tutorial at 0:02</a></figcaption></figure>
+<figure class="tile" id="frame-board"><a class="capture" data-title="Raincoat Pier at departure" href="media/campaign-voyages/board.webp" aria-label="Enlarge Raincoat Pier at departure"><img loading="lazy" width="1179" height="2556" src="media/campaign-voyages/board.webp" alt="Start with two empty ferries and bring every matching rider home."></a><figcaption><h3>Raincoat Pier at departure</h3><p>Start with two empty ferries and bring every matching rider home.</p><p class="layout-version">Campaign layout · ff386bc</p><a class="reference" href="https://www.youtube.com/watch?v=GjO8vM9NAKA&amp;t=9s">Bus Jam · Active board at 0:09</a></figcaption></figure>
+<figure class="tile" id="frame-sail"><a class="capture" data-title="Sailing after the first pickup" href="media/campaign-voyages/sail.webp" aria-label="Enlarge Sailing after the first pickup"><img loading="lazy" width="1179" height="2556" src="media/campaign-voyages/sail.webp" alt="One actual crossing took the red ferry to Town quay. Its two seats filled; Undo, Restart and Help remain visible below the board."></a><figcaption><h3>Sailing after the first pickup</h3><p>One actual crossing took the red ferry to Town quay. Its two seats filled; Undo, Restart and Help remain visible below the board.</p><p class="layout-version">Campaign layout · ff386bc</p><a class="reference" href="https://www.youtube.com/watch?v=Et-EP6o6yCE&amp;t=104s">Bus Jam · Active board at 1:44</a></figcaption></figure>
+<figure class="tile" id="frame-dogleg-lesson"><a class="capture" data-title="Dogleg Reach lesson" href="media/campaign-voyages/dogleg-lesson.webp" aria-label="Enlarge Dogleg Reach lesson"><img loading="lazy" width="1179" height="2556" src="media/campaign-voyages/dogleg-lesson.webp" alt="“Plan the pickup” introduces Dogleg Reach. The next decision is which dock to visit before the ferry becomes too heavy for the return channel."></a><figcaption><h3>Dogleg Reach lesson</h3><p>“Plan the pickup” introduces Dogleg Reach. The next decision is which dock to visit before the ferry becomes too heavy for the return channel.</p><p class="layout-version">Campaign layout · ff386bc</p><a class="reference" href="https://www.youtube.com/watch?v=Et-EP6o6yCE&amp;t=2s">Bus Jam · Opening tutorial at 0:02</a></figcaption></figure>
+<figure class="tile" id="frame-dogleg"><a class="capture" data-title="Dogleg Reach departure" href="media/campaign-voyages/dogleg.webp" aria-label="Enlarge Dogleg Reach departure"><img loading="lazy" width="1179" height="2556" src="media/campaign-voyages/dogleg.webp" alt="The route limits tell you how much the ferry may carry when it departs."></a><figcaption><h3>Dogleg Reach departure</h3><p>The route limits tell you how much the ferry may carry when it departs.</p><p class="layout-version">Campaign layout · ff386bc</p><a class="reference" href="https://www.youtube.com/watch?v=Et-EP6o6yCE&amp;t=104s">Bus Jam · Active board at 1:44</a></figcaption></figure>
+<figure class="tile" id="frame-lowbridge-lesson"><a class="capture" data-title="Low Bridge lesson" href="media/campaign-voyages/lowbridge-lesson.webp" aria-label="Enlarge Low Bridge lesson"><img loading="lazy" width="1179" height="2556" src="media/campaign-voyages/lowbridge-lesson.webp" alt="Check whether the ferry can return after boarding."></a><figcaption><h3>Low Bridge lesson</h3><p>Check whether the ferry can return after boarding.</p><p class="layout-version">Campaign layout · ff386bc</p><a class="reference" href="https://www.youtube.com/watch?v=Et-EP6o6yCE&amp;t=2s">Bus Jam · Opening tutorial at 0:02</a></figcaption></figure>
+<figure class="tile" id="frame-salt-lesson"><a class="capture" data-title="Salt Wharf lesson" href="media/campaign-voyages/salt-lesson.webp" aria-label="Enlarge Salt Wharf lesson"><img loading="lazy" width="1179" height="2556" src="media/campaign-voyages/salt-lesson.webp" alt="“Share the Island” shows how either hull can use the same dock. The player taps the ferry they want to steer."></a><figcaption><h3>Salt Wharf lesson</h3><p>“Share the Island” shows how either hull can use the same dock. The player taps the ferry they want to steer.</p><p class="layout-version">Campaign layout · ff386bc</p><a class="reference" href="https://www.youtube.com/watch?v=Et-EP6o6yCE&amp;t=2s">Bus Jam · Opening tutorial at 0:02</a></figcaption></figure>
+</div></section>
+<section class="section" id="controls"><h2>Pause and controls</h2><p class="intro">These screens are reachable from the in-game controls. The footage link beneath each capture identifies the comparison used for its layout.</p><div class="tiles">
+<figure class="tile" id="frame-pause"><a class="capture" data-title="Paused voyage" href="media/campaign-voyages/pause.webp" aria-label="Enlarge Paused voyage"><img loading="lazy" width="1179" height="2556" src="media/campaign-voyages/pause.webp" alt="Return to the voyage or choose another recovery or navigation action."></a><figcaption><h3>Paused voyage</h3><p>Return to the voyage or choose another recovery or navigation action.</p><p class="layout-version">Campaign layout · ff386bc</p><a class="reference" href="https://www.youtube.com/watch?v=GjO8vM9NAKA&amp;t=55s">Bus Jam · Board settings at 0:55</a></figcaption></figure>
+<figure class="tile" id="frame-settings"><a class="capture" data-title="Home settings" href="media/campaign-voyages/settings.webp" aria-label="Enlarge Home settings"><img loading="lazy" width="1179" height="2556" src="media/campaign-voyages/settings.webp" alt="Home settings exposed sound and motion controls. Done returned to the route map."></a><figcaption><h3>Home settings</h3><p>Home settings exposed sound and motion controls. Done returned to the route map.</p><p class="layout-version">Campaign layout · ff386bc</p><a class="reference" href="https://www.youtube.com/watch?v=GjO8vM9NAKA&amp;t=50s">Bus Jam · Home settings at 0:50</a></figcaption></figure>
+<figure class="tile" id="frame-board-settings"><a class="capture" data-title="In-voyage settings" href="media/campaign-voyages/board-settings.webp" aria-label="Enlarge In-voyage settings"><img loading="lazy" width="1179" height="2556" src="media/campaign-voyages/board-settings.webp" alt="Opening settings from Pause left the active Low Bridge board visible behind the sheet. Done returned to Pause."></a><figcaption><h3>In-voyage settings</h3><p>Opening settings from Pause left the active Low Bridge board visible behind the sheet. Done returned to Pause.</p><p class="layout-version">Campaign layout · ff386bc</p><a class="reference" href="https://www.youtube.com/watch?v=GjO8vM9NAKA&amp;t=55s">Bus Jam · Board settings at 0:55</a></figcaption></figure>
+<figure class="tile" id="frame-help"><a class="capture" data-title="Ferry handbook" href="media/campaign-voyages/help.webp" aria-label="Enlarge Ferry handbook"><img loading="lazy" width="1179" height="2556" src="media/campaign-voyages/help.webp" alt="The handbook covers ferry selection, dotted routes, matching raincoats, departure loads and Undo. The closest filmed Bus Jam layout is its settings sheet."></a><figcaption><h3>Ferry handbook</h3><p>The handbook covers ferry selection, dotted routes, matching raincoats, departure loads and Undo. The closest filmed Bus Jam layout is its settings sheet.</p><p class="layout-version">Campaign layout · ff386bc</p><a class="reference" href="https://www.youtube.com/watch?v=GjO8vM9NAKA&amp;t=49s">Bus Jam · Closest template · settings sheet at 0:49</a></figcaption></figure>
+</div></section>
+<section class="section" id="results"><h2>Wins, losses and free recovery</h2><p class="intro">Each first clear earns 10 coins. Retry is free; Undo steps back one crossing and restores its riders. Replays preserve the wallet.</p><div class="tiles">
+<figure class="tile" id="frame-win"><a class="capture" data-title="Ordinary first clear" href="media/campaign-voyages/win.webp" aria-label="Enlarge Ordinary first clear"><img loading="lazy" width="1179" height="2556" src="media/campaign-voyages/win.webp" alt="Both ferries came home in four crossings. The first clear awarded 10 coins, moved Pilot Waters to 1 of 4 and opened Next, Replay and Harbors."></a><figcaption><h3>Ordinary first clear</h3><p>Both ferries came home in four crossings. The first clear awarded 10 coins, moved Pilot Waters to 1 of 4 and opened Next, Replay and Harbors.</p><p class="layout-version">Campaign layout · ff386bc</p><a class="reference" href="https://www.youtube.com/watch?v=Et-EP6o6yCE&amp;t=18s">Bus Jam · Ordinary win at 0:18</a></figcaption></figure>
+<figure class="tile" id="frame-stranded"><a class="capture" data-title="Stranded ferry" href="media/campaign-voyages/stranded.webp" aria-label="Enlarge Stranded ferry"><img loading="lazy" width="1179" height="2556" src="media/campaign-voyages/stranded.webp" alt="Taking Island first stranded the ferry at Dogleg Reach. No open route appeared after one crossing. Retry for free and Undo last crossing were both available; the balance stayed at 10."></a><figcaption><h3>Stranded ferry</h3><p>Taking Island first stranded the ferry at Dogleg Reach. No open route appeared after one crossing. Retry for free and Undo last crossing were both available; the balance stayed at 10.</p><p class="layout-version">Campaign layout · ff386bc</p><a class="reference" href="https://www.youtube.com/watch?v=Et-EP6o6yCE&amp;t=108s">Bus Jam · Failure and retry at 1:48</a></figcaption></figure>
+<figure class="tile" id="frame-undo"><a class="capture" data-title="Undo after a loss" href="media/campaign-voyages/undo.webp" aria-label="Enlarge Undo after a loss"><img loading="lazy" width="1179" height="2556" src="media/campaign-voyages/undo.webp" alt="Undo restored the previous Dogleg Reach board and its riders. It cost no coins and the restored board survived a relaunch."></a><figcaption><h3>Undo after a loss</h3><p>Undo restored the previous Dogleg Reach board and its riders. It cost no coins and the restored board survived a relaunch.</p><p class="layout-version">Campaign layout · ff386bc</p><a class="reference" href="https://www.youtube.com/watch?v=GjO8vM9NAKA&amp;t=154s">Bus Jam · Active board at 2:34</a></figcaption></figure>
+</div></section>
+<section class="section" id="chance"><h2>When three crossings can help</h2><p class="intro">Starting at Reedmouth, an optional ad can extend the current voyage only when a real video is ready as the loss screen opens and all ferries can reach Home within three more crossings.</p><div class="tiles">
+<figure class="tile" id="frame-region"><a class="capture" data-title="Reedmouth near the crossing limit" href="media/campaign-voyages/region.webp" aria-label="Enlarge Reedmouth near the crossing limit"><img loading="lazy" width="1179" height="2556" src="media/campaign-voyages/region.webp" alt="At Reedmouth, the first harbor after the four ad-free lessons, the ferry must plan its load across the signed channels. The position shown is one crossing short of its allowance."></a><figcaption><h3>Reedmouth near the crossing limit</h3><p>At Reedmouth, the first harbor after the four ad-free lessons, the ferry must plan its load across the signed channels. The position shown is one crossing short of its allowance.</p><p class="layout-version">Campaign layout · ff386bc</p><a class="reference" href="https://www.youtube.com/watch?v=Et-EP6o6yCE&amp;t=104s">Bus Jam · Active board at 1:44</a></figcaption></figure>
+<figure class="tile" id="frame-offer"><a class="capture" data-title="Eligible extra chance" href="media/campaign-voyages/offer.webp" aria-label="Enlarge Eligible extra chance"><img loading="lazy" width="1179" height="2556" src="media/campaign-voyages/offer.webp" alt="Reedmouth reached 8 of 8 at Reed Bank with 40 coins. Two more crossings could finish. Google test inventory was already loaded, so this sheet offered a voluntary ad for three extra crossings alongside free Retry and Undo."></a><figcaption><h3>Eligible extra chance</h3><p>Reedmouth reached 8 of 8 at Reed Bank with 40 coins. Two more crossings could finish. Google test inventory was already loaded, so this sheet offered a voluntary ad for three extra crossings alongside free Retry and Undo.</p><p class="layout-version">Campaign layout · ff386bc</p><a class="reference" href="https://www.youtube.com/watch?v=Et-EP6o6yCE&amp;t=106s">Bus Jam · Voluntary continue offer at 1:46</a></figcaption></figure>
+<figure class="tile" id="frame-earned"><a class="capture" data-title="Return after an earned extension" href="media/campaign-voyages/earned.webp" aria-label="Enlarge Return after an earned extension"><img loading="lazy" width="1179" height="2556" src="media/campaign-voyages/earned.webp" alt="An earned three-crossing extension preserves the original voyage."></a><figcaption><h3>Return after an earned extension</h3><p>An earned three-crossing extension preserves the original voyage.</p><p class="layout-version">Campaign layout · ff386bc</p><a class="reference" href="https://www.youtube.com/watch?v=Et-EP6o6yCE&amp;t=104s">Bus Jam · Active board at 1:44</a></figcaption></figure>
+</div></section>
+<section class="section" id="save"><h2>Saved progress and the final harbor</h2><p class="intro">Recovery and final completion are specific to Low Bridge. Their source links identify the nearest observed dialog or reward template in Bus Jam.</p><div class="tiles">
+<figure class="tile" id="frame-recovery"><a class="capture" data-title="Unreadable saved voyage" href="media/campaign-voyages/recovery.webp" aria-label="Enlarge Unreadable saved voyage"><img loading="lazy" width="1179" height="2556" src="media/campaign-voyages/recovery.webp" alt="Try again returned to the same recovery choice. A second cold launch retained the unreadable save byte for byte. The nearest Bus Jam frame is a confirmation sheet."></a><figcaption><h3>Unreadable saved voyage</h3><p>Try again returned to the same recovery choice. A second cold launch retained the unreadable save byte for byte. The nearest Bus Jam frame is a confirmation sheet.</p><p class="layout-version">Campaign layout · ff386bc</p><a class="reference" href="https://www.youtube.com/watch?v=GjO8vM9NAKA&amp;t=54s">Bus Jam · Closest template · exit confirmation at 0:54</a></figcaption></figure>
+<figure class="tile" id="frame-recovery-confirm"><a class="capture" data-title="Confirm a new voyage" href="media/campaign-voyages/recovery-confirm.webp" aria-label="Enlarge Confirm a new voyage"><img loading="lazy" width="1179" height="2556" src="media/campaign-voyages/recovery-confirm.webp" alt="Cancel kept the original save. A deliberate Start new voyage opened Home at 0 of 104 with zero coins and preserved the damaged save separately."></a><figcaption><h3>Confirm a new voyage</h3><p>Cancel kept the original save. A deliberate Start new voyage opened Home at 0 of 104 with zero coins and preserved the damaged save separately.</p><p class="layout-version">Campaign layout · ff386bc</p><a class="reference" href="https://www.youtube.com/watch?v=GjO8vM9NAKA&amp;t=56s">Bus Jam · Closest template · exit confirmation at 0:56</a></figcaption></figure>
+<figure class="tile" id="frame-last-chart"><a class="capture" data-title="The last ten completed harbors" href="media/campaign-voyages/last-chart.webp" aria-label="Enlarge The last ten completed harbors"><img loading="lazy" width="1179" height="2556" src="media/campaign-voyages/last-chart.webp" alt="The final chapter ends with Harbor of Lights, voyage 104."></a><figcaption><h3>The last ten completed harbors</h3><p>The final chapter ends with Harbor of Lights, voyage 104.</p><p class="layout-version">Campaign layout · ff386bc</p><a class="reference" href="https://www.youtube.com/watch?v=Et-EP6o6yCE&amp;t=212s">Bus Jam · Closest template · route hub at 3:32</a></figcaption></figure>
+<figure class="tile" id="frame-last-board"><a class="capture" data-title="Replay of Harbor of Lights" href="media/campaign-voyages/last-board.webp" aria-label="Enlarge Replay of Harbor of Lights"><img loading="lazy" width="1179" height="2556" src="media/campaign-voyages/last-board.webp" alt="Both ferries must collect their riders on the last board."></a><figcaption><h3>Replay of Harbor of Lights</h3><p>Both ferries must collect their riders on the last board.</p><p class="layout-version">Campaign layout · ff386bc</p><a class="reference" href="https://www.youtube.com/watch?v=Et-EP6o6yCE&amp;t=104s">Bus Jam · Active board at 1:44</a></figcaption></figure>
+<figure class="tile" id="frame-completed-home"><a class="capture" data-title="Home after clearing the campaign" href="media/campaign-voyages/completed-home.webp" aria-label="Enlarge Home after clearing the campaign"><img loading="lazy" width="1179" height="2556" src="media/campaign-voyages/completed-home.webp" alt="Home shows the completed route and still offers access to the harbor chart."></a><figcaption><h3>Home after clearing the campaign</h3><p>Home shows the completed route and still offers access to the harbor chart.</p><p class="layout-version">Campaign layout · ff386bc</p><a class="reference" href="https://www.youtube.com/watch?v=Et-EP6o6yCE&amp;t=11s">Bus Jam · Campaign hub at 0:11</a></figcaption></figure>
+<figure class="tile" id="frame-final"><a class="capture" data-title="Final harbor cleared" href="media/campaign-voyages/final.webp" aria-label="Enlarge Final harbor cleared"><img loading="lazy" width="1179" height="2556" src="media/campaign-voyages/final.webp" alt="The terminal test began with 103 prior clears. QA then sailed the last harbor in ten actual crossings."></a><figcaption><h3>Final harbor cleared</h3><p>The terminal test began with 103 prior clears. QA then sailed the last harbor in ten actual crossings.</p><p class="layout-version">Campaign layout · ff386bc</p><a class="reference" href="https://www.youtube.com/watch?v=V385yq47NiY&amp;t=105s">Bus Jam · Closest template · later completion at 1:45</a></figcaption></figure>
+</div></section>
+<section id="verification" class="section notes"><h2>How the campaign was checked</h2><p>The production rules completed all 104 harbors in 1,046 crossings and restored a saved game halfway through every winning route. An independent search verified each minimum. Difficulty ranks the number of crossings examined, irreversible choices and alternatives on optimal routes.</p>
+<h3>Research and earlier playtests</h3><ul><li>The screen-by-screen reference maps entrances, controls, rewards and retries in recorded Bus Jam gameplay. <a href="bus-jam-interfaces.html">Read the source-linked Bus Jam study.</a></li><li>The first Low Bridge player study recorded the earlier onboarding and recovery flow. <a href="first-player-journey.html">Read the first-player journey.</a></li></ul></section></main><footer class="wrap"><span>Low Bridge Studio</span><a href="../">Studio dashboard ↑</a></footer>
+<dialog class="viewer" aria-labelledby="view-title"><div class="view-bar"><p id="view-title" aria-live="polite">Game frame</p><button id="close" type="button">Close</button></div><img alt=""><div class="view-bar"><a class="source" href="media/campaign-voyages/home.webp">Full-size image ↗</a><div class="view-nav"><button type="button" id="prev">← Previous</button><button type="button" id="next">Next →</button></div></div></dialog><script>
+const links=[...document.querySelectorAll('a.capture')], viewer=document.querySelector('dialog'), picture=viewer.querySelector('img'), title=viewer.querySelector('#view-title'), original=viewer.querySelector('.source'), prev=viewer.querySelector('#prev'), next=viewer.querySelector('#next'); let current=0, trigger;
+function show(index){current=index;const a=links[index],img=a.querySelector('img');picture.src=a.href;picture.alt=img.alt;title.textContent=a.dataset.title;original.href=a.href;prev.disabled=index===0;next.disabled=index===links.length-1}
+links.forEach((a,index)=>a.addEventListener('click',e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||typeof viewer.showModal!=='function')return;e.preventDefault();trigger=a;show(index);viewer.showModal();viewer.querySelector('#close').focus()}));prev.onclick=()=>{if(current>0)show(current-1)};next.onclick=()=>{if(current<links.length-1)show(current+1)};viewer.querySelector('#close').onclick=()=>viewer.close();viewer.addEventListener('close',()=>{if(trigger)trigger.focus()});viewer.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'&&current>0){e.preventDefault();show(current-1)}if(e.key==='ArrowRight'&&current<links.length-1){e.preventDefault();show(current+1)}});
+</script></body></html>
