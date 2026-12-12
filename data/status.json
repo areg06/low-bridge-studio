@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T16:10:48Z",
+  "heartbeatAt": "2026-12-12T16:15:13Z",
   "state": "running",
   "phase": "Show the shared Island lesson · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T16:05:19Z",
+  "lastActivityAt": "2026-12-12T16:14:58Z",
   "current": [
     {
       "id": "",
       "title": "Show the shared Island lesson",
       "role": "Native engineering",
       "status": "working",
-      "updatedAt": "2026-12-12T16:04:56Z"
+      "updatedAt": "2026-12-12T16:14:58Z"
     },
     {
       "id": "",
@@ -121,7 +121,7 @@
       "title": "Show the shared Island lesson",
       "role": "Native engineering",
       "status": "working",
-      "updatedAt": "2026-12-12T16:04:56Z",
+      "updatedAt": "2026-12-12T16:14:58Z",
       "summary": "Engineering integrates the approved player change."
     },
     {
@@ -207,6 +207,16 @@
   "staleAfterSeconds": 900,
   "board": [
     {
+      "title": "Show the shared Island lesson",
+      "role": "Native engineering",
+      "status": "working",
+      "updatedAt": "2026-12-12T16:14:58Z",
+      "owner": "Unity Developer",
+      "key": "1637dc775966c945",
+      "stage": "Build",
+      "summary": "Engineering integrates the approved player change."
+    },
+    {
       "title": "Choose the next harbor improvement",
       "role": "Game design",
       "status": "blocked",
@@ -260,16 +270,6 @@
       "owner": "Mobile UI & Accessibility Developer",
       "key": "0a0ade7990093aa5",
       "stage": "Interface"
-    },
-    {
-      "title": "Show the shared Island lesson",
-      "role": "Native engineering",
-      "status": "working",
-      "updatedAt": "2026-12-12T16:04:56Z",
-      "owner": "Unity Developer",
-      "key": "1637dc775966c945",
-      "stage": "Build",
-      "summary": "Engineering integrates the approved player change."
     },
     {
       "title": "Native iPhone build",
