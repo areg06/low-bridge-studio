@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T05:52:35Z",
+  "heartbeatAt": "2026-12-12T05:54:59Z",
   "state": "running",
   "phase": "Director’s mobile request · New features are on hold for release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T05:50:46Z",
+  "lastActivityAt": "2026-12-12T05:54:35Z",
   "current": [
     {
       "id": "",
@@ -23,45 +23,45 @@
     },
     {
       "id": "",
-      "title": "Native mobile production",
-      "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T05:50:46Z"
-    },
-    {
-      "id": "",
       "title": "Channel Load Check",
       "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-12T05:46:36Z"
+      "updatedAt": "2026-12-12T05:54:35Z"
     },
     {
       "id": "",
       "title": "Safe Harbor Browsing",
       "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-12T05:46:32Z"
+      "updatedAt": "2026-12-12T05:54:33Z"
     },
     {
       "id": "",
       "title": "Native mobile production",
       "role": "Mobile interface",
       "status": "blocked",
-      "updatedAt": "2026-12-12T05:46:31Z"
+      "updatedAt": "2026-12-12T05:54:32Z"
     },
     {
       "id": "",
       "title": "Readable Ferry Load",
       "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-12T05:46:30Z"
+      "updatedAt": "2026-12-12T05:54:30Z"
     },
     {
       "id": "",
       "title": "Native mobile production",
       "role": "Mobile interface",
       "status": "blocked",
-      "updatedAt": "2026-12-12T05:46:29Z"
+      "updatedAt": "2026-12-12T05:54:30Z"
+    },
+    {
+      "id": "",
+      "title": "Channel Load Check",
+      "role": "Playtest and QA",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T05:54:26Z"
     }
   ],
   "completed": [
