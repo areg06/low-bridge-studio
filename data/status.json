@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T07:51:41Z",
+  "heartbeatAt": "2026-12-12T07:52:53Z",
   "state": "running",
   "phase": "Bus Jam iPhone interface research · New features are on hold for release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T07:51:28Z",
+  "lastActivityAt": "2026-12-12T07:52:46Z",
   "current": [
     {
       "id": "",
@@ -44,23 +44,23 @@
     {
       "id": "",
       "title": "First-player experience",
-      "role": "Production",
+      "role": "Playtest and QA",
       "status": "blocked",
-      "updatedAt": "2026-12-12T07:50:55Z"
+      "updatedAt": "2026-12-12T07:52:46Z"
     },
     {
       "id": "",
       "title": "Touch controls and accessibility",
       "role": "Production",
       "status": "blocked",
-      "updatedAt": "2026-12-12T07:49:15Z"
+      "updatedAt": "2026-12-12T07:52:39Z"
     },
     {
       "id": "",
       "title": "First-player experience",
-      "role": "Playtest and QA",
+      "role": "Production",
       "status": "blocked",
-      "updatedAt": "2026-12-12T07:47:35Z"
+      "updatedAt": "2026-12-12T07:50:55Z"
     }
   ],
   "completed": [
