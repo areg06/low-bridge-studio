@@ -1,11 +1,27 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T05:16:52Z",
-  "state": "idle",
-  "phase": "Native iPhone input is reserved; waiting for a release handoff",
+  "heartbeatAt": "2026-12-12T05:17:58Z",
+  "state": "running",
+  "phase": "Director’s mobile request · New features are on hold for release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T05:16:37Z",
+  "lastActivityAt": "2026-12-12T05:17:58Z",
   "current": [
+    {
+      "id": "",
+      "title": "Director’s mobile request",
+      "role": "Production",
+      "status": "working",
+      "updatedAt": "2026-12-12T05:17:52Z",
+      "githubIssue": 4
+    },
+    {
+      "id": "",
+      "title": "Director’s mobile request",
+      "role": "Production",
+      "status": "todo",
+      "updatedAt": "2026-12-12T05:17:58Z",
+      "githubIssue": 5
+    },
     {
       "id": "",
       "title": "Touch controls and accessibility",
@@ -29,14 +45,6 @@
     },
     {
       "id": "",
-      "title": "Director’s mobile request",
-      "role": "Production",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T05:12:17Z",
-      "githubIssue": 4
-    },
-    {
-      "id": "",
       "title": "Readable text after returning to the game",
       "role": "Playtest and QA",
       "status": "blocked",
@@ -48,13 +56,6 @@
       "role": "Playtest and QA",
       "status": "blocked",
       "updatedAt": "2026-12-12T04:12:19Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Mobile interface",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T03:29:42Z"
     },
     {
       "id": "",
@@ -123,9 +124,9 @@
     }
   ],
   "counts": {
-    "active": 0,
-    "queued": 1,
-    "blocked": 12,
+    "active": 1,
+    "queued": 2,
+    "blocked": 11,
     "completed": 28
   },
   "staleAfterSeconds": 900
