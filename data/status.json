@@ -1,11 +1,19 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T10:29:53Z",
+  "heartbeatAt": "2026-12-12T10:31:36Z",
   "state": "running",
-  "phase": "Native iPhone build · Automatic installs await release QA",
+  "phase": "First-player experience · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T10:28:39Z",
+  "lastActivityAt": "2026-12-12T10:31:34Z",
   "current": [
+    {
+      "id": "",
+      "title": "First-player experience",
+      "role": "Production",
+      "status": "working",
+      "updatedAt": "2026-12-12T10:31:34Z",
+      "githubIssue": 4
+    },
     {
       "id": "",
       "title": "Native iPhone build",
@@ -46,22 +54,16 @@
     },
     {
       "id": "",
+      "title": "First-player experience",
+      "role": "Playtest and QA",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T10:31:34Z",
+      "githubIssue": 4
+    },
+    {
+      "id": "",
       "title": "Choose the next harbor improvement",
       "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T10:28:39Z"
-    },
-    {
-      "id": "",
-      "title": "Safe Harbor Browsing",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T10:28:39Z"
-    },
-    {
-      "id": "",
-      "title": "Readable Ferry Load",
-      "role": "Native engineering",
       "status": "blocked",
       "updatedAt": "2026-12-12T10:28:39Z"
     }
@@ -198,9 +200,9 @@
     "installedTitle": "See the shortest route"
   },
   "counts": {
-    "active": 1,
+    "active": 2,
     "queued": 0,
-    "blocked": 24,
+    "blocked": 23,
     "completed": 50
   },
   "staleAfterSeconds": 900
