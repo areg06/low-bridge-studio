@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T07:47:40Z",
+  "heartbeatAt": "2026-12-12T07:49:10Z",
   "state": "running",
-  "phase": "Native mobile production · New features are on hold for release QA",
+  "phase": "Bus Jam iPhone interface research · New features are on hold for release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T07:47:38Z",
+  "lastActivityAt": "2026-12-12T07:48:40Z",
   "current": [
+    {
+      "id": "",
+      "title": "Bus Jam iPhone interface research",
+      "role": "Production",
+      "status": "working",
+      "updatedAt": "2026-12-12T07:48:40Z"
+    },
     {
       "id": "",
       "title": "Native mobile production",
       "role": "Game design",
       "status": "working",
-      "updatedAt": "2026-12-12T07:47:38Z"
-    },
-    {
-      "id": "",
-      "title": "First-player experience",
-      "role": "Production",
-      "status": "working",
-      "updatedAt": "2026-12-12T07:47:16Z"
+      "updatedAt": "2026-12-12T07:48:39Z"
     },
     {
       "id": "",
@@ -33,6 +33,13 @@
       "role": "Mobile studio",
       "status": "in_review",
       "updatedAt": "2026-12-12T05:09:21Z"
+    },
+    {
+      "id": "",
+      "title": "First-player experience",
+      "role": "Production",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T07:47:52Z"
     },
     {
       "id": "",
@@ -54,13 +61,6 @@
       "role": "Production",
       "status": "blocked",
       "updatedAt": "2026-12-12T07:43:37Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Mobile interface",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T07:42:35Z"
     }
   ],
   "completed": [

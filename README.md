@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> Native mobile production · New features are on hold for release QA
+> Bus Jam iPhone interface research · New features are on hold for release QA
 >
-> Last check-in **12 Dec 2026, 11:47 Yerevan**.
-> Next check-in due by **12 Dec 2026, 12:02 Yerevan**.
+> Last check-in **12 Dec 2026, 11:49 Yerevan**.
+> Next check-in due by **12 Dec 2026, 12:04 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -20,26 +20,26 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 **2** active · **0** queued · **37** completed
 
+- **Bus Jam iPhone interface research**  
+  Production · Working · 12 Dec 2026, 11:48 Yerevan
 - **Native mobile production**  
-  Game design · Working · 12 Dec 2026, 11:47 Yerevan
-- **First-player experience**  
-  Production · Working · 12 Dec 2026, 11:47 Yerevan
+  Game design · Working · 12 Dec 2026, 11:48 Yerevan
 - **Native iPhone build**  
   Mobile interface · In review · 12 Dec 2026, 10:08 Yerevan
 - **Optional rewards and game economy**  
   Mobile studio · In review · 12 Dec 2026, 09:09 Yerevan
+- **First-player experience**  
+  Production · Blocked · 12 Dec 2026, 11:47 Yerevan
 - **First-player experience**  
   Playtest and QA · Blocked · 12 Dec 2026, 11:47 Yerevan
 - **Touch controls and accessibility**  
   Production · Blocked · 12 Dec 2026, 11:45 Yerevan
 - **First-player experience**  
   Production · Blocked · 12 Dec 2026, 11:43 Yerevan
-- **Native mobile production**  
-  Mobile interface · Blocked · 12 Dec 2026, 11:42 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 11:47 Yerevan**.
+Latest recorded activity **12 Dec 2026, 11:48 Yerevan**.
 
 - **Dogleg Reach**  
   Mobile interface · Done · 12 Dec 2026, 11:44 Yerevan
