@@ -1,18 +1,11 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T10:14:22Z",
+  "heartbeatAt": "2026-12-12T10:16:36Z",
   "state": "running",
-  "phase": "Choose the next harbor improvement · Automatic installs await release QA",
+  "phase": "Native mobile production · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T10:13:40Z",
+  "lastActivityAt": "2026-12-12T10:16:30Z",
   "current": [
-    {
-      "id": "",
-      "title": "Choose the next harbor improvement",
-      "role": "Game design",
-      "status": "working",
-      "updatedAt": "2026-12-12T10:13:40Z"
-    },
     {
       "id": "",
       "title": "Native mobile production",
@@ -64,6 +57,13 @@
       "role": "Mobile interface",
       "status": "blocked",
       "updatedAt": "2026-12-12T10:13:38Z"
+    },
+    {
+      "id": "",
+      "title": "Channel Load Check",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T10:13:38Z"
     }
   ],
   "upNext": [
@@ -98,8 +98,8 @@
       "id": "",
       "title": "Choose the next harbor improvement",
       "role": "Game design",
-      "status": "working",
-      "updatedAt": "2026-12-12T10:13:40Z",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T10:13:38Z",
       "summary": "Game design reviews player friction and prepares one proposal for the next implementation handoff."
     },
     {
@@ -128,6 +128,13 @@
     }
   ],
   "completed": [
+    {
+      "id": "",
+      "title": "Choose the next harbor improvement",
+      "role": "Game design",
+      "status": "done",
+      "updatedAt": "2026-12-12T10:16:30Z"
+    },
     {
       "id": "",
       "title": "Recovery and saved progress",
@@ -181,13 +188,6 @@
       "status": "done",
       "updatedAt": "2026-12-12T08:21:32Z",
       "githubIssue": 4
-    },
-    {
-      "id": "",
-      "title": "Show one crossing left",
-      "role": "Mobile interface",
-      "status": "done",
-      "updatedAt": "2026-12-12T08:19:29Z"
     }
   ],
   "runtime": {
@@ -199,10 +199,10 @@
     "installedTitle": "See the shortest route"
   },
   "counts": {
-    "active": 3,
+    "active": 2,
     "queued": 0,
     "blocked": 24,
-    "completed": 48
+    "completed": 49
   },
   "staleAfterSeconds": 900
 }
