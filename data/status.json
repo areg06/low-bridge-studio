@@ -1,11 +1,18 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T11:11:00Z",
+  "heartbeatAt": "2026-12-12T11:12:15Z",
   "state": "running",
   "phase": "Building the native iPhone app · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T11:10:36Z",
+  "lastActivityAt": "2026-12-12T11:11:44Z",
   "current": [
+    {
+      "id": "",
+      "title": "Undo the first pickup",
+      "role": "Mobile interface",
+      "status": "working",
+      "updatedAt": "2026-12-12T11:11:44Z"
+    },
     {
       "id": "",
       "title": "Choose the next harbor improvement",
@@ -22,21 +29,6 @@
     },
     {
       "id": "",
-      "title": "Native mobile production",
-      "role": "Production",
-      "status": "working",
-      "updatedAt": "2026-12-12T11:10:34Z",
-      "githubIssue": 4
-    },
-    {
-      "id": "",
-      "title": "Undo the first pickup",
-      "role": "Mobile interface",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T11:10:34Z"
-    },
-    {
-      "id": "",
       "title": "Optional rewards and game economy",
       "role": "Mobile studio",
       "status": "in_review",
@@ -50,6 +42,14 @@
       "status": "in_review",
       "updatedAt": "2026-12-12T08:20:11Z",
       "githubIssue": 5
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Production",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T11:11:17Z",
+      "githubIssue": 4
     },
     {
       "id": "",
@@ -123,8 +123,8 @@
       "id": "",
       "title": "Undo the first pickup",
       "role": "Mobile interface",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T11:10:34Z",
+      "status": "working",
+      "updatedAt": "2026-12-12T11:11:44Z",
       "summary": "Mobile interface engineering implements the on-screen change."
     },
     {
@@ -208,7 +208,7 @@
   "counts": {
     "active": 3,
     "queued": 0,
-    "blocked": 24,
+    "blocked": 25,
     "completed": 52
   },
   "staleAfterSeconds": 900
