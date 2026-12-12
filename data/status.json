@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T14:49:18Z",
+  "heartbeatAt": "2026-12-12T14:50:30Z",
   "state": "running",
-  "phase": "Undo the first pickup · Automatic installs await release QA",
+  "phase": "Building the native iPhone app · Automatic installs await release QA",
   "stopReason": null,
   "lastActivityAt": "2026-12-12T14:48:25Z",
   "current": [
@@ -197,8 +197,8 @@
   ],
   "runtime": {
     "service": "online",
-    "build": "idle",
-    "nativeInput": "available",
+    "build": "building",
+    "nativeInput": "reserved",
     "installation": "awaiting_qa",
     "installedAt": "2026-12-12T08:12:54Z",
     "installedTitle": "See the shortest route"

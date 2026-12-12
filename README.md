@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> Undo the first pickup · Automatic installs await release QA
+> Building the native iPhone app · Automatic installs await release QA
 >
-> Last check-in **12 Dec 2026, 18:49 Yerevan**.
-> Next check-in due by **12 Dec 2026, 19:04 Yerevan**.
+> Last check-in **12 Dec 2026, 18:50 Yerevan**.
+> Next check-in due by **12 Dec 2026, 19:05 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
