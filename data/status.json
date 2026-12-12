@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T16:25:37Z",
+  "heartbeatAt": "2026-12-12T16:27:53Z",
   "state": "running",
   "phase": "Boarding and passenger feedback · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T16:25:17Z",
+  "lastActivityAt": "2026-12-12T16:27:46Z",
   "current": [
     {
       "id": "",
       "title": "Boarding and passenger feedback",
       "role": "Native engineering",
       "status": "working",
-      "updatedAt": "2026-12-12T16:22:53Z"
+      "updatedAt": "2026-12-12T16:27:46Z"
     },
     {
       "id": "",
@@ -207,6 +207,15 @@
   "staleAfterSeconds": 900,
   "board": [
     {
+      "title": "Boarding and passenger feedback",
+      "role": "Native engineering",
+      "status": "working",
+      "updatedAt": "2026-12-12T16:27:46Z",
+      "owner": "Unity Developer",
+      "key": "fccefc7457c13546",
+      "stage": "Build"
+    },
+    {
       "title": "Safe Harbor Browsing",
       "role": "Mobile interface",
       "status": "done",
@@ -214,15 +223,6 @@
       "owner": "Mobile UI & Accessibility Developer",
       "key": "22a9b99ec4a7ba53",
       "stage": "Interface"
-    },
-    {
-      "title": "Boarding and passenger feedback",
-      "role": "Native engineering",
-      "status": "working",
-      "updatedAt": "2026-12-12T16:22:53Z",
-      "owner": "Unity Developer",
-      "key": "fccefc7457c13546",
-      "stage": "Build"
     },
     {
       "title": "Native iPhone build",
