@@ -1,9 +1,9 @@
 # Low Bridge studio
 
-> [!NOTE]
-> **Studio state is unknown**
+> [!TIP]
+> **Studio is running**
 >
-> Studio connection unavailable
+> Native iPhone build · Automatic installs await release QA
 >
 > Last check-in **12 Dec 2026, 13:49 Yerevan**.
 > Next check-in due by **12 Dec 2026, 14:04 Yerevan**.
@@ -18,13 +18,45 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**0** active · **0** queued · **0** completed
+**1** active · **0** queued · **48** completed
 
-No current tasks in this update.
+- **[Native iPhone build](https://github.com/areg06/low-bridge-studio/issues/4)**  
+  Mobile interface · Working · 12 Dec 2026, 13:49 Yerevan
+- **Show one crossing left**  
+  Native engineering · In review · 12 Dec 2026, 13:49 Yerevan
+- **Undo the first pickup**  
+  Mobile interface · Awaiting worker · 12 Dec 2026, 13:49 Yerevan
+- **[Optional rewards and game economy](https://github.com/areg06/low-bridge-studio/issues/4)**  
+  Mobile studio · In review · 12 Dec 2026, 13:28 Yerevan
+- **[Tap the pickup or finish marker](https://github.com/areg06/low-bridge-studio/issues/5)**  
+  Game design · In review · 12 Dec 2026, 12:20 Yerevan
+- **Native mobile production**  
+  Mobile interface · Blocked · 12 Dec 2026, 13:49 Yerevan
+- **Choose the next harbor improvement**  
+  Game design · Blocked · 12 Dec 2026, 13:49 Yerevan
+- **Safe Harbor Browsing**  
+  Native engineering · Blocked · 12 Dec 2026, 13:49 Yerevan
 
 ## Recently completed
 
-No completed tasks in this update.
+Latest recorded activity **12 Dec 2026, 13:49 Yerevan**.
+
+- **[Recovery and saved progress](https://github.com/areg06/low-bridge-studio/issues/4)**  
+  Production · Done · 12 Dec 2026, 13:27 Yerevan
+- **Choose the next harbor improvement**  
+  Game design · Done · 12 Dec 2026, 13:23 Yerevan
+- **Recover the red ferry**  
+  Mobile interface · Done · 12 Dec 2026, 13:21 Yerevan
+- **[First-player experience](https://github.com/areg06/low-bridge-studio/issues/4)**  
+  Production · Done · 12 Dec 2026, 13:13 Yerevan
+- **[Which ferry sails next](https://github.com/areg06/low-bridge-studio/issues/5)**  
+  Production · Done · 12 Dec 2026, 12:30 Yerevan
+- **[Harbor puzzles and level progression](https://github.com/areg06/low-bridge-studio/issues/5)**  
+  Production · Done · 12 Dec 2026, 12:26 Yerevan
+- **[Native mobile production](https://github.com/areg06/low-bridge-studio/issues/4)**  
+  Production · Done · 12 Dec 2026, 12:21 Yerevan
+- **Show one crossing left**  
+  Mobile interface · Done · 12 Dec 2026, 12:19 Yerevan
 
 ## Playtesting
 
