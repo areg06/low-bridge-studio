@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T17:48:19Z",
+  "heartbeatAt": "2026-12-12T18:06:24Z",
   "state": "idle",
   "phase": "Waiting for release repair or independent iPhone QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T17:48:19Z",
+  "lastActivityAt": "2026-12-12T18:06:24Z",
   "current": [
     {
       "id": "",
@@ -32,6 +32,20 @@
     },
     {
       "id": "",
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T18:06:24Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T18:06:24Z"
+    },
+    {
+      "id": "",
       "title": "Choose the next harbor improvement",
       "role": "Game design",
       "status": "blocked",
@@ -50,20 +64,6 @@
       "role": "Native engineering",
       "status": "blocked",
       "updatedAt": "2026-12-12T17:48:19Z"
-    },
-    {
-      "id": "",
-      "title": "Safe Harbor Browsing",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T17:48:19Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Mobile interface",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T17:21:22Z"
     }
   ],
   "upNext": [
@@ -207,6 +207,24 @@
   "staleAfterSeconds": 900,
   "board": [
     {
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T18:06:24Z",
+      "owner": "Mobile UI & Accessibility Developer",
+      "key": "0a0ade7990093aa5",
+      "stage": "Interface"
+    },
+    {
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T18:06:24Z",
+      "owner": "Mobile UI & Accessibility Developer",
+      "key": "4fc69db26b1a42ac",
+      "stage": "Interface"
+    },
+    {
       "title": "Choose the next harbor improvement",
       "role": "Game design",
       "status": "blocked",
@@ -242,24 +260,6 @@
       "owner": "Unity Developer",
       "key": "9b81cc337ba3abb0",
       "stage": "Build"
-    },
-    {
-      "title": "Native mobile production",
-      "role": "Mobile interface",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T17:21:22Z",
-      "owner": "Mobile UI & Accessibility Developer",
-      "key": "4fc69db26b1a42ac",
-      "stage": "Interface"
-    },
-    {
-      "title": "Native mobile production",
-      "role": "Mobile interface",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T17:21:18Z",
-      "owner": "Mobile UI & Accessibility Developer",
-      "key": "0a0ade7990093aa5",
-      "stage": "Interface"
     },
     {
       "title": "Choose the next harbor improvement",
