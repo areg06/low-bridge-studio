@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T08:22:46Z",
+  "heartbeatAt": "2026-12-12T08:24:00Z",
   "state": "running",
-  "phase": "Building the native iPhone app · Automatic installs await release QA",
+  "phase": "Harbor puzzles and level progression · Automatic installs await release QA",
   "stopReason": null,
   "lastActivityAt": "2026-12-12T08:21:47Z",
   "current": [
@@ -194,7 +194,7 @@
   ],
   "runtime": {
     "service": "online",
-    "build": "building",
+    "build": "idle",
     "nativeInput": "available",
     "installation": "awaiting_qa",
     "installedAt": "2026-12-12T08:12:54Z",
