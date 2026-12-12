@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T14:53:28Z",
+  "heartbeatAt": "2026-12-12T14:54:45Z",
   "state": "running",
-  "phase": "Undo the first pickup · Automatic installs await release QA",
+  "phase": "Building the native iPhone app · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T14:50:54Z",
+  "lastActivityAt": "2026-12-12T14:54:20Z",
   "current": [
     {
       "id": "",
       "title": "Undo the first pickup",
       "role": "Native engineering",
       "status": "working",
-      "updatedAt": "2026-12-12T14:48:25Z"
+      "updatedAt": "2026-12-12T14:54:20Z"
     },
     {
       "id": "",
@@ -22,15 +22,15 @@
     },
     {
       "id": "",
-      "title": "Undo the first pickup",
-      "role": "Mobile interface",
+      "title": "Choose the next harbor improvement",
+      "role": "Game design",
       "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T14:50:54Z"
+      "updatedAt": "2026-12-12T14:53:34Z"
     },
     {
       "id": "",
-      "title": "Choose the next harbor improvement",
-      "role": "Game design",
+      "title": "Undo the first pickup",
+      "role": "Mobile interface",
       "status": "awaiting_worker",
       "updatedAt": "2026-12-12T14:50:54Z"
     },
@@ -98,7 +98,7 @@
       "title": "Choose the next harbor improvement",
       "role": "Game design",
       "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T14:50:54Z",
+      "updatedAt": "2026-12-12T14:53:34Z",
       "summary": "Game design reviews player friction and prepares one proposal for the next implementation handoff."
     },
     {
@@ -122,7 +122,7 @@
       "title": "Undo the first pickup",
       "role": "Native engineering",
       "status": "working",
-      "updatedAt": "2026-12-12T14:48:25Z",
+      "updatedAt": "2026-12-12T14:54:20Z",
       "summary": "Engineering integrates the approved player change."
     },
     {
@@ -197,7 +197,7 @@
   ],
   "runtime": {
     "service": "online",
-    "build": "idle",
+    "build": "building",
     "nativeInput": "reserved",
     "installation": "awaiting_qa",
     "installedAt": "2026-12-12T08:12:54Z",
