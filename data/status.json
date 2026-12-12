@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T14:50:30Z",
+  "heartbeatAt": "2026-12-12T14:51:42Z",
   "state": "running",
   "phase": "Building the native iPhone app · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T14:48:25Z",
+  "lastActivityAt": "2026-12-12T14:50:54Z",
   "current": [
     {
       "id": "",
@@ -19,6 +19,20 @@
       "role": "Gameplay engineering",
       "status": "working",
       "updatedAt": "2026-12-12T14:48:21Z"
+    },
+    {
+      "id": "",
+      "title": "Undo the first pickup",
+      "role": "Mobile interface",
+      "status": "awaiting_worker",
+      "updatedAt": "2026-12-12T14:50:54Z"
+    },
+    {
+      "id": "",
+      "title": "Choose the next harbor improvement",
+      "role": "Game design",
+      "status": "awaiting_worker",
+      "updatedAt": "2026-12-12T14:50:54Z"
     },
     {
       "id": "",
@@ -47,20 +61,6 @@
       "id": "",
       "title": "Choose the next harbor improvement",
       "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T14:47:32Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Mobile interface",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T14:47:32Z"
-    },
-    {
-      "id": "",
-      "title": "Safe Harbor Browsing",
-      "role": "Native engineering",
       "status": "blocked",
       "updatedAt": "2026-12-12T14:47:32Z"
     }
@@ -97,8 +97,8 @@
       "id": "",
       "title": "Choose the next harbor improvement",
       "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T14:47:32Z",
+      "status": "awaiting_worker",
+      "updatedAt": "2026-12-12T14:50:54Z",
       "summary": "Game design reviews player friction and prepares one proposal for the next implementation handoff."
     },
     {
@@ -206,7 +206,7 @@
   "counts": {
     "active": 2,
     "queued": 0,
-    "blocked": 27,
+    "blocked": 25,
     "completed": 52
   },
   "staleAfterSeconds": 900
