@@ -1,17 +1,24 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T15:45:04Z",
+  "heartbeatAt": "2026-12-12T15:46:21Z",
   "state": "running",
-  "phase": "Touch controls and accessibility · Automatic installs await release QA",
+  "phase": "Native mobile production · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T15:44:17Z",
+  "lastActivityAt": "2026-12-12T15:46:07Z",
   "current": [
     {
       "id": "",
-      "title": "Touch controls and accessibility",
-      "role": "Production",
+      "title": "Native mobile production",
+      "role": "Game research",
       "status": "working",
-      "updatedAt": "2026-12-12T15:44:17Z"
+      "updatedAt": "2026-12-12T15:46:07Z"
+    },
+    {
+      "id": "",
+      "title": "A clearer chapter map",
+      "role": "Game design",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:46:06Z"
     },
     {
       "id": "",
@@ -53,17 +60,10 @@
     },
     {
       "id": "",
-      "title": "A clearer chapter map",
-      "role": "Game design",
+      "title": "Native mobile production",
+      "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-12T15:44:03Z"
-    },
-    {
-      "id": "",
-      "title": "Harbor puzzles and level progression",
-      "role": "Mobile studio",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T15:39:19Z"
+      "updatedAt": "2026-12-12T15:37:49Z"
     }
   ],
   "upNext": [
@@ -80,8 +80,8 @@
       "id": "",
       "title": "A clearer chapter map",
       "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T15:44:03Z",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:46:06Z",
       "summary": "The chart uses numbered buoys and one harbor detail card. Source checks cover the names and unlock messages for all 104 stops."
     },
     {
@@ -136,6 +136,20 @@
   "completed": [
     {
       "id": "",
+      "title": "Harbor puzzles and level progression",
+      "role": "Mobile studio",
+      "status": "done",
+      "updatedAt": "2026-12-12T15:46:06Z"
+    },
+    {
+      "id": "",
+      "title": "Touch controls and accessibility",
+      "role": "Production",
+      "status": "done",
+      "updatedAt": "2026-12-12T15:45:09Z"
+    },
+    {
+      "id": "",
       "title": "Recovery and saved progress",
       "role": "Mobile studio",
       "status": "done",
@@ -175,20 +189,6 @@
       "role": "Production",
       "status": "done",
       "updatedAt": "2026-12-12T15:29:47Z"
-    },
-    {
-      "id": "",
-      "title": "Undo the first pickup",
-      "role": "Mobile interface",
-      "status": "done",
-      "updatedAt": "2026-12-12T15:29:36Z"
-    },
-    {
-      "id": "",
-      "title": "Undo the first pickup",
-      "role": "Native engineering",
-      "status": "done",
-      "updatedAt": "2026-12-12T15:11:20Z"
     }
   ],
   "runtime": {
@@ -199,29 +199,45 @@
     "installedAt": "2026-12-12T15:23:19Z"
   },
   "counts": {
-    "active": 3,
+    "active": 4,
     "queued": 0,
-    "blocked": 31,
-    "completed": 59
+    "blocked": 28,
+    "completed": 61
   },
   "staleAfterSeconds": 900,
   "board": [
     {
-      "title": "Touch controls and accessibility",
-      "role": "Production",
+      "title": "Native mobile production",
+      "role": "Game research",
       "status": "working",
-      "updatedAt": "2026-12-12T15:44:17Z",
-      "owner": "Studio Producer",
-      "key": "f97228271d66f29e"
+      "updatedAt": "2026-12-12T15:46:07Z",
+      "owner": "Mobile Games Researcher",
+      "key": "02d8874ad989a12c"
     },
     {
       "title": "A clearer chapter map",
       "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T15:44:03Z",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:46:06Z",
       "owner": "Game & UX Designer",
       "key": "709481c43329ccb6",
       "summary": "The chart uses numbered buoys and one harbor detail card. Source checks cover the names and unlock messages for all 104 stops."
+    },
+    {
+      "title": "Harbor puzzles and level progression",
+      "role": "Mobile studio",
+      "status": "done",
+      "updatedAt": "2026-12-12T15:46:06Z",
+      "owner": "Studio team",
+      "key": "23c3ca0ace0cb75c"
+    },
+    {
+      "title": "Touch controls and accessibility",
+      "role": "Production",
+      "status": "done",
+      "updatedAt": "2026-12-12T15:45:09Z",
+      "owner": "Studio Producer",
+      "key": "f97228271d66f29e"
     },
     {
       "title": "Recovery and saved progress",
@@ -248,14 +264,6 @@
       "owner": "Mobile UI & Accessibility Developer",
       "key": "a0f3d8f41399a636",
       "stage": "Interface"
-    },
-    {
-      "title": "Harbor puzzles and level progression",
-      "role": "Mobile studio",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T15:39:19Z",
-      "owner": "Studio team",
-      "key": "23c3ca0ace0cb75c"
     },
     {
       "title": "Native mobile production",
@@ -399,14 +407,6 @@
       "key": "bd66cacd23dcf026",
       "stage": "QA",
       "summary": "Playtesters verify this change in the game."
-    },
-    {
-      "title": "Native mobile production",
-      "role": "Game research",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T15:18:53Z",
-      "owner": "Mobile Games Researcher",
-      "key": "02d8874ad989a12c"
     },
     {
       "title": "Undo the first pickup",
