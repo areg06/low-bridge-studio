@@ -1,40 +1,32 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T10:31:36Z",
+  "heartbeatAt": "2026-12-12T10:32:47Z",
   "state": "running",
-  "phase": "First-player experience · Automatic installs await release QA",
+  "phase": "Undo the first pickup · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T10:31:34Z",
+  "lastActivityAt": "2026-12-12T10:32:02Z",
   "current": [
+    {
+      "id": "",
+      "title": "Undo the first pickup",
+      "role": "Mobile interface",
+      "status": "working",
+      "updatedAt": "2026-12-12T10:32:02Z"
+    },
     {
       "id": "",
       "title": "First-player experience",
       "role": "Production",
       "status": "working",
-      "updatedAt": "2026-12-12T10:31:34Z",
-      "githubIssue": 4
-    },
-    {
-      "id": "",
-      "title": "Native iPhone build",
-      "role": "Mobile interface",
-      "status": "working",
-      "updatedAt": "2026-12-12T10:13:38Z",
+      "updatedAt": "2026-12-12T10:31:56Z",
       "githubIssue": 4
     },
     {
       "id": "",
       "title": "Recover the red ferry",
       "role": "Native engineering",
-      "status": "awaiting_worker",
+      "status": "working",
       "updatedAt": "2026-12-12T10:13:40Z"
-    },
-    {
-      "id": "",
-      "title": "Undo the first pickup",
-      "role": "Mobile interface",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T10:01:15Z"
     },
     {
       "id": "",
@@ -64,6 +56,13 @@
       "id": "",
       "title": "Choose the next harbor improvement",
       "role": "Game design",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T10:28:39Z"
+    },
+    {
+      "id": "",
+      "title": "Safe Harbor Browsing",
+      "role": "Native engineering",
       "status": "blocked",
       "updatedAt": "2026-12-12T10:28:39Z"
     }
@@ -116,7 +115,7 @@
       "id": "",
       "title": "Recover the red ferry",
       "role": "Native engineering",
-      "status": "awaiting_worker",
+      "status": "working",
       "updatedAt": "2026-12-12T10:13:40Z",
       "summary": "Engineering integrates the approved player change."
     },
@@ -124,12 +123,20 @@
       "id": "",
       "title": "Undo the first pickup",
       "role": "Mobile interface",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T10:01:15Z",
+      "status": "working",
+      "updatedAt": "2026-12-12T10:32:02Z",
       "summary": "Mobile interface engineering implements the on-screen change."
     }
   ],
   "completed": [
+    {
+      "id": "",
+      "title": "Native iPhone build",
+      "role": "Mobile interface",
+      "status": "done",
+      "updatedAt": "2026-12-12T10:31:51Z",
+      "githubIssue": 4
+    },
     {
       "id": "",
       "title": "Native mobile production",
@@ -181,14 +188,6 @@
       "status": "done",
       "updatedAt": "2026-12-12T08:30:14Z",
       "githubIssue": 5
-    },
-    {
-      "id": "",
-      "title": "Harbor puzzles and level progression",
-      "role": "Production",
-      "status": "done",
-      "updatedAt": "2026-12-12T08:26:38Z",
-      "githubIssue": 5
     }
   ],
   "runtime": {
@@ -200,10 +199,10 @@
     "installedTitle": "See the shortest route"
   },
   "counts": {
-    "active": 2,
+    "active": 3,
     "queued": 0,
     "blocked": 23,
-    "completed": 50
+    "completed": 51
   },
   "staleAfterSeconds": 900
 }
