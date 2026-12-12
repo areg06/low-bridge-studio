@@ -1,132 +1,16 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T04:50:11Z",
-  "state": "running",
-  "phase": "Director’s mobile request · New features are on hold for release QA",
+  "heartbeatAt": "2026-12-12T04:53:04Z",
+  "state": "unknown",
+  "phase": "Studio connection unavailable",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T04:48:26Z",
-  "current": [
-    {
-      "id": "",
-      "title": "Director’s mobile request",
-      "role": "Production",
-      "status": "working",
-      "updatedAt": "2026-12-12T04:48:07Z",
-      "githubIssue": 4
-    },
-    {
-      "id": "",
-      "title": "Touch controls and accessibility",
-      "role": "Mobile interface",
-      "status": "todo",
-      "updatedAt": "2026-12-11T22:13:35Z"
-    },
-    {
-      "id": "",
-      "title": "Undo Receipt",
-      "role": "Playtest and QA",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T04:48:26Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T04:46:37Z"
-    },
-    {
-      "id": "",
-      "title": "Channel Load Check",
-      "role": "Playtest and QA",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T04:12:19Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Mobile interface",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T03:29:42Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Mobile interface",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T03:29:42Z"
-    },
-    {
-      "id": "",
-      "title": "Readable Ferry Load",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T02:47:16Z"
-    }
-  ],
-  "completed": [
-    {
-      "id": "",
-      "title": "Readable text after returning to the game",
-      "role": "Production",
-      "status": "done",
-      "updatedAt": "2026-12-11T21:16:14Z"
-    },
-    {
-      "id": "",
-      "title": "Bus Jam iPhone interface walkthrough",
-      "role": "Mobile UX",
-      "status": "done",
-      "updatedAt": "2026-12-11T21:07:55Z"
-    },
-    {
-      "id": "",
-      "title": "Bus Jam iPhone interface research",
-      "role": "Game research",
-      "status": "done",
-      "updatedAt": "2026-12-11T21:02:04Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Game design",
-      "status": "done",
-      "updatedAt": "2026-12-11T20:57:39Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Game design",
-      "status": "done",
-      "updatedAt": "2026-12-11T18:19:46Z"
-    },
-    {
-      "id": "",
-      "title": "Replay and saved progress",
-      "role": "Game research",
-      "status": "done",
-      "updatedAt": "2026-12-11T16:22:55Z"
-    },
-    {
-      "id": "",
-      "title": "Safe Harbor Browsing",
-      "role": "Mobile interface",
-      "status": "done",
-      "updatedAt": "2026-12-11T16:22:01Z"
-    },
-    {
-      "id": "",
-      "title": "First-player UX examination",
-      "role": "Mobile UX",
-      "status": "done",
-      "updatedAt": "2026-12-11T16:20:55Z"
-    }
-  ],
+  "lastActivityAt": null,
+  "current": [],
+  "completed": [],
   "counts": {
-    "active": 1,
-    "queued": 1,
-    "blocked": 11,
-    "completed": 28
+    "active": 0,
+    "queued": 0,
+    "completed": 0
   },
   "staleAfterSeconds": 900
 }
