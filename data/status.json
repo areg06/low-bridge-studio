@@ -1,24 +1,31 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T15:25:14Z",
+  "heartbeatAt": "2026-12-12T15:26:30Z",
   "state": "running",
   "phase": "Touch controls and accessibility · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T15:24:13Z",
+  "lastActivityAt": "2026-12-12T15:26:05Z",
   "current": [
     {
       "id": "",
       "title": "Touch controls and accessibility",
       "role": "Production",
       "status": "working",
-      "updatedAt": "2026-12-12T15:24:13Z"
+      "updatedAt": "2026-12-12T15:26:05Z"
     },
     {
       "id": "",
       "title": "Native mobile production",
       "role": "Native engineering",
       "status": "working",
-      "updatedAt": "2026-12-12T15:19:42Z"
+      "updatedAt": "2026-12-12T15:25:42Z"
+    },
+    {
+      "id": "",
+      "title": "Recovery and saved progress",
+      "role": "Mobile studio",
+      "status": "todo",
+      "updatedAt": "2026-12-12T15:25:17Z"
     },
     {
       "id": "",
@@ -54,13 +61,6 @@
       "role": "Game design",
       "status": "in_review",
       "updatedAt": "2026-12-12T15:19:42Z"
-    },
-    {
-      "id": "",
-      "title": "Undo the first pickup",
-      "role": "Mobile interface",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T15:17:37Z"
     }
   ],
   "upNext": [
@@ -199,12 +199,44 @@
   },
   "counts": {
     "active": 2,
-    "queued": 4,
-    "blocked": 29,
+    "queued": 5,
+    "blocked": 30,
     "completed": 54
   },
   "staleAfterSeconds": 900,
   "board": [
+    {
+      "title": "Touch controls and accessibility",
+      "role": "Production",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:26:05Z",
+      "owner": "Studio Producer",
+      "key": "f97228271d66f29e"
+    },
+    {
+      "title": "Native mobile production",
+      "role": "Native engineering",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:25:42Z",
+      "owner": "Unity Developer",
+      "key": "8f5bd80856170568"
+    },
+    {
+      "title": "Recovery and saved progress",
+      "role": "Mobile studio",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T15:25:42Z",
+      "owner": "Unassigned",
+      "key": "dabf27d5ea1f999b"
+    },
+    {
+      "title": "Recovery and saved progress",
+      "role": "Mobile studio",
+      "status": "todo",
+      "updatedAt": "2026-12-12T15:25:17Z",
+      "owner": "Studio team",
+      "key": "c11891839a6d285f"
+    },
     {
       "title": "Harbor puzzles and level progression",
       "role": "Mobile studio",
@@ -212,14 +244,6 @@
       "updatedAt": "2026-12-12T15:24:13Z",
       "owner": "Studio team",
       "key": "23c3ca0ace0cb75c"
-    },
-    {
-      "title": "Touch controls and accessibility",
-      "role": "Production",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:24:13Z",
-      "owner": "Studio Producer",
-      "key": "f97228271d66f29e"
     },
     {
       "title": "A clearer chapter map",
@@ -283,14 +307,6 @@
       "owner": "Game & UX Designer",
       "key": "8290307a86816ccd",
       "stage": "Design"
-    },
-    {
-      "title": "Native mobile production",
-      "role": "Native engineering",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:19:42Z",
-      "owner": "Unity Developer",
-      "key": "8f5bd80856170568"
     },
     {
       "title": "Ferry boarding and selection motion",
