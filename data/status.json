@@ -1,11 +1,18 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T16:32:18Z",
-  "state": "idle",
-  "phase": "Waiting for release repair or independent iPhone QA",
+  "heartbeatAt": "2026-12-12T16:33:30Z",
+  "state": "running",
+  "phase": "Choose the next harbor improvement · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T16:32:12Z",
+  "lastActivityAt": "2026-12-12T16:32:25Z",
   "current": [
+    {
+      "id": "",
+      "title": "Choose the next harbor improvement",
+      "role": "Game design",
+      "status": "working",
+      "updatedAt": "2026-12-12T16:32:25Z"
+    },
     {
       "id": "",
       "title": "First-player experience",
@@ -57,13 +64,6 @@
       "role": "Native engineering",
       "status": "blocked",
       "updatedAt": "2026-12-12T16:20:20Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Mobile interface",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T16:20:19Z"
     }
   ],
   "upNext": [
@@ -88,8 +88,8 @@
       "id": "",
       "title": "Choose the next harbor improvement",
       "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T16:20:19Z",
+      "status": "working",
+      "updatedAt": "2026-12-12T16:32:25Z",
       "summary": "Game design reviews player friction and prepares one proposal for the next implementation handoff."
     },
     {
@@ -199,13 +199,23 @@
     "installedAt": "2026-12-12T15:23:19Z"
   },
   "counts": {
-    "active": 0,
+    "active": 1,
     "queued": 0,
     "blocked": 30,
     "completed": 66
   },
   "staleAfterSeconds": 900,
   "board": [
+    {
+      "title": "Choose the next harbor improvement",
+      "role": "Game design",
+      "status": "working",
+      "updatedAt": "2026-12-12T16:32:25Z",
+      "owner": "Game & UX Designer",
+      "key": "d5be32f820f91788",
+      "stage": "Design",
+      "summary": "Game design reviews player friction and prepares one proposal for the next implementation handoff."
+    },
     {
       "title": "Boarding and passenger feedback",
       "role": "Native engineering",
