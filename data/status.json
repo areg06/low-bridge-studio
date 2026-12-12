@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T15:31:59Z",
+  "heartbeatAt": "2026-12-12T15:33:13Z",
   "state": "running",
   "phase": "Native mobile production · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T15:31:42Z",
+  "lastActivityAt": "2026-12-12T15:32:36Z",
   "current": [
     {
       "id": "",
@@ -206,6 +206,33 @@
   "staleAfterSeconds": 900,
   "board": [
     {
+      "title": "Channel Load Check",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T15:32:36Z",
+      "owner": "Unity Developer",
+      "key": "aed3e8b7ef113135",
+      "stage": "Build"
+    },
+    {
+      "title": "Safe Harbor Browsing",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T15:32:34Z",
+      "owner": "Unity Developer",
+      "key": "9b81cc337ba3abb0",
+      "stage": "Build"
+    },
+    {
+      "title": "Readable Ferry Load",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T15:32:31Z",
+      "owner": "Unity Developer",
+      "key": "b54098f7063d3cfe",
+      "stage": "Build"
+    },
+    {
       "title": "Native mobile production",
       "role": "Mobile interface",
       "status": "working",
@@ -379,33 +406,6 @@
       "owner": "Mobile UI & Accessibility Developer",
       "key": "4fc69db26b1a42ac",
       "stage": "Interface"
-    },
-    {
-      "title": "Channel Load Check",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T15:17:36Z",
-      "owner": "Unity Developer",
-      "key": "aed3e8b7ef113135",
-      "stage": "Build"
-    },
-    {
-      "title": "Safe Harbor Browsing",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T15:17:34Z",
-      "owner": "Unity Developer",
-      "key": "9b81cc337ba3abb0",
-      "stage": "Build"
-    },
-    {
-      "title": "Readable Ferry Load",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T15:17:32Z",
-      "owner": "Unity Developer",
-      "key": "b54098f7063d3cfe",
-      "stage": "Build"
     },
     {
       "title": "Undo the first pickup",
