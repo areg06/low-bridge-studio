@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T08:20:23Z",
+  "heartbeatAt": "2026-12-12T08:21:34Z",
   "state": "running",
   "phase": "Recover the red ferry · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T08:20:11Z",
+  "lastActivityAt": "2026-12-12T08:21:32Z",
   "current": [
     {
       "id": "",
@@ -12,22 +12,6 @@
       "role": "Mobile interface",
       "status": "working",
       "updatedAt": "2026-12-12T08:19:43Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Production",
-      "status": "working",
-      "updatedAt": "2026-12-12T08:19:03Z",
-      "githubIssue": 4
-    },
-    {
-      "id": "",
-      "title": "First-player experience",
-      "role": "Native engineering",
-      "status": "working",
-      "updatedAt": "2026-12-12T08:10:22Z",
-      "githubIssue": 4
     },
     {
       "id": "",
@@ -66,6 +50,22 @@
       "role": "Game design",
       "status": "in_review",
       "updatedAt": "2026-12-12T08:20:11Z",
+      "githubIssue": 5
+    },
+    {
+      "id": "",
+      "title": "First-player experience",
+      "role": "Native engineering",
+      "status": "awaiting_worker",
+      "updatedAt": "2026-12-12T08:10:22Z",
+      "githubIssue": 4
+    },
+    {
+      "id": "",
+      "title": "Which ferry sails next",
+      "role": "Production",
+      "status": "in_review",
+      "updatedAt": "2026-12-12T07:54:58Z",
       "githubIssue": 5
     }
   ],
@@ -133,6 +133,14 @@
   "completed": [
     {
       "id": "",
+      "title": "Native mobile production",
+      "role": "Production",
+      "status": "done",
+      "updatedAt": "2026-12-12T08:21:32Z",
+      "githubIssue": 4
+    },
+    {
+      "id": "",
       "title": "Show one crossing left",
       "role": "Mobile interface",
       "status": "done",
@@ -182,14 +190,6 @@
       "status": "done",
       "updatedAt": "2026-12-12T07:41:07Z",
       "githubIssue": 5
-    },
-    {
-      "id": "",
-      "title": "Recovery and saved progress",
-      "role": "Mobile interface",
-      "status": "done",
-      "updatedAt": "2026-12-12T05:48:02Z",
-      "githubIssue": 4
     }
   ],
   "runtime": {
@@ -201,10 +201,10 @@
     "installedTitle": "See the shortest route"
   },
   "counts": {
-    "active": 3,
+    "active": 1,
     "queued": 4,
     "blocked": 23,
-    "completed": 41
+    "completed": 42
   },
   "staleAfterSeconds": 900
 }
