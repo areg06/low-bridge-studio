@@ -5,8 +5,8 @@
 >
 > Studio connection unavailable
 >
-> Last check-in **12 Dec 2026, 14:01 Yerevan**.
-> Next check-in due by **12 Dec 2026, 14:16 Yerevan**.
+> Last check-in **12 Dec 2026, 14:06 Yerevan**.
+> Next check-in due by **12 Dec 2026, 14:21 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
