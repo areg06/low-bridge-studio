@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T15:09:14Z",
+  "heartbeatAt": "2026-12-12T15:10:29Z",
   "state": "running",
-  "phase": "Harbor puzzles and level progression · Automatic installs await release QA",
+  "phase": "Building the native iPhone app · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T15:09:08Z",
+  "lastActivityAt": "2026-12-12T15:10:14Z",
   "current": [
+    {
+      "id": "",
+      "title": "Touch controls and accessibility",
+      "role": "Production",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:10:14Z"
+    },
     {
       "id": "",
       "title": "Harbor puzzles and level progression",
       "role": "Game design",
       "status": "working",
       "updatedAt": "2026-12-12T15:09:08Z"
-    },
-    {
-      "id": "",
-      "title": "Touch controls and accessibility",
-      "role": "Production",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:09:04Z"
     },
     {
       "id": "",
@@ -45,8 +45,8 @@
       "id": "",
       "title": "Undo the first pickup",
       "role": "Mobile interface",
-      "status": "todo",
-      "updatedAt": "2026-12-12T15:06:33Z"
+      "status": "awaiting_worker",
+      "updatedAt": "2026-12-12T15:10:08Z"
     },
     {
       "id": "",
@@ -194,19 +194,45 @@
   ],
   "runtime": {
     "service": "online",
-    "build": "idle",
+    "build": "building",
     "nativeInput": "reserved",
     "installation": "awaiting_qa",
     "installedAt": "2026-12-12T14:58:17Z"
   },
   "counts": {
     "active": 3,
-    "queued": 3,
-    "blocked": 25,
+    "queued": 2,
+    "blocked": 26,
     "completed": 53
   },
   "staleAfterSeconds": 900,
   "board": [
+    {
+      "title": "Touch controls and accessibility",
+      "role": "Production",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:10:14Z",
+      "owner": "Studio Producer",
+      "key": "f97228271d66f29e"
+    },
+    {
+      "title": "Undo the first pickup",
+      "role": "Mobile interface",
+      "status": "awaiting_worker",
+      "updatedAt": "2026-12-12T15:10:08Z",
+      "owner": "Mobile UI & Accessibility Developer",
+      "key": "47f53540f5b88c8d",
+      "stage": "Interface",
+      "summary": "Mobile interface engineering implements the on-screen change."
+    },
+    {
+      "title": "Harbor puzzles and level progression",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T15:09:54Z",
+      "owner": "Unity Developer",
+      "key": "da0abc5d717a50f8"
+    },
     {
       "title": "Harbor puzzles and level progression",
       "role": "Game design",
@@ -214,14 +240,6 @@
       "updatedAt": "2026-12-12T15:09:08Z",
       "owner": "Game & UX Designer",
       "key": "709481c43329ccb6"
-    },
-    {
-      "title": "Touch controls and accessibility",
-      "role": "Production",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:09:04Z",
-      "owner": "Studio Producer",
-      "key": "f97228271d66f29e"
     },
     {
       "title": "Ferry boarding and selection motion",
@@ -267,16 +285,6 @@
       "key": "304f2dbf2583156b",
       "stage": "Gameplay",
       "summary": "Gameplay engineering implements the change to play."
-    },
-    {
-      "title": "Undo the first pickup",
-      "role": "Mobile interface",
-      "status": "todo",
-      "updatedAt": "2026-12-12T15:06:33Z",
-      "owner": "Mobile UI & Accessibility Developer",
-      "key": "47f53540f5b88c8d",
-      "stage": "Interface",
-      "summary": "Mobile interface engineering implements the on-screen change."
     },
     {
       "title": "Undo the first pickup",
