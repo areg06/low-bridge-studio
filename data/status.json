@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T16:23:53Z",
+  "heartbeatAt": "2026-12-12T16:25:37Z",
   "state": "running",
   "phase": "Boarding and passenger feedback · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T16:22:53Z",
+  "lastActivityAt": "2026-12-12T16:25:17Z",
   "current": [
     {
       "id": "",
@@ -136,6 +136,13 @@
   "completed": [
     {
       "id": "",
+      "title": "Safe Harbor Browsing",
+      "role": "Mobile interface",
+      "status": "done",
+      "updatedAt": "2026-12-12T16:25:17Z"
+    },
+    {
+      "id": "",
       "title": "Native iPhone build",
       "role": "Native engineering",
       "status": "done",
@@ -182,13 +189,6 @@
       "role": "Mobile studio",
       "status": "done",
       "updatedAt": "2026-12-12T15:46:06Z"
-    },
-    {
-      "id": "",
-      "title": "Touch controls and accessibility",
-      "role": "Production",
-      "status": "done",
-      "updatedAt": "2026-12-12T15:45:09Z"
     }
   ],
   "runtime": {
@@ -206,6 +206,15 @@
   },
   "staleAfterSeconds": 900,
   "board": [
+    {
+      "title": "Safe Harbor Browsing",
+      "role": "Mobile interface",
+      "status": "done",
+      "updatedAt": "2026-12-12T16:25:17Z",
+      "owner": "Mobile UI & Accessibility Developer",
+      "key": "22a9b99ec4a7ba53",
+      "stage": "Interface"
+    },
     {
       "title": "Boarding and passenger feedback",
       "role": "Native engineering",
@@ -933,15 +942,6 @@
       "githubIssue": 1,
       "owner": "Mobile Games Researcher",
       "key": "5485a121d50e3419"
-    },
-    {
-      "title": "Safe Harbor Browsing",
-      "role": "Mobile interface",
-      "status": "done",
-      "updatedAt": "2026-12-11T16:22:01Z",
-      "owner": "Mobile UI & Accessibility Developer",
-      "key": "22a9b99ec4a7ba53",
-      "stage": "Interface"
     },
     {
       "title": "First-player UX examination",

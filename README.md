@@ -5,8 +5,8 @@
 >
 > Boarding and passenger feedback · Automatic installs await release QA
 >
-> Last check-in **12 Dec 2026, 20:23 Yerevan**.
-> Next check-in due by **12 Dec 2026, 20:38 Yerevan**.
+> Last check-in **12 Dec 2026, 20:25 Yerevan**.
+> Next check-in due by **12 Dec 2026, 20:40 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -39,8 +39,10 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 20:22 Yerevan**.
+Latest recorded activity **12 Dec 2026, 20:25 Yerevan**.
 
+- **Safe Harbor Browsing**  
+  Mobile interface · Done · 12 Dec 2026, 20:25 Yerevan
 - **Native iPhone build**  
   Native engineering · Done · 12 Dec 2026, 20:22 Yerevan
 - **Boarding and passenger feedback**  
@@ -55,8 +57,6 @@ Latest recorded activity **12 Dec 2026, 20:22 Yerevan**.
   Production · Done · 12 Dec 2026, 19:52 Yerevan
 - **Harbor puzzles and level progression**  
   Mobile studio · Done · 12 Dec 2026, 19:46 Yerevan
-- **Touch controls and accessibility**  
-  Production · Done · 12 Dec 2026, 19:45 Yerevan
 
 ## Playtesting
 
