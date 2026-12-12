@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T18:20:02Z",
+  "heartbeatAt": "2026-12-12T18:21:14Z",
   "state": "idle",
   "phase": "Waiting for release repair or independent iPhone QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T18:06:24Z",
+  "lastActivityAt": "2026-12-12T18:20:21Z",
   "current": [
     {
       "id": "",
@@ -32,38 +32,38 @@
     },
     {
       "id": "",
-      "title": "Native mobile production",
-      "role": "Mobile interface",
+      "title": "Channel Load Check",
+      "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-12T18:06:24Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Mobile interface",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T18:06:24Z"
-    },
-    {
-      "id": "",
-      "title": "Choose the next harbor improvement",
-      "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T17:48:19Z"
+      "updatedAt": "2026-12-12T18:20:21Z"
     },
     {
       "id": "",
       "title": "Readable Ferry Load",
       "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-12T17:48:19Z"
+      "updatedAt": "2026-12-12T18:20:21Z"
     },
     {
       "id": "",
-      "title": "Channel Load Check",
+      "title": "Choose the next harbor improvement",
+      "role": "Game design",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T18:20:20Z"
+    },
+    {
+      "id": "",
+      "title": "Safe Harbor Browsing",
       "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-12T17:48:19Z"
+      "updatedAt": "2026-12-12T18:20:19Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T18:06:24Z"
     }
   ],
   "upNext": [
@@ -89,7 +89,7 @@
       "title": "Choose the next harbor improvement",
       "role": "Game design",
       "status": "blocked",
-      "updatedAt": "2026-12-12T17:48:19Z",
+      "updatedAt": "2026-12-12T18:20:20Z",
       "summary": "Game design reviews player friction and prepares one proposal for the next implementation handoff."
     },
     {
@@ -207,6 +207,43 @@
   "staleAfterSeconds": 900,
   "board": [
     {
+      "title": "Channel Load Check",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T18:20:21Z",
+      "owner": "Unity Developer",
+      "key": "aed3e8b7ef113135",
+      "stage": "Build"
+    },
+    {
+      "title": "Readable Ferry Load",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T18:20:21Z",
+      "owner": "Unity Developer",
+      "key": "b54098f7063d3cfe",
+      "stage": "Build"
+    },
+    {
+      "title": "Choose the next harbor improvement",
+      "role": "Game design",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T18:20:20Z",
+      "owner": "Game & UX Designer",
+      "key": "5dc0962552da59e2",
+      "stage": "Design",
+      "summary": "Game design reviews player friction and prepares one proposal for the next implementation handoff."
+    },
+    {
+      "title": "Safe Harbor Browsing",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T18:20:19Z",
+      "owner": "Unity Developer",
+      "key": "9b81cc337ba3abb0",
+      "stage": "Build"
+    },
+    {
       "title": "Native mobile production",
       "role": "Mobile interface",
       "status": "blocked",
@@ -223,43 +260,6 @@
       "owner": "Mobile UI & Accessibility Developer",
       "key": "4fc69db26b1a42ac",
       "stage": "Interface"
-    },
-    {
-      "title": "Choose the next harbor improvement",
-      "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T17:48:19Z",
-      "owner": "Game & UX Designer",
-      "key": "5dc0962552da59e2",
-      "stage": "Design",
-      "summary": "Game design reviews player friction and prepares one proposal for the next implementation handoff."
-    },
-    {
-      "title": "Readable Ferry Load",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T17:48:19Z",
-      "owner": "Unity Developer",
-      "key": "b54098f7063d3cfe",
-      "stage": "Build"
-    },
-    {
-      "title": "Channel Load Check",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T17:48:19Z",
-      "owner": "Unity Developer",
-      "key": "aed3e8b7ef113135",
-      "stage": "Build"
-    },
-    {
-      "title": "Safe Harbor Browsing",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T17:48:19Z",
-      "owner": "Unity Developer",
-      "key": "9b81cc337ba3abb0",
-      "stage": "Build"
     },
     {
       "title": "Choose the next harbor improvement",
