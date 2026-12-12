@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T15:53:39Z",
+  "heartbeatAt": "2026-12-12T15:55:55Z",
   "state": "running",
   "phase": "Native iPhone build · Automatic installs await release QA",
   "stopReason": null,
@@ -194,7 +194,7 @@
   "runtime": {
     "service": "online",
     "build": "idle",
-    "nativeInput": "available",
+    "nativeInput": "reserved",
     "installation": "awaiting_qa",
     "installedAt": "2026-12-12T15:23:19Z"
   },
