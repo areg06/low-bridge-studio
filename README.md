@@ -5,8 +5,8 @@
 >
 > Native mobile production · Automatic installs await release QA
 >
-> Last check-in **12 Dec 2026, 19:33 Yerevan**.
-> Next check-in due by **12 Dec 2026, 19:48 Yerevan**.
+> Last check-in **12 Dec 2026, 19:34 Yerevan**.
+> Next check-in due by **12 Dec 2026, 19:49 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,28 +18,28 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**3** active · **3** queued · **56** completed
+**2** active · **2** queued · **56** completed
 
 - **Native mobile production**  
   Mobile interface · Working · 12 Dec 2026, 19:31 Yerevan
-- **Touch controls and accessibility**  
-  Production · Working · 12 Dec 2026, 19:31 Yerevan
 - **A clearer chapter map**  
   Native engineering · Working · 12 Dec 2026, 19:30 Yerevan
-- **Native mobile production**  
-  Native engineering · Todo · 12 Dec 2026, 19:30 Yerevan
 - **Recovery and saved progress**  
   Mobile studio · Todo · 12 Dec 2026, 19:25 Yerevan
 - **Native iPhone build**  
   Native engineering · Todo · 12 Dec 2026, 19:23 Yerevan
+- **Native mobile production**  
+  Native engineering · In review · 12 Dec 2026, 19:33 Yerevan
 - **Ferry boarding and selection motion**  
   Game design · In review · 12 Dec 2026, 19:31 Yerevan
 - **[First-player experience](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Native engineering · Awaiting worker · 12 Dec 2026, 19:05 Yerevan
+- **[Optional rewards and game economy](https://github.com/areg06/low-bridge-studio/issues/4)**  
+  Mobile studio · In review · 12 Dec 2026, 13:28 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 19:32 Yerevan**.
+Latest recorded activity **12 Dec 2026, 19:33 Yerevan**.
 
 - **Boarding and passenger feedback**  
   Mobile interface · Done · 12 Dec 2026, 19:30 Yerevan
