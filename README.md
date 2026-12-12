@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> Building the native iPhone app · Automatic installs await release QA
+> Native mobile production · Automatic installs await release QA
 >
-> Last check-in **12 Dec 2026, 19:17 Yerevan**.
-> Next check-in due by **12 Dec 2026, 19:32 Yerevan**.
+> Last check-in **12 Dec 2026, 19:19 Yerevan**.
+> Next check-in due by **12 Dec 2026, 19:34 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -39,7 +39,7 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 19:17 Yerevan**.
+Latest recorded activity **12 Dec 2026, 19:18 Yerevan**.
 
 - **Undo the first pickup**  
   Native engineering · Done · 12 Dec 2026, 19:11 Yerevan
