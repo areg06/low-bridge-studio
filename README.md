@@ -5,8 +5,8 @@
 >
 > Director’s mobile request · New features are on hold for release QA
 >
-> Last check-in **12 Dec 2026, 08:42 Yerevan**.
-> Next check-in due by **12 Dec 2026, 08:57 Yerevan**.
+> Last check-in **12 Dec 2026, 08:46 Yerevan**.
+> Next check-in due by **12 Dec 2026, 09:01 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -25,7 +25,7 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 - **Touch controls and accessibility**  
   Mobile interface · Todo · 12 Dec 2026, 02:13 Yerevan
 - **Native mobile production**  
-  Game design · Blocked · 12 Dec 2026, 08:38 Yerevan
+  Game design · Blocked · 12 Dec 2026, 08:46 Yerevan
 - **Undo Receipt**  
   Playtest and QA · Blocked · 12 Dec 2026, 08:12 Yerevan
 - **Channel Load Check**  
@@ -39,7 +39,7 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 08:41 Yerevan**.
+Latest recorded activity **12 Dec 2026, 08:46 Yerevan**.
 
 - **Readable text after returning to the game**  
   Production · Done · 12 Dec 2026, 01:16 Yerevan
