@@ -1,11 +1,19 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T08:13:02Z",
+  "heartbeatAt": "2026-12-12T08:14:11Z",
   "state": "running",
-  "phase": "First-player experience · Automatic installs await release QA",
+  "phase": "Native mobile production · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T08:12:43Z",
+  "lastActivityAt": "2026-12-12T08:14:06Z",
   "current": [
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Production",
+      "status": "working",
+      "updatedAt": "2026-12-12T08:13:49Z",
+      "githubIssue": 4
+    },
     {
       "id": "",
       "title": "First-player experience",
@@ -20,14 +28,6 @@
       "role": "Mobile interface",
       "status": "working",
       "updatedAt": "2026-12-12T08:08:15Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Production",
-      "status": "working",
-      "updatedAt": "2026-12-12T07:56:26Z",
-      "githubIssue": 4
     },
     {
       "id": "",
@@ -189,9 +189,10 @@
   "runtime": {
     "service": "online",
     "build": "idle",
-    "nativeInput": "reserved",
+    "nativeInput": "available",
     "installation": "awaiting_qa",
-    "installedAt": "2026-12-12T08:12:54Z"
+    "installedAt": "2026-12-12T08:12:54Z",
+    "installedTitle": "See the shortest route"
   },
   "counts": {
     "active": 3,
