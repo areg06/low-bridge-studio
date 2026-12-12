@@ -5,8 +5,8 @@
 >
 > Bus Jam iPhone interface research · New features are on hold for release QA
 >
-> Last check-in **12 Dec 2026, 11:50 Yerevan**.
-> Next check-in due by **12 Dec 2026, 12:05 Yerevan**.
+> Last check-in **12 Dec 2026, 11:51 Yerevan**.
+> Next check-in due by **12 Dec 2026, 12:06 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,7 +18,7 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**2** active · **1** queued · **36** completed
+**2** active · **1** queued · **37** completed
 
 - **Bus Jam iPhone interface research**  
   Production · Working · 12 Dec 2026, 11:49 Yerevan
@@ -26,21 +26,23 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
   Mobile interface · Working · 12 Dec 2026, 11:49 Yerevan
 - **Harbor puzzles and level progression**  
   Production · Todo · 12 Dec 2026, 11:50 Yerevan
-- **Native mobile production**  
-  Production · In review · 12 Dec 2026, 11:49 Yerevan
 - **Native iPhone build**  
   Mobile interface · In review · 12 Dec 2026, 10:08 Yerevan
 - **Optional rewards and game economy**  
   Mobile studio · In review · 12 Dec 2026, 09:09 Yerevan
 - **First-player experience**  
-  Production · Blocked · 12 Dec 2026, 11:49 Yerevan
+  Production · Blocked · 12 Dec 2026, 11:50 Yerevan
 - **Touch controls and accessibility**  
   Production · Blocked · 12 Dec 2026, 11:49 Yerevan
+- **First-player experience**  
+  Playtest and QA · Blocked · 12 Dec 2026, 11:47 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 11:50 Yerevan**.
+Latest recorded activity **12 Dec 2026, 11:51 Yerevan**.
 
+- **Native mobile production**  
+  Production · Done · 12 Dec 2026, 11:51 Yerevan
 - **Dogleg Reach**  
   Mobile interface · Done · 12 Dec 2026, 11:44 Yerevan
 - **Touch controls and accessibility**  
@@ -55,8 +57,6 @@ Latest recorded activity **12 Dec 2026, 11:50 Yerevan**.
   Game research · Done · 12 Dec 2026, 09:05 Yerevan
 - **Harbor puzzles and level progression**  
   Production · Done · 12 Dec 2026, 08:59 Yerevan
-- **Optional rewards and game economy**  
-  Production · Done · 12 Dec 2026, 08:51 Yerevan
 
 ## Playtesting
 
