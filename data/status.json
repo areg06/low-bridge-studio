@@ -1,24 +1,32 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T08:21:34Z",
+  "heartbeatAt": "2026-12-12T08:22:46Z",
   "state": "running",
-  "phase": "Recover the red ferry · Automatic installs await release QA",
+  "phase": "Building the native iPhone app · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T08:21:32Z",
+  "lastActivityAt": "2026-12-12T08:21:47Z",
   "current": [
+    {
+      "id": "",
+      "title": "Harbor puzzles and level progression",
+      "role": "Production",
+      "status": "working",
+      "updatedAt": "2026-12-12T08:21:47Z",
+      "githubIssue": 5
+    },
+    {
+      "id": "",
+      "title": "Show one crossing left",
+      "role": "Native engineering",
+      "status": "working",
+      "updatedAt": "2026-12-12T08:21:37Z"
+    },
     {
       "id": "",
       "title": "Recover the red ferry",
       "role": "Mobile interface",
       "status": "working",
       "updatedAt": "2026-12-12T08:19:43Z"
-    },
-    {
-      "id": "",
-      "title": "Show one crossing left",
-      "role": "Native engineering",
-      "status": "todo",
-      "updatedAt": "2026-12-12T08:19:40Z"
     },
     {
       "id": "",
@@ -38,11 +46,11 @@
     },
     {
       "id": "",
-      "title": "Harbor puzzles and level progression",
+      "title": "First-player experience",
       "role": "Production",
-      "status": "todo",
-      "updatedAt": "2026-12-12T07:50:17Z",
-      "githubIssue": 5
+      "status": "in_review",
+      "updatedAt": "2026-12-12T08:21:36Z",
+      "githubIssue": 4
     },
     {
       "id": "",
@@ -51,14 +59,6 @@
       "status": "in_review",
       "updatedAt": "2026-12-12T08:20:11Z",
       "githubIssue": 5
-    },
-    {
-      "id": "",
-      "title": "First-player experience",
-      "role": "Native engineering",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T08:10:22Z",
-      "githubIssue": 4
     },
     {
       "id": "",
@@ -109,8 +109,8 @@
       "id": "",
       "title": "Show one crossing left",
       "role": "Native engineering",
-      "status": "todo",
-      "updatedAt": "2026-12-12T08:19:40Z",
+      "status": "working",
+      "updatedAt": "2026-12-12T08:21:37Z",
       "summary": "Engineering integrates the approved player change."
     },
     {
@@ -194,15 +194,15 @@
   ],
   "runtime": {
     "service": "online",
-    "build": "idle",
+    "build": "building",
     "nativeInput": "available",
     "installation": "awaiting_qa",
     "installedAt": "2026-12-12T08:12:54Z",
     "installedTitle": "See the shortest route"
   },
   "counts": {
-    "active": 1,
-    "queued": 4,
+    "active": 3,
+    "queued": 2,
     "blocked": 23,
     "completed": 42
   },
