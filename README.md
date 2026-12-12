@@ -5,8 +5,8 @@
 >
 > Native mobile production · Automatic installs await release QA
 >
-> Last check-in **12 Dec 2026, 19:35 Yerevan**.
-> Next check-in due by **12 Dec 2026, 19:50 Yerevan**.
+> Last check-in **12 Dec 2026, 19:37 Yerevan**.
+> Next check-in due by **12 Dec 2026, 19:52 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,18 +18,18 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**1** active · **2** queued · **57** completed
+**3** active · **2** queued · **58** completed
 
+- **Native mobile production**  
+  Native engineering · Working · 12 Dec 2026, 19:36 Yerevan
+- **A clearer chapter map**  
+  Game design · Working · 12 Dec 2026, 19:36 Yerevan
 - **Native mobile production**  
   Mobile interface · Working · 12 Dec 2026, 19:31 Yerevan
 - **Recovery and saved progress**  
   Mobile studio · Todo · 12 Dec 2026, 19:35 Yerevan
 - **Native iPhone build**  
   Native engineering · Todo · 12 Dec 2026, 19:23 Yerevan
-- **Native mobile production**  
-  Native engineering · In review · 12 Dec 2026, 19:33 Yerevan
-- **Ferry boarding and selection motion**  
-  Game design · In review · 12 Dec 2026, 19:31 Yerevan
 - **[First-player experience](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Native engineering · Awaiting worker · 12 Dec 2026, 19:05 Yerevan
 - **[Optional rewards and game economy](https://github.com/areg06/low-bridge-studio/issues/4)**  
@@ -39,8 +39,10 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 19:35 Yerevan**.
+Latest recorded activity **12 Dec 2026, 19:36 Yerevan**.
 
+- **Ferry boarding and selection motion**  
+  Game design · Done · 12 Dec 2026, 19:36 Yerevan
 - **A clearer chapter map**  
   Native engineering · Done · 12 Dec 2026, 19:35 Yerevan
 - **Boarding and passenger feedback**  
@@ -55,8 +57,6 @@ Latest recorded activity **12 Dec 2026, 19:35 Yerevan**.
   Native engineering · Done · 12 Dec 2026, 19:11 Yerevan
 - **Show the shared Island lesson**  
   Gameplay engineering · Done · 12 Dec 2026, 19:08 Yerevan
-- **Recover the red ferry**  
-  Native engineering · Done · 12 Dec 2026, 15:05 Yerevan
 
 ## Playtesting
 

@@ -1,11 +1,25 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T15:35:48Z",
+  "heartbeatAt": "2026-12-12T15:37:16Z",
   "state": "running",
   "phase": "Native mobile production · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T15:35:31Z",
+  "lastActivityAt": "2026-12-12T15:36:49Z",
   "current": [
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Native engineering",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:36:49Z"
+    },
+    {
+      "id": "",
+      "title": "A clearer chapter map",
+      "role": "Game design",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:36:28Z"
+    },
     {
       "id": "",
       "title": "Native mobile production",
@@ -26,20 +40,6 @@
       "role": "Native engineering",
       "status": "todo",
       "updatedAt": "2026-12-12T15:23:25Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Native engineering",
-      "status": "in_review",
-      "updatedAt": "2026-12-12T15:33:16Z"
-    },
-    {
-      "id": "",
-      "title": "Ferry boarding and selection motion",
-      "role": "Game design",
-      "status": "in_review",
-      "updatedAt": "2026-12-12T15:31:38Z"
     },
     {
       "id": "",
@@ -80,8 +80,8 @@
       "id": "",
       "title": "A clearer chapter map",
       "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T15:24:12Z",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:36:28Z",
       "summary": "The chart uses numbered buoys and one harbor detail card. Source checks cover the names and unlock messages for all 104 stops."
     },
     {
@@ -128,12 +128,19 @@
       "id": "",
       "title": "Ferry boarding and selection motion",
       "role": "Game design",
-      "status": "in_review",
-      "updatedAt": "2026-12-12T15:31:38Z",
+      "status": "handoff_complete",
+      "updatedAt": "2026-12-12T15:36:24Z",
       "summary": "Matched iPhone playtests show the last rider and second seat changing together. The public gallery includes normal and Reduce Motion recordings."
     }
   ],
   "completed": [
+    {
+      "id": "",
+      "title": "Ferry boarding and selection motion",
+      "role": "Game design",
+      "status": "done",
+      "updatedAt": "2026-12-12T15:36:24Z"
+    },
     {
       "id": "",
       "title": "A clearer chapter map",
@@ -182,13 +189,6 @@
       "role": "Gameplay engineering",
       "status": "done",
       "updatedAt": "2026-12-12T15:08:08Z"
-    },
-    {
-      "id": "",
-      "title": "Recover the red ferry",
-      "role": "Native engineering",
-      "status": "done",
-      "updatedAt": "2026-12-12T11:05:46Z"
     }
   ],
   "runtime": {
@@ -199,13 +199,40 @@
     "installedAt": "2026-12-12T15:23:19Z"
   },
   "counts": {
-    "active": 1,
+    "active": 3,
     "queued": 2,
-    "blocked": 31,
-    "completed": 57
+    "blocked": 30,
+    "completed": 58
   },
   "staleAfterSeconds": 900,
   "board": [
+    {
+      "title": "Native mobile production",
+      "role": "Native engineering",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:36:49Z",
+      "owner": "Unity Developer",
+      "key": "8f5bd80856170568"
+    },
+    {
+      "title": "A clearer chapter map",
+      "role": "Game design",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:36:28Z",
+      "owner": "Game & UX Designer",
+      "key": "709481c43329ccb6",
+      "summary": "The chart uses numbered buoys and one harbor detail card. Source checks cover the names and unlock messages for all 104 stops."
+    },
+    {
+      "title": "Ferry boarding and selection motion",
+      "role": "Game design",
+      "status": "done",
+      "updatedAt": "2026-12-12T15:36:24Z",
+      "owner": "Game & UX Designer",
+      "key": "58bb734ea1e85e83",
+      "stage": "Design",
+      "summary": "Matched iPhone playtests show the last rider and second seat changing together. The public gallery includes normal and Reduce Motion recordings."
+    },
     {
       "title": "A clearer chapter map",
       "role": "Native engineering",
@@ -260,14 +287,6 @@
       "stage": "Interface"
     },
     {
-      "title": "Native mobile production",
-      "role": "Native engineering",
-      "status": "in_review",
-      "updatedAt": "2026-12-12T15:33:16Z",
-      "owner": "Unity Developer",
-      "key": "8f5bd80856170568"
-    },
-    {
       "title": "Channel Load Check",
       "role": "Native engineering",
       "status": "blocked",
@@ -302,16 +321,6 @@
       "owner": "Mobile UI & Accessibility Developer",
       "key": "a0f3d8f41399a636",
       "stage": "Interface"
-    },
-    {
-      "title": "Ferry boarding and selection motion",
-      "role": "Game design",
-      "status": "in_review",
-      "updatedAt": "2026-12-12T15:31:38Z",
-      "owner": "Game & UX Designer",
-      "key": "58bb734ea1e85e83",
-      "stage": "Design",
-      "summary": "Matched iPhone playtests show the last rider and second seat changing together. The public gallery includes normal and Reduce Motion recordings."
     },
     {
       "title": "Native mobile production",
@@ -371,15 +380,6 @@
       "updatedAt": "2026-12-12T15:24:13Z",
       "owner": "Studio team",
       "key": "23c3ca0ace0cb75c"
-    },
-    {
-      "title": "A clearer chapter map",
-      "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T15:24:12Z",
-      "owner": "Game & UX Designer",
-      "key": "709481c43329ccb6",
-      "summary": "The chart uses numbered buoys and one harbor detail card. Source checks cover the names and unlock messages for all 104 stops."
     },
     {
       "title": "Native iPhone build",
