@@ -1,24 +1,38 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T07:49:10Z",
+  "heartbeatAt": "2026-12-12T07:50:22Z",
   "state": "running",
   "phase": "Bus Jam iPhone interface research · New features are on hold for release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T07:48:40Z",
+  "lastActivityAt": "2026-12-12T07:50:17Z",
   "current": [
     {
       "id": "",
       "title": "Bus Jam iPhone interface research",
       "role": "Production",
       "status": "working",
-      "updatedAt": "2026-12-12T07:48:40Z"
+      "updatedAt": "2026-12-12T07:49:47Z"
+    },
+    {
+      "id": "",
+      "title": "Touch controls and accessibility",
+      "role": "Mobile interface",
+      "status": "working",
+      "updatedAt": "2026-12-12T07:49:47Z"
+    },
+    {
+      "id": "",
+      "title": "Harbor puzzles and level progression",
+      "role": "Production",
+      "status": "todo",
+      "updatedAt": "2026-12-12T07:50:17Z"
     },
     {
       "id": "",
       "title": "Native mobile production",
-      "role": "Game design",
-      "status": "working",
-      "updatedAt": "2026-12-12T07:48:39Z"
+      "role": "Production",
+      "status": "in_review",
+      "updatedAt": "2026-12-12T07:49:27Z"
     },
     {
       "id": "",
@@ -39,28 +53,14 @@
       "title": "First-player experience",
       "role": "Production",
       "status": "blocked",
-      "updatedAt": "2026-12-12T07:47:52Z"
-    },
-    {
-      "id": "",
-      "title": "First-player experience",
-      "role": "Playtest and QA",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T07:47:35Z"
+      "updatedAt": "2026-12-12T07:49:34Z"
     },
     {
       "id": "",
       "title": "Touch controls and accessibility",
       "role": "Production",
       "status": "blocked",
-      "updatedAt": "2026-12-12T07:45:50Z"
-    },
-    {
-      "id": "",
-      "title": "First-player experience",
-      "role": "Production",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T07:43:37Z"
+      "updatedAt": "2026-12-12T07:49:15Z"
     }
   ],
   "completed": [
@@ -70,13 +70,6 @@
       "role": "Mobile interface",
       "status": "done",
       "updatedAt": "2026-12-12T07:44:11Z"
-    },
-    {
-      "id": "",
-      "title": "Harbor puzzles and level progression",
-      "role": "Production",
-      "status": "done",
-      "updatedAt": "2026-12-12T07:41:35Z"
     },
     {
       "id": "",
@@ -119,13 +112,20 @@
       "role": "Production",
       "status": "done",
       "updatedAt": "2026-12-12T04:59:42Z"
+    },
+    {
+      "id": "",
+      "title": "Optional rewards and game economy",
+      "role": "Production",
+      "status": "done",
+      "updatedAt": "2026-12-12T04:51:18Z"
     }
   ],
   "counts": {
     "active": 2,
-    "queued": 0,
+    "queued": 1,
     "blocked": 24,
-    "completed": 37
+    "completed": 36
   },
   "staleAfterSeconds": 900
 }
