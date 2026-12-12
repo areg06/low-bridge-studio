@@ -5,8 +5,8 @@
 >
 > Native iPhone build · Automatic installs await release QA
 >
-> Last check-in **12 Dec 2026, 20:19 Yerevan**.
-> Next check-in due by **12 Dec 2026, 20:34 Yerevan**.
+> Last check-in **12 Dec 2026, 20:20 Yerevan**.
+> Next check-in due by **12 Dec 2026, 20:35 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,28 +18,28 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**1** active · **0** queued · **65** completed
+**1** active · **1** queued · **65** completed
 
 - **Native iPhone build**  
   Native engineering · Working · 12 Dec 2026, 20:19 Yerevan
+- **Boarding and passenger feedback**  
+  Native engineering · Todo · 12 Dec 2026, 20:20 Yerevan
 - **[First-player experience](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Native engineering · Awaiting worker · 12 Dec 2026, 19:05 Yerevan
 - **[Optional rewards and game economy](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Mobile studio · In review · 12 Dec 2026, 13:28 Yerevan
 - **[Tap the pickup or finish marker](https://github.com/areg06/low-bridge-studio/issues/5)**  
   Game design · In review · 12 Dec 2026, 12:20 Yerevan
-- **Show the shared Island lesson**  
-  Native engineering · Blocked · 12 Dec 2026, 20:19 Yerevan
-- **Choose the next harbor improvement**  
-  Game design · Blocked · 12 Dec 2026, 20:05 Yerevan
-- **Native mobile production**  
-  Mobile interface · Blocked · 12 Dec 2026, 20:05 Yerevan
+- **Readable Ferry Load**  
+  Native engineering · Blocked · 12 Dec 2026, 20:20 Yerevan
+- **Safe Harbor Browsing**  
+  Native engineering · Blocked · 12 Dec 2026, 20:20 Yerevan
 - **Channel Load Check**  
-  Native engineering · Blocked · 12 Dec 2026, 20:05 Yerevan
+  Native engineering · Blocked · 12 Dec 2026, 20:20 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 20:19 Yerevan**.
+Latest recorded activity **12 Dec 2026, 20:20 Yerevan**.
 
 - **Boarding and passenger feedback**  
   Mobile interface · Done · 12 Dec 2026, 20:18 Yerevan

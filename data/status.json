@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T16:19:45Z",
+  "heartbeatAt": "2026-12-12T16:20:57Z",
   "state": "running",
   "phase": "Native iPhone build · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T16:19:40Z",
+  "lastActivityAt": "2026-12-12T16:20:20Z",
   "current": [
     {
       "id": "",
@@ -12,6 +12,13 @@
       "role": "Native engineering",
       "status": "working",
       "updatedAt": "2026-12-12T16:19:40Z"
+    },
+    {
+      "id": "",
+      "title": "Boarding and passenger feedback",
+      "role": "Native engineering",
+      "status": "todo",
+      "updatedAt": "2026-12-12T16:20:03Z"
     },
     {
       "id": "",
@@ -39,31 +46,24 @@
     },
     {
       "id": "",
-      "title": "Show the shared Island lesson",
+      "title": "Readable Ferry Load",
       "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-12T16:19:27Z"
+      "updatedAt": "2026-12-12T16:20:20Z"
     },
     {
       "id": "",
-      "title": "Choose the next harbor improvement",
-      "role": "Game design",
+      "title": "Safe Harbor Browsing",
+      "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-12T16:05:19Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Mobile interface",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T16:05:19Z"
+      "updatedAt": "2026-12-12T16:20:20Z"
     },
     {
       "id": "",
       "title": "Channel Load Check",
       "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-12T16:05:19Z"
+      "updatedAt": "2026-12-12T16:20:20Z"
     }
   ],
   "upNext": [
@@ -89,7 +89,7 @@
       "title": "Choose the next harbor improvement",
       "role": "Game design",
       "status": "blocked",
-      "updatedAt": "2026-12-12T16:05:19Z",
+      "updatedAt": "2026-12-12T16:20:19Z",
       "summary": "Game design reviews player friction and prepares one proposal for the next implementation handoff."
     },
     {
@@ -200,12 +200,76 @@
   },
   "counts": {
     "active": 1,
-    "queued": 0,
+    "queued": 1,
     "blocked": 29,
     "completed": 65
   },
   "staleAfterSeconds": 900,
   "board": [
+    {
+      "title": "Readable Ferry Load",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T16:20:20Z",
+      "owner": "Unity Developer",
+      "key": "b54098f7063d3cfe",
+      "stage": "Build"
+    },
+    {
+      "title": "Safe Harbor Browsing",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T16:20:20Z",
+      "owner": "Unity Developer",
+      "key": "9b81cc337ba3abb0",
+      "stage": "Build"
+    },
+    {
+      "title": "Channel Load Check",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T16:20:20Z",
+      "owner": "Unity Developer",
+      "key": "aed3e8b7ef113135",
+      "stage": "Build"
+    },
+    {
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T16:20:19Z",
+      "owner": "Mobile UI & Accessibility Developer",
+      "key": "4fc69db26b1a42ac",
+      "stage": "Interface"
+    },
+    {
+      "title": "Choose the next harbor improvement",
+      "role": "Game design",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T16:20:19Z",
+      "owner": "Game & UX Designer",
+      "key": "5dc0962552da59e2",
+      "stage": "Design",
+      "summary": "Game design reviews player friction and prepares one proposal for the next implementation handoff."
+    },
+    {
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T16:20:17Z",
+      "owner": "Mobile UI & Accessibility Developer",
+      "key": "0a0ade7990093aa5",
+      "stage": "Interface"
+    },
+    {
+      "title": "Boarding and passenger feedback",
+      "role": "Native engineering",
+      "status": "todo",
+      "updatedAt": "2026-12-12T16:20:03Z",
+      "owner": "Unity Developer",
+      "key": "fccefc7457c13546",
+      "stage": "Build"
+    },
     {
       "title": "Native iPhone build",
       "role": "Native engineering",
@@ -232,61 +296,6 @@
       "updatedAt": "2026-12-12T16:18:21Z",
       "owner": "Mobile UI & Accessibility Developer",
       "key": "b3af4ee030f40034",
-      "stage": "Interface"
-    },
-    {
-      "title": "Choose the next harbor improvement",
-      "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T16:05:19Z",
-      "owner": "Game & UX Designer",
-      "key": "5dc0962552da59e2",
-      "stage": "Design",
-      "summary": "Game design reviews player friction and prepares one proposal for the next implementation handoff."
-    },
-    {
-      "title": "Native mobile production",
-      "role": "Mobile interface",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T16:05:19Z",
-      "owner": "Mobile UI & Accessibility Developer",
-      "key": "4fc69db26b1a42ac",
-      "stage": "Interface"
-    },
-    {
-      "title": "Channel Load Check",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T16:05:19Z",
-      "owner": "Unity Developer",
-      "key": "aed3e8b7ef113135",
-      "stage": "Build"
-    },
-    {
-      "title": "Safe Harbor Browsing",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T16:05:19Z",
-      "owner": "Unity Developer",
-      "key": "9b81cc337ba3abb0",
-      "stage": "Build"
-    },
-    {
-      "title": "Readable Ferry Load",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T16:05:18Z",
-      "owner": "Unity Developer",
-      "key": "b54098f7063d3cfe",
-      "stage": "Build"
-    },
-    {
-      "title": "Native mobile production",
-      "role": "Mobile interface",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T16:05:17Z",
-      "owner": "Mobile UI & Accessibility Developer",
-      "key": "0a0ade7990093aa5",
       "stage": "Interface"
     },
     {
