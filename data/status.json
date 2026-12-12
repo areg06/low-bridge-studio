@@ -1,31 +1,24 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T15:08:02Z",
+  "heartbeatAt": "2026-12-12T15:09:14Z",
   "state": "running",
-  "phase": "Native mobile production · Automatic installs await release QA",
+  "phase": "Harbor puzzles and level progression · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T15:07:46Z",
+  "lastActivityAt": "2026-12-12T15:09:08Z",
   "current": [
     {
       "id": "",
-      "title": "Native mobile production",
+      "title": "Harbor puzzles and level progression",
       "role": "Game design",
       "status": "working",
-      "updatedAt": "2026-12-12T15:07:15Z"
-    },
-    {
-      "id": "",
-      "title": "Show the shared Island lesson",
-      "role": "Gameplay engineering",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:06:33Z"
+      "updatedAt": "2026-12-12T15:09:08Z"
     },
     {
       "id": "",
       "title": "Touch controls and accessibility",
       "role": "Production",
       "status": "working",
-      "updatedAt": "2026-12-12T15:05:29Z"
+      "updatedAt": "2026-12-12T15:09:04Z"
     },
     {
       "id": "",
@@ -36,10 +29,17 @@
     },
     {
       "id": "",
-      "title": "Harbor puzzles and level progression",
-      "role": "Game design",
+      "title": "Native mobile production",
+      "role": "Native engineering",
       "status": "todo",
-      "updatedAt": "2026-12-12T15:07:46Z"
+      "updatedAt": "2026-12-12T15:09:03Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Production",
+      "status": "todo",
+      "updatedAt": "2026-12-12T15:08:52Z"
     },
     {
       "id": "",
@@ -50,17 +50,18 @@
     },
     {
       "id": "",
-      "title": "Native mobile production",
-      "role": "Production",
-      "status": "todo",
-      "updatedAt": "2026-12-12T15:05:30Z"
-    },
-    {
-      "id": "",
       "title": "Ferry boarding and selection motion",
       "role": "Game design",
       "status": "in_review",
-      "updatedAt": "2026-12-12T15:07:11Z"
+      "updatedAt": "2026-12-12T15:09:03Z"
+    },
+    {
+      "id": "",
+      "title": "First-player experience",
+      "role": "Native engineering",
+      "status": "awaiting_worker",
+      "updatedAt": "2026-12-12T15:05:26Z",
+      "githubIssue": 4
     }
   ],
   "upNext": [
@@ -118,8 +119,8 @@
       "id": "",
       "title": "Show the shared Island lesson",
       "role": "Gameplay engineering",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:06:33Z",
+      "status": "handoff_complete",
+      "updatedAt": "2026-12-12T15:08:08Z",
       "summary": "Gameplay engineering implements the change to play."
     },
     {
@@ -127,11 +128,18 @@
       "title": "Ferry boarding and selection motion",
       "role": "Game design",
       "status": "in_review",
-      "updatedAt": "2026-12-12T15:07:11Z",
+      "updatedAt": "2026-12-12T15:09:03Z",
       "summary": "Design is planning how boarding follows the selected ferry, in both normal and Reduce Motion settings."
     }
   ],
   "completed": [
+    {
+      "id": "",
+      "title": "Show the shared Island lesson",
+      "role": "Gameplay engineering",
+      "status": "done",
+      "updatedAt": "2026-12-12T15:08:08Z"
+    },
     {
       "id": "",
       "title": "Recover the red ferry",
@@ -182,14 +190,6 @@
       "role": "Mobile interface",
       "status": "done",
       "updatedAt": "2026-12-12T09:21:13Z"
-    },
-    {
-      "id": "",
-      "title": "First-player experience",
-      "role": "Production",
-      "status": "done",
-      "updatedAt": "2026-12-12T09:13:26Z",
-      "githubIssue": 4
     }
   ],
   "runtime": {
@@ -200,45 +200,69 @@
     "installedAt": "2026-12-12T14:58:17Z"
   },
   "counts": {
-    "active": 4,
+    "active": 3,
     "queued": 3,
-    "blocked": 24,
-    "completed": 52
+    "blocked": 25,
+    "completed": 53
   },
   "staleAfterSeconds": 900,
   "board": [
     {
       "title": "Harbor puzzles and level progression",
       "role": "Game design",
-      "status": "todo",
-      "updatedAt": "2026-12-12T15:07:46Z",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:09:08Z",
       "owner": "Game & UX Designer",
       "key": "709481c43329ccb6"
     },
     {
-      "title": "Native mobile production",
-      "role": "Game design",
+      "title": "Touch controls and accessibility",
+      "role": "Production",
       "status": "working",
-      "updatedAt": "2026-12-12T15:07:15Z",
-      "owner": "Game & UX Designer",
-      "key": "8290307a86816ccd",
-      "stage": "Design"
+      "updatedAt": "2026-12-12T15:09:04Z",
+      "owner": "Studio Producer",
+      "key": "f97228271d66f29e"
     },
     {
       "title": "Ferry boarding and selection motion",
       "role": "Game design",
       "status": "in_review",
-      "updatedAt": "2026-12-12T15:07:11Z",
+      "updatedAt": "2026-12-12T15:09:03Z",
       "owner": "Game & UX Designer",
       "key": "58bb734ea1e85e83",
       "stage": "Design",
       "summary": "Design is planning how boarding follows the selected ferry, in both normal and Reduce Motion settings."
     },
     {
+      "title": "Native mobile production",
+      "role": "Game design",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T15:09:03Z",
+      "owner": "Game & UX Designer",
+      "key": "8290307a86816ccd",
+      "stage": "Design"
+    },
+    {
+      "title": "Native mobile production",
+      "role": "Native engineering",
+      "status": "todo",
+      "updatedAt": "2026-12-12T15:09:03Z",
+      "owner": "Unity Developer",
+      "key": "8f5bd80856170568"
+    },
+    {
+      "title": "Native mobile production",
+      "role": "Production",
+      "status": "todo",
+      "updatedAt": "2026-12-12T15:08:52Z",
+      "owner": "Studio Producer",
+      "key": "f16027ae8affdfef"
+    },
+    {
       "title": "Show the shared Island lesson",
       "role": "Gameplay engineering",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:06:33Z",
+      "status": "done",
+      "updatedAt": "2026-12-12T15:08:08Z",
       "owner": "Mobile Gameplay & Levels Developer",
       "key": "304f2dbf2583156b",
       "stage": "Gameplay",
@@ -253,22 +277,6 @@
       "key": "47f53540f5b88c8d",
       "stage": "Interface",
       "summary": "Mobile interface engineering implements the on-screen change."
-    },
-    {
-      "title": "Native mobile production",
-      "role": "Production",
-      "status": "todo",
-      "updatedAt": "2026-12-12T15:05:30Z",
-      "owner": "Studio Producer",
-      "key": "f16027ae8affdfef"
-    },
-    {
-      "title": "Touch controls and accessibility",
-      "role": "Production",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:05:29Z",
-      "owner": "Studio Producer",
-      "key": "f97228271d66f29e"
     },
     {
       "title": "Undo the first pickup",
