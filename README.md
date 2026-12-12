@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> Show the shared Island lesson · Automatic installs await release QA
+> Native mobile production · Automatic installs await release QA
 >
-> Last check-in **12 Dec 2026, 19:06 Yerevan**.
-> Next check-in due by **12 Dec 2026, 19:21 Yerevan**.
+> Last check-in **12 Dec 2026, 19:08 Yerevan**.
+> Next check-in due by **12 Dec 2026, 19:23 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,28 +18,28 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**3** active · **3** queued · **52** completed
+**4** active · **3** queued · **52** completed
 
+- **Native mobile production**  
+  Game design · Working · 12 Dec 2026, 19:07 Yerevan
 - **Show the shared Island lesson**  
   Gameplay engineering · Working · 12 Dec 2026, 19:06 Yerevan
 - **Touch controls and accessibility**  
   Production · Working · 12 Dec 2026, 19:05 Yerevan
-- **Ferry boarding and selection motion**  
-  Game design · Working · 12 Dec 2026, 19:05 Yerevan
+- **Undo the first pickup**  
+  Native engineering · Working · 12 Dec 2026, 19:05 Yerevan
+- **Harbor puzzles and level progression**  
+  Game design · Todo · 12 Dec 2026, 19:07 Yerevan
 - **Undo the first pickup**  
   Mobile interface · Todo · 12 Dec 2026, 19:06 Yerevan
-- **Harbor puzzles and level progression**  
-  Game design · Todo · 12 Dec 2026, 19:05 Yerevan
 - **Native mobile production**  
   Production · Todo · 12 Dec 2026, 19:05 Yerevan
-- **Native mobile production**  
-  Game design · Awaiting worker · 12 Dec 2026, 19:05 Yerevan
-- **Undo the first pickup**  
-  Native engineering · Awaiting worker · 12 Dec 2026, 19:05 Yerevan
+- **Ferry boarding and selection motion**  
+  Game design · In review · 12 Dec 2026, 19:07 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 19:06 Yerevan**.
+Latest recorded activity **12 Dec 2026, 19:07 Yerevan**.
 
 - **Recover the red ferry**  
   Native engineering · Done · 12 Dec 2026, 15:05 Yerevan

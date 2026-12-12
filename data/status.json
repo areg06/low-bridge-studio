@@ -1,11 +1,18 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T15:06:51Z",
+  "heartbeatAt": "2026-12-12T15:08:02Z",
   "state": "running",
-  "phase": "Show the shared Island lesson · Automatic installs await release QA",
+  "phase": "Native mobile production · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T15:06:33Z",
+  "lastActivityAt": "2026-12-12T15:07:46Z",
   "current": [
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Game design",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:07:15Z"
+    },
     {
       "id": "",
       "title": "Show the shared Island lesson",
@@ -22,10 +29,17 @@
     },
     {
       "id": "",
-      "title": "Ferry boarding and selection motion",
-      "role": "Game design",
+      "title": "Undo the first pickup",
+      "role": "Native engineering",
       "status": "working",
-      "updatedAt": "2026-12-12T15:05:25Z"
+      "updatedAt": "2026-12-12T15:05:26Z"
+    },
+    {
+      "id": "",
+      "title": "Harbor puzzles and level progression",
+      "role": "Game design",
+      "status": "todo",
+      "updatedAt": "2026-12-12T15:07:46Z"
     },
     {
       "id": "",
@@ -36,13 +50,6 @@
     },
     {
       "id": "",
-      "title": "Harbor puzzles and level progression",
-      "role": "Game design",
-      "status": "todo",
-      "updatedAt": "2026-12-12T15:05:30Z"
-    },
-    {
-      "id": "",
       "title": "Native mobile production",
       "role": "Production",
       "status": "todo",
@@ -50,17 +57,10 @@
     },
     {
       "id": "",
-      "title": "Native mobile production",
+      "title": "Ferry boarding and selection motion",
       "role": "Game design",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T15:05:29Z"
-    },
-    {
-      "id": "",
-      "title": "Undo the first pickup",
-      "role": "Native engineering",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T15:05:26Z"
+      "status": "in_review",
+      "updatedAt": "2026-12-12T15:07:11Z"
     }
   ],
   "upNext": [
@@ -109,10 +109,10 @@
     {
       "id": "",
       "title": "Undo the first pickup",
-      "role": "Mobile interface",
-      "status": "todo",
-      "updatedAt": "2026-12-12T15:06:33Z",
-      "summary": "Mobile interface engineering implements the on-screen change."
+      "role": "Native engineering",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:05:26Z",
+      "summary": "Engineering integrates the approved player change."
     },
     {
       "id": "",
@@ -126,8 +126,8 @@
       "id": "",
       "title": "Ferry boarding and selection motion",
       "role": "Game design",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:05:25Z",
+      "status": "in_review",
+      "updatedAt": "2026-12-12T15:07:11Z",
       "summary": "Design is planning how boarding follows the selected ferry, in both normal and Reduce Motion settings."
     }
   ],
@@ -200,13 +200,40 @@
     "installedAt": "2026-12-12T14:58:17Z"
   },
   "counts": {
-    "active": 3,
+    "active": 4,
     "queued": 3,
     "blocked": 24,
     "completed": 52
   },
   "staleAfterSeconds": 900,
   "board": [
+    {
+      "title": "Harbor puzzles and level progression",
+      "role": "Game design",
+      "status": "todo",
+      "updatedAt": "2026-12-12T15:07:46Z",
+      "owner": "Game & UX Designer",
+      "key": "709481c43329ccb6"
+    },
+    {
+      "title": "Native mobile production",
+      "role": "Game design",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:07:15Z",
+      "owner": "Game & UX Designer",
+      "key": "8290307a86816ccd",
+      "stage": "Design"
+    },
+    {
+      "title": "Ferry boarding and selection motion",
+      "role": "Game design",
+      "status": "in_review",
+      "updatedAt": "2026-12-12T15:07:11Z",
+      "owner": "Game & UX Designer",
+      "key": "58bb734ea1e85e83",
+      "stage": "Design",
+      "summary": "Design is planning how boarding follows the selected ferry, in both normal and Reduce Motion settings."
+    },
     {
       "title": "Show the shared Island lesson",
       "role": "Gameplay engineering",
@@ -228,14 +255,6 @@
       "summary": "Mobile interface engineering implements the on-screen change."
     },
     {
-      "title": "Harbor puzzles and level progression",
-      "role": "Game design",
-      "status": "todo",
-      "updatedAt": "2026-12-12T15:05:30Z",
-      "owner": "Game & UX Designer",
-      "key": "709481c43329ccb6"
-    },
-    {
       "title": "Native mobile production",
       "role": "Production",
       "status": "todo",
@@ -252,18 +271,9 @@
       "key": "f97228271d66f29e"
     },
     {
-      "title": "Native mobile production",
-      "role": "Game design",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T15:05:29Z",
-      "owner": "Game & UX Designer",
-      "key": "8290307a86816ccd",
-      "stage": "Design"
-    },
-    {
       "title": "Undo the first pickup",
       "role": "Native engineering",
-      "status": "awaiting_worker",
+      "status": "working",
       "updatedAt": "2026-12-12T15:05:26Z",
       "owner": "Unity Developer",
       "key": "78c47376d0465cae",
@@ -278,16 +288,6 @@
       "githubIssue": 4,
       "owner": "Unity Developer",
       "key": "a910600c62bdc315"
-    },
-    {
-      "title": "Ferry boarding and selection motion",
-      "role": "Game design",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:05:25Z",
-      "owner": "Game & UX Designer",
-      "key": "58bb734ea1e85e83",
-      "stage": "Design",
-      "summary": "Design is planning how boarding follows the selected ferry, in both normal and Reduce Motion settings."
     },
     {
       "title": "Channel Load Check",
