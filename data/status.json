@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T05:01:39Z",
+  "heartbeatAt": "2026-12-12T05:02:48Z",
   "state": "idle",
-  "phase": "Native iPhone input is reserved; waiting for a release handoff",
+  "phase": "Waiting for release repair or independent iPhone QA",
   "stopReason": null,
   "lastActivityAt": "2026-12-12T05:01:37Z",
   "current": [

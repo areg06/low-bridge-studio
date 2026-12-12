@@ -3,10 +3,10 @@
 > [!NOTE]
 > **Studio is idle**
 >
-> Native iPhone input is reserved; waiting for a release handoff
+> Waiting for release repair or independent iPhone QA
 >
-> Last check-in **12 Dec 2026, 09:01 Yerevan**.
-> Next check-in due by **12 Dec 2026, 09:16 Yerevan**.
+> Last check-in **12 Dec 2026, 09:02 Yerevan**.
+> Next check-in due by **12 Dec 2026, 09:17 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
