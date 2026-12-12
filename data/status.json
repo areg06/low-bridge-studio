@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T17:01:48Z",
+  "heartbeatAt": "2026-12-12T17:05:42Z",
   "state": "idle",
   "phase": "Waiting for release repair or independent iPhone QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T16:50:22Z",
+  "lastActivityAt": "2026-12-12T17:05:23Z",
   "current": [
     {
       "id": "",
@@ -32,38 +32,38 @@
     },
     {
       "id": "",
-      "title": "Safe Harbor Browsing",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T16:50:22Z"
-    },
-    {
-      "id": "",
       "title": "Channel Load Check",
       "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-12T16:50:22Z"
+      "updatedAt": "2026-12-12T17:05:23Z"
     },
     {
       "id": "",
-      "title": "Native mobile production",
-      "role": "Mobile interface",
+      "title": "Safe Harbor Browsing",
+      "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-12T16:50:22Z"
+      "updatedAt": "2026-12-12T17:05:23Z"
     },
     {
       "id": "",
       "title": "Readable Ferry Load",
       "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-12T16:50:21Z"
+      "updatedAt": "2026-12-12T17:05:22Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T17:05:22Z"
     },
     {
       "id": "",
       "title": "Choose the next harbor improvement",
       "role": "Game design",
       "status": "blocked",
-      "updatedAt": "2026-12-12T16:50:20Z"
+      "updatedAt": "2026-12-12T17:05:21Z"
     }
   ],
   "upNext": [
@@ -89,7 +89,7 @@
       "title": "Choose the next harbor improvement",
       "role": "Game design",
       "status": "blocked",
-      "updatedAt": "2026-12-12T16:50:20Z",
+      "updatedAt": "2026-12-12T17:05:21Z",
       "summary": "Game design reviews player friction and prepares one proposal for the next implementation handoff."
     },
     {
@@ -207,46 +207,46 @@
   "staleAfterSeconds": 900,
   "board": [
     {
+      "title": "Channel Load Check",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T17:05:23Z",
+      "owner": "Unity Developer",
+      "key": "aed3e8b7ef113135",
+      "stage": "Build"
+    },
+    {
       "title": "Safe Harbor Browsing",
       "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-12T16:50:22Z",
+      "updatedAt": "2026-12-12T17:05:23Z",
       "owner": "Unity Developer",
       "key": "9b81cc337ba3abb0",
       "stage": "Build"
     },
     {
-      "title": "Channel Load Check",
+      "title": "Readable Ferry Load",
       "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-12T16:50:22Z",
+      "updatedAt": "2026-12-12T17:05:22Z",
       "owner": "Unity Developer",
-      "key": "aed3e8b7ef113135",
+      "key": "b54098f7063d3cfe",
       "stage": "Build"
     },
     {
       "title": "Native mobile production",
       "role": "Mobile interface",
       "status": "blocked",
-      "updatedAt": "2026-12-12T16:50:22Z",
+      "updatedAt": "2026-12-12T17:05:22Z",
       "owner": "Mobile UI & Accessibility Developer",
       "key": "4fc69db26b1a42ac",
       "stage": "Interface"
     },
     {
-      "title": "Readable Ferry Load",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T16:50:21Z",
-      "owner": "Unity Developer",
-      "key": "b54098f7063d3cfe",
-      "stage": "Build"
-    },
-    {
       "title": "Choose the next harbor improvement",
       "role": "Game design",
       "status": "blocked",
-      "updatedAt": "2026-12-12T16:50:20Z",
+      "updatedAt": "2026-12-12T17:05:21Z",
       "owner": "Game & UX Designer",
       "key": "5dc0962552da59e2",
       "stage": "Design",
@@ -256,7 +256,7 @@
       "title": "Native mobile production",
       "role": "Mobile interface",
       "status": "blocked",
-      "updatedAt": "2026-12-12T16:50:18Z",
+      "updatedAt": "2026-12-12T17:05:18Z",
       "owner": "Mobile UI & Accessibility Developer",
       "key": "0a0ade7990093aa5",
       "stage": "Interface"
