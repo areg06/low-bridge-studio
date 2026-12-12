@@ -1,12 +1,12 @@
 # Low Bridge studio
 
-> [!NOTE]
-> **Studio is idle**
+> [!TIP]
+> **Studio is running**
 >
-> Native iPhone input is reserved; waiting for a release handoff
+> Director’s mobile request · New features are on hold for release QA
 >
-> Last check-in **12 Dec 2026, 09:43 Yerevan**.
-> Next check-in due by **12 Dec 2026, 09:58 Yerevan**.
+> Last check-in **12 Dec 2026, 09:45 Yerevan**.
+> Next check-in due by **12 Dec 2026, 10:00 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,12 +18,12 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**0** active · **1** queued · **28** completed
+**1** active · **1** queued · **28** completed
 
+- **[Director’s mobile request](https://github.com/areg06/low-bridge-studio/issues/5)**  
+  Production · Working · 12 Dec 2026, 09:43 Yerevan
 - **Touch controls and accessibility**  
   Mobile interface · Todo · 12 Dec 2026, 02:13 Yerevan
-- **[Director’s mobile request](https://github.com/areg06/low-bridge-studio/issues/5)**  
-  Production · Awaiting worker · 12 Dec 2026, 09:43 Yerevan
 - **[Director’s mobile request](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Production · Blocked · 12 Dec 2026, 09:43 Yerevan
 - **Channel Load Check**  

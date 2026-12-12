@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T05:43:21Z",
-  "state": "idle",
-  "phase": "Native iPhone input is reserved; waiting for a release handoff",
+  "heartbeatAt": "2026-12-12T05:45:09Z",
+  "state": "running",
+  "phase": "Director’s mobile request · New features are on hold for release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T05:43:21Z",
+  "lastActivityAt": "2026-12-12T05:43:22Z",
   "current": [
+    {
+      "id": "",
+      "title": "Director’s mobile request",
+      "role": "Production",
+      "status": "working",
+      "updatedAt": "2026-12-12T05:43:22Z",
+      "githubIssue": 5
+    },
     {
       "id": "",
       "title": "Touch controls and accessibility",
       "role": "Mobile interface",
       "status": "todo",
       "updatedAt": "2026-12-11T22:13:35Z"
-    },
-    {
-      "id": "",
-      "title": "Director’s mobile request",
-      "role": "Production",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T05:43:21Z",
-      "githubIssue": 5
     },
     {
       "id": "",
@@ -124,7 +124,7 @@
     }
   ],
   "counts": {
-    "active": 0,
+    "active": 1,
     "queued": 1,
     "blocked": 12,
     "completed": 28
