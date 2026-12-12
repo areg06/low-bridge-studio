@@ -1,11 +1,19 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T08:08:55Z",
+  "heartbeatAt": "2026-12-12T08:10:33Z",
   "state": "running",
-  "phase": "Show one crossing left · Director installations await QA",
+  "phase": "First-player experience · Director installations await QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T08:08:24Z",
+  "lastActivityAt": "2026-12-12T08:10:22Z",
   "current": [
+    {
+      "id": "",
+      "title": "First-player experience",
+      "role": "Native engineering",
+      "status": "working",
+      "updatedAt": "2026-12-12T08:10:22Z",
+      "githubIssue": 4
+    },
     {
       "id": "",
       "title": "Show one crossing left",
@@ -19,14 +27,6 @@
       "role": "Game design",
       "status": "working",
       "updatedAt": "2026-12-12T08:08:11Z"
-    },
-    {
-      "id": "",
-      "title": "First-player experience",
-      "role": "Native engineering",
-      "status": "working",
-      "updatedAt": "2026-12-12T07:59:02Z",
-      "githubIssue": 4
     },
     {
       "id": "",
