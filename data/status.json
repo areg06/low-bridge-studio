@@ -1,11 +1,19 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T07:55:17Z",
+  "heartbeatAt": "2026-12-12T07:56:38Z",
   "state": "running",
-  "phase": "Building the native iPhone app · Director installations await QA",
+  "phase": "Native mobile production · Director installations await QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T07:55:05Z",
+  "lastActivityAt": "2026-12-12T07:56:26Z",
   "current": [
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Production",
+      "status": "working",
+      "updatedAt": "2026-12-12T07:56:26Z",
+      "githubIssue": 4
+    },
     {
       "id": "",
       "title": "Choose the next harbor improvement",
@@ -19,14 +27,6 @@
       "role": "Mobile interface",
       "status": "working",
       "updatedAt": "2026-12-12T07:54:43Z",
-      "githubIssue": 5
-    },
-    {
-      "id": "",
-      "title": "Bus Jam iPhone interface research",
-      "role": "Production",
-      "status": "working",
-      "updatedAt": "2026-12-12T07:49:47Z",
       "githubIssue": 5
     },
     {
@@ -63,10 +63,10 @@
     },
     {
       "id": "",
-      "title": "First-player experience",
+      "title": "Bus Jam iPhone interface research",
       "role": "Production",
       "status": "blocked",
-      "updatedAt": "2026-12-12T07:55:05Z",
+      "updatedAt": "2026-12-12T07:56:25Z",
       "githubIssue": 5
     }
   ],
@@ -76,7 +76,7 @@
       "title": "Tap the pickup or finish marker",
       "role": "Production",
       "status": "handoff_complete",
-      "updatedAt": "2026-12-12T07:51:28Z",
+      "updatedAt": "2026-12-12T07:56:25Z",
       "githubIssue": 5,
       "summary": "Tapping the passenger pointer or the finish flag makes the same crossing as tapping its dock."
     },
@@ -104,7 +104,7 @@
       "title": "Tap the pickup or finish marker",
       "role": "Production",
       "status": "done",
-      "updatedAt": "2026-12-12T07:51:28Z",
+      "updatedAt": "2026-12-12T07:56:25Z",
       "githubIssue": 5
     },
     {
@@ -166,14 +166,14 @@
   ],
   "runtime": {
     "service": "online",
-    "build": "building",
+    "build": "idle",
     "nativeInput": "reserved",
     "installation": "awaiting_qa"
   },
   "counts": {
     "active": 3,
     "queued": 1,
-    "blocked": 24,
+    "blocked": 25,
     "completed": 37
   },
   "staleAfterSeconds": 900

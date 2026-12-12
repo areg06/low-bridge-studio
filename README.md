@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> Building the native iPhone app · Director installations await QA
+> Native mobile production · Director installations await QA
 >
-> Last check-in **12 Dec 2026, 11:55 Yerevan**.
-> Next check-in due by **12 Dec 2026, 12:10 Yerevan**.
+> Last check-in **12 Dec 2026, 11:56 Yerevan**.
+> Next check-in due by **12 Dec 2026, 12:11 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -20,12 +20,12 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 **3** active · **1** queued · **37** completed
 
+- **[Native mobile production](https://github.com/areg06/low-bridge-studio/issues/4)**  
+  Production · Working · 12 Dec 2026, 11:56 Yerevan
 - **Choose the next harbor improvement**  
   Game design · Working · 12 Dec 2026, 11:54 Yerevan
 - **[A replay target on the win screen](https://github.com/areg06/low-bridge-studio/issues/5)**  
   Mobile interface · Working · 12 Dec 2026, 11:54 Yerevan
-- **[Bus Jam iPhone interface research](https://github.com/areg06/low-bridge-studio/issues/5)**  
-  Production · Working · 12 Dec 2026, 11:49 Yerevan
 - **[Harbor puzzles and level progression](https://github.com/areg06/low-bridge-studio/issues/5)**  
   Production · Todo · 12 Dec 2026, 11:50 Yerevan
 - **[Native mobile production](https://github.com/areg06/low-bridge-studio/issues/5)**  
@@ -34,15 +34,15 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
   Mobile interface · In review · 12 Dec 2026, 10:08 Yerevan
 - **[Optional rewards and game economy](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Mobile studio · In review · 12 Dec 2026, 09:09 Yerevan
-- **[First-player experience](https://github.com/areg06/low-bridge-studio/issues/5)**  
-  Production · Blocked · 12 Dec 2026, 11:55 Yerevan
+- **[Bus Jam iPhone interface research](https://github.com/areg06/low-bridge-studio/issues/5)**  
+  Production · Blocked · 12 Dec 2026, 11:56 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 11:55 Yerevan**.
+Latest recorded activity **12 Dec 2026, 11:56 Yerevan**.
 
 - **[Tap the pickup or finish marker](https://github.com/areg06/low-bridge-studio/issues/5)**  
-  Production · Done · 12 Dec 2026, 11:51 Yerevan
+  Production · Done · 12 Dec 2026, 11:56 Yerevan
 - **[Dogleg Reach](https://github.com/areg06/low-bridge-studio/issues/5)**  
   Mobile interface · Done · 12 Dec 2026, 11:44 Yerevan
 - **[Touch controls and accessibility](https://github.com/areg06/low-bridge-studio/issues/5)**  
