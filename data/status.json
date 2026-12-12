@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T17:20:36Z",
+  "heartbeatAt": "2026-12-12T17:21:47Z",
   "state": "idle",
   "phase": "Waiting for release repair or independent iPhone QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T17:20:24Z",
+  "lastActivityAt": "2026-12-12T17:21:22Z",
   "current": [
     {
       "id": "",
@@ -32,6 +32,20 @@
     },
     {
       "id": "",
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T17:21:22Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T17:21:18Z"
+    },
+    {
+      "id": "",
       "title": "Safe Harbor Browsing",
       "role": "Native engineering",
       "status": "blocked",
@@ -50,20 +64,6 @@
       "role": "Native engineering",
       "status": "blocked",
       "updatedAt": "2026-12-12T17:20:23Z"
-    },
-    {
-      "id": "",
-      "title": "Choose the next harbor improvement",
-      "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T17:20:21Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Mobile interface",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T17:05:22Z"
     }
   ],
   "upNext": [
@@ -207,6 +207,24 @@
   "staleAfterSeconds": 900,
   "board": [
     {
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T17:21:22Z",
+      "owner": "Mobile UI & Accessibility Developer",
+      "key": "4fc69db26b1a42ac",
+      "stage": "Interface"
+    },
+    {
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T17:21:18Z",
+      "owner": "Mobile UI & Accessibility Developer",
+      "key": "0a0ade7990093aa5",
+      "stage": "Interface"
+    },
+    {
       "title": "Safe Harbor Browsing",
       "role": "Native engineering",
       "status": "blocked",
@@ -242,24 +260,6 @@
       "key": "5dc0962552da59e2",
       "stage": "Design",
       "summary": "Game design reviews player friction and prepares one proposal for the next implementation handoff."
-    },
-    {
-      "title": "Native mobile production",
-      "role": "Mobile interface",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T17:05:22Z",
-      "owner": "Mobile UI & Accessibility Developer",
-      "key": "4fc69db26b1a42ac",
-      "stage": "Interface"
-    },
-    {
-      "title": "Native mobile production",
-      "role": "Mobile interface",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T17:05:18Z",
-      "owner": "Mobile UI & Accessibility Developer",
-      "key": "0a0ade7990093aa5",
-      "stage": "Interface"
     },
     {
       "title": "Choose the next harbor improvement",
