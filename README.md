@@ -5,8 +5,8 @@
 >
 > Show one crossing left · Automatic installs await release QA
 >
-> Last check-in **12 Dec 2026, 13:27 Yerevan**.
-> Next check-in due by **12 Dec 2026, 13:42 Yerevan**.
+> Last check-in **12 Dec 2026, 13:28 Yerevan**.
+> Next check-in due by **12 Dec 2026, 13:43 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -26,12 +26,12 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
   Production · Working · 12 Dec 2026, 13:23 Yerevan
 - **Undo the first pickup**  
   Mobile interface · Working · 12 Dec 2026, 13:21 Yerevan
+- **[Optional rewards and game economy](https://github.com/areg06/low-bridge-studio/issues/4)**  
+  Mobile studio · In review · 12 Dec 2026, 13:28 Yerevan
 - **[Native iPhone build](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Mobile interface · Awaiting worker · 12 Dec 2026, 12:51 Yerevan
 - **[Tap the pickup or finish marker](https://github.com/areg06/low-bridge-studio/issues/5)**  
   Game design · In review · 12 Dec 2026, 12:20 Yerevan
-- **[Optional rewards and game economy](https://github.com/areg06/low-bridge-studio/issues/4)**  
-  Mobile studio · In review · 12 Dec 2026, 09:09 Yerevan
 - **[First-player experience](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Playtest and QA · Blocked · 12 Dec 2026, 13:27 Yerevan
 - **Native mobile production**  
@@ -39,7 +39,7 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 13:27 Yerevan**.
+Latest recorded activity **12 Dec 2026, 13:28 Yerevan**.
 
 - **[Recovery and saved progress](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Production · Done · 12 Dec 2026, 13:27 Yerevan

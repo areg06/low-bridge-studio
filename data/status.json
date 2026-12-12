@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T09:27:42Z",
+  "heartbeatAt": "2026-12-12T09:28:53Z",
   "state": "running",
   "phase": "Show one crossing left · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T09:27:28Z",
+  "lastActivityAt": "2026-12-12T09:28:00Z",
   "current": [
     {
       "id": "",
@@ -30,6 +30,14 @@
     },
     {
       "id": "",
+      "title": "Optional rewards and game economy",
+      "role": "Mobile studio",
+      "status": "in_review",
+      "updatedAt": "2026-12-12T09:28:00Z",
+      "githubIssue": 4
+    },
+    {
+      "id": "",
       "title": "Native iPhone build",
       "role": "Mobile interface",
       "status": "awaiting_worker",
@@ -43,14 +51,6 @@
       "status": "in_review",
       "updatedAt": "2026-12-12T08:20:11Z",
       "githubIssue": 5
-    },
-    {
-      "id": "",
-      "title": "Optional rewards and game economy",
-      "role": "Mobile studio",
-      "status": "in_review",
-      "updatedAt": "2026-12-12T05:09:21Z",
-      "githubIssue": 4
     },
     {
       "id": "",
