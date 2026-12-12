@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> Native mobile production · New features are on hold for release QA
+> Director’s mobile request · New features are on hold for release QA
 >
-> Last check-in **12 Dec 2026, 08:25 Yerevan**.
-> Next check-in due by **12 Dec 2026, 08:40 Yerevan**.
+> Last check-in **12 Dec 2026, 08:26 Yerevan**.
+> Next check-in due by **12 Dec 2026, 08:41 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,12 +18,10 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**2** active · **1** queued · **28** completed
+**1** active · **1** queued · **28** completed
 
-- **Native mobile production**  
-  Game research · Working · 12 Dec 2026, 08:24 Yerevan
 - **[Director’s mobile request](https://github.com/areg06/low-bridge-studio/issues/4)**  
-  Production · Working · 12 Dec 2026, 08:22 Yerevan
+  Production · Working · 12 Dec 2026, 08:25 Yerevan
 - **Touch controls and accessibility**  
   Mobile interface · Todo · 12 Dec 2026, 02:13 Yerevan
 - **Undo Receipt**  
@@ -36,10 +34,12 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
   Mobile interface · Blocked · 12 Dec 2026, 07:29 Yerevan
 - **Readable Ferry Load**  
   Native engineering · Blocked · 12 Dec 2026, 06:47 Yerevan
+- **Channel Load Check**  
+  Native engineering · Blocked · 12 Dec 2026, 06:47 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 08:24 Yerevan**.
+Latest recorded activity **12 Dec 2026, 08:25 Yerevan**.
 
 - **Readable text after returning to the game**  
   Production · Done · 12 Dec 2026, 01:16 Yerevan
