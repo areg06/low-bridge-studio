@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T15:55:55Z",
+  "heartbeatAt": "2026-12-12T15:57:30Z",
   "state": "running",
   "phase": "Native iPhone build · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T15:53:33Z",
+  "lastActivityAt": "2026-12-12T15:56:53Z",
   "current": [
     {
       "id": "",
       "title": "Native iPhone build",
       "role": "Native engineering",
       "status": "working",
-      "updatedAt": "2026-12-12T15:53:33Z"
+      "updatedAt": "2026-12-12T15:56:53Z"
     },
     {
       "id": "",
@@ -210,7 +210,7 @@
       "title": "Native iPhone build",
       "role": "Native engineering",
       "status": "working",
-      "updatedAt": "2026-12-12T15:53:33Z",
+      "updatedAt": "2026-12-12T15:56:53Z",
       "owner": "Unity Developer",
       "key": "632ad6319f0f7b7e",
       "stage": "Build"
