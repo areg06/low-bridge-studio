@@ -5,8 +5,8 @@
 >
 > Waiting for release repair or independent iPhone QA
 >
-> Last check-in **12 Dec 2026, 08:12 Yerevan**.
-> Next check-in due by **12 Dec 2026, 08:27 Yerevan**.
+> Last check-in **12 Dec 2026, 08:18 Yerevan**.
+> Next check-in due by **12 Dec 2026, 08:33 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
