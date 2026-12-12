@@ -1,11 +1,18 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T07:56:38Z",
+  "heartbeatAt": "2026-12-12T07:57:50Z",
   "state": "running",
-  "phase": "Native mobile production · Director installations await QA",
+  "phase": "Choose the next harbor improvement · Director installations await QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T07:56:26Z",
+  "lastActivityAt": "2026-12-12T07:57:35Z",
   "current": [
+    {
+      "id": "",
+      "title": "Choose the next harbor improvement",
+      "role": "Game design",
+      "status": "working",
+      "updatedAt": "2026-12-12T07:57:28Z"
+    },
     {
       "id": "",
       "title": "Native mobile production",
@@ -13,13 +20,6 @@
       "status": "working",
       "updatedAt": "2026-12-12T07:56:26Z",
       "githubIssue": 4
-    },
-    {
-      "id": "",
-      "title": "Choose the next harbor improvement",
-      "role": "Game design",
-      "status": "working",
-      "updatedAt": "2026-12-12T07:54:59Z"
     },
     {
       "id": "",
@@ -63,11 +63,10 @@
     },
     {
       "id": "",
-      "title": "Bus Jam iPhone interface research",
-      "role": "Production",
+      "title": "Native mobile production",
+      "role": "Mobile interface",
       "status": "blocked",
-      "updatedAt": "2026-12-12T07:56:25Z",
-      "githubIssue": 5
+      "updatedAt": "2026-12-12T07:57:35Z"
     }
   ],
   "upNext": [
@@ -94,7 +93,7 @@
       "title": "Choose the next harbor improvement",
       "role": "Game design",
       "status": "working",
-      "updatedAt": "2026-12-12T07:54:59Z",
+      "updatedAt": "2026-12-12T07:57:28Z",
       "summary": "Game design reviews player friction and prepares one proposal for the next implementation handoff."
     }
   ],
