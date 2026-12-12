@@ -66,6 +66,12 @@ function renderTasks(key, records) {
       heading.textContent = title;
     }
     li.append(heading);
+    if (key === "up-next" && typeof task.summary === "string" && task.summary.trim()) {
+      const summary = document.createElement("p");
+      summary.className = "item-summary";
+      summary.textContent = task.summary;
+      li.append(summary);
+    }
     const meta = document.createElement("p");
     meta.className = "item-meta";
     const time = timestamp(task.updatedAt);
@@ -82,7 +88,8 @@ function renderTasks(key, records) {
   if (!tasks.length) {
     const empty = document.createElement("li");
     empty.className = "empty";
-    empty.textContent = key === "current" ? "No current tasks reported." : "No completed tasks in this update.";
+    const emptyText = {current:"No current tasks reported.", completed:"No completed tasks in this update.", "up-next":"No upcoming player changes are listed in this check-in."};
+    empty.textContent = emptyText[key];
     fragment.append(empty);
   }
   list.replaceChildren(fragment);
@@ -101,6 +108,15 @@ function render(data, tasksChanged) {
   const measured = key => Number.isInteger(count[key]) && count[key] >= 0;
   $("queue").textContent = measured("queued") ? count.queued + " queued" : "Awaiting counts";
   $("totals").textContent = ["active","completed"].filter(measured).map(key => count[key] + " " + key).join(" · ") || "—";
+  renderTasks("up-next", data.upNext);
+  const runtime = data.runtime || {};
+  const signals = [];
+  if (runtime.service === "online") signals.push("Production service online");
+  if (runtime.service === "offline") signals.push("Production service offline");
+  if (runtime.build === "building") signals.push("iPhone build compiling");
+  if (runtime.nativeInput === "reserved") signals.push("iPhone test lane reserved");
+  if (runtime.installation === "awaiting_qa") signals.push("installation awaits QA");
+  $("native-runtime").textContent = signals.join(" · ");
   renderTasks("current", data.current);
   renderTasks("completed", data.completed);
 }
