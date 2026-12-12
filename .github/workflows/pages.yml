@@ -30,14 +30,14 @@ jobs:
           mkdir -p build/data build/reports
           cp index.html styles.css app.js build/
           cp -R fonts build/fonts
-          cp reports/bus-jam-interfaces.html build/reports/
+          cp reports/bus-jam-interfaces.html reports/campaign-walkthrough.html build/reports/
           if [ -f data/status.json ]; then cp data/status.json build/data/; fi
           printf '%s\n' '{"playerReport":false}' > build/data/availability.json
           if [ -f reports/first-player-journey.html ]; then
             printf '%s\n' '{"playerReport":true}' > build/data/availability.json
             cp reports/first-player-journey.html build/reports/
-            if [ -d reports/media ]; then cp -R reports/media build/reports/media; fi
           fi
+          if [ -d reports/media ]; then cp -R reports/media build/reports/media; fi
       - uses: actions/upload-pages-artifact@v5
         with:
           path: build

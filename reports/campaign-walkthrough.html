@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173f3b">
+  <meta name="description" content="A walkthrough of Low Bridge’s iPhone campaign, with harbor charts, playthrough captures and puzzle verification.">
+  <title>Inside the harbor campaign · Low Bridge Studio</title>
+  <style>
+    @font-face {font-family:"DM Sans";src:url("../fonts/dm-sans.woff2") format("woff2");font-weight:100 900;font-display:swap}
+    @font-face {font-family:"Instrument Serif";src:url("../fonts/instrument-serif.woff2") format("woff2");font-display:swap}
+    :root {--paper:#faf8f0;--ink:#173f3b;--muted:#526963;--line:#cbd3c6;--sea:#dce5d9;--rust:#96432a;color-scheme:light}
+    * {box-sizing:border-box}
+    body {margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "DM Sans",system-ui,sans-serif}
+    h1,h2,h3,p,figure,ul,dl,dd {margin:0}
+    a {color:#145b52;text-underline-offset:.2em;text-decoration-thickness:1px}
+    a:hover {text-decoration-thickness:2px}
+    a:focus-visible {outline:3px solid #c8542c;outline-offset:4px}
+    .frame {width:min(1070px,calc(100% - 52px));margin-inline:auto}
+    .skip {position:absolute;top:-6rem;left:1rem;background:white;padding:12px;z-index:2}
+    .skip:focus {top:1rem}
+    .nav,footer {display:flex;justify-content:space-between;align-items:center;gap:24px;padding:17px 0}
+    .nav {border-bottom:1px solid var(--line)}
+    .nav a,footer a {display:inline-flex;align-items:center;min-height:44px}
+    .identity {font-weight:750;color:var(--ink);text-decoration:none;letter-spacing:-.025em}
+    .hero {display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:clamp(28px,6vw,90px);padding:clamp(30px,6vw,76px) 0}
+    .intro {max-width:660px}
+    .kicker {margin-bottom:15px;color:var(--rust);font-size:.76rem;font-weight:750;letter-spacing:.12em;text-transform:uppercase}
+    h1,h2,h3 {font-family:"Instrument Serif",Georgia,serif;line-height:1.03;font-weight:400;letter-spacing:-.035em}
+    h1 {font-size:clamp(3.45rem,7vw,6.1rem);max-width:10ch}
+    h2 {font-size:clamp(2.25rem,4.5vw,3.8rem)}
+    h3 {font-size:clamp(1.75rem,2.7vw,2.7rem)}
+    .lead {font-size:clamp(1.08rem,2vw,1.32rem);line-height:1.5;max-width:50ch;margin-top:24px}
+    .anchors {display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px}
+    .anchors a {display:inline-flex;align-items:center;min-height:44px;font-weight:650}
+    .screen {display:block;width:fit-content;max-width:100%;margin-inline:auto}
+    .screen img {display:block;width:min(100%,254px);height:auto;border:1px solid #aebfb3;border-radius:12px;background:var(--sea);box-shadow:0 8px 26px #173f3b12}
+    .hero .screen img {width:min(100%,236px)}
+    .hero figure {border-left:1px solid var(--line);padding:0 0 0 2rem}
+    .hero figcaption {margin:.8rem auto 0;text-align:center;font-size:.87rem;color:var(--muted)}
+    section {border-top:1px solid var(--line);padding:clamp(30px,4.5vw,54px) 0}
+    .sectionhead {max-width:71ch;margin-bottom:28px}
+    .sectionhead p {margin-top:1rem;color:var(--muted)}
+    .gallery {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,3vw,37px)}
+    .gallery figure {display:grid;align-content:start;grid-template-rows:auto 1fr;background:#eef0e6;padding:clamp(18px,3.2vw,40px);border-top:2px solid var(--ink)}
+    .gallery figcaption {grid-row:1;padding-bottom:22px}
+    .gallery p {color:var(--muted);margin-top:.55rem;max-width:41ch}
+    .gallery .screen {align-self:end}
+    .retest {max-width:76ch;margin-top:24px;color:var(--muted)}
+    .chart {display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(24px,5vw,68px)}
+    .chart p,.method p,.sources p {margin-top:1em;max-width:70ch}
+    .chart .screen {margin-block:0}
+    .numbers {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:25px 0 18px;padding:15px 0;border-block:1px solid var(--line)}
+    .numbers div+div {border-left:1px solid var(--line);padding-left:16px}
+    .numbers dt {color:var(--muted);font-size:.82rem}
+    .numbers dd {font-family:"Instrument Serif",Georgia,serif;font-size:2.4rem;line-height:1.15}
+    .sources ul {padding:12px 0 0 1.2rem;max-width:74ch}
+    .sources li {margin:.55rem 0}
+    footer {border-top:1px solid var(--line);color:var(--muted);font-size:.94rem;padding-bottom:28px}
+    @media(max-width:700px) {
+      .frame {width:calc(100% - 38px)}
+      .hero,.chart {grid-template-columns:1fr;gap:22px}
+      .hero figure {border-left:0;border-top:1px solid var(--line);padding:22px 0 0}
+      .hero .screen img {width:min(100%,215px)}
+      .gallery {grid-template-columns:1fr}
+      .gallery figure {padding:22px}
+      .screen img {width:min(100%,228px)}
+      .chart .screen {margin-top:6px}
+      .nav,footer {gap:12px}
+    }
+  </style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to campaign walkthrough</a>
+<nav class="nav frame" aria-label="Report navigation">
+  <a class="identity" href="../">← Low Bridge Studio</a>
+  <a href="https://github.com/areg06/low-bridge-studio/issues/4">Campaign request ↗</a>
+</nav>
+<main id="main" class="frame">
+  <header class="hero">
+    <div class="intro">
+      <p class="kicker">iPhone campaign walkthrough</p>
+      <h1>Inside the harbor campaign.</h1>
+      <p class="lead">A ferry leaves Junction empty. Before it can sail home, you must choose which docks to visit and how much weight to take through each channel.</p>
+      <div class="anchors"><a href="#voyage">Follow a voyage ↓</a><a href="#campaign">Explore the campaign ↓</a></div>
+    </div>
+    <figure>
+      <a class="screen" href="media/campaign-home.webp"><img width="880" height="1908" src="media/campaign-home.webp" alt="Ferry Ticket Office showing zero coins, Raincoat Pier, Play, Harbor chart, Settings and Help."></a>
+      <figcaption>A fresh save at the Ferry Ticket Office, with Raincoat Pier as the first departure and zero coins in the till.</figcaption>
+    </figure>
+  </header>
+  <section id="voyage" aria-labelledby="voyage-title">
+    <div class="sectionhead">
+      <h2 id="voyage-title">A voyage from the office</h2>
+      <p>These captures follow an iPhone 16 simulator running iOS 18.2. The four opening harbors finished in 4, 5, 5 and 12 crossings. The images below follow the first voyage and a separate attempt that spent its crossing allowance.</p>
+    </div>
+    <div class="gallery">
+      <figure>
+        <a class="screen" href="media/campaign-lesson.webp"><img loading="lazy" width="880" height="1908" src="media/campaign-lesson.webp" alt="Fill the ferry explains that the +2 flag means two matching riders will board and both full ferries must sail home."></a>
+        <figcaption><h3>Learn the first crossing</h3><p>Play opened “Fill the ferry.” The lesson explained the +2 flag at Town quay. Sail opened Raincoat Pier with an empty red ferry, nine crossings and the quay ready to tap.</p></figcaption>
+      </figure>
+      <figure>
+        <a class="screen" href="media/campaign-sail.webp"><img loading="lazy" width="880" height="1908" src="media/campaign-sail.webp" alt="Raincoat Pier after the first crossing, with the two-seat red ferry full at Town quay."></a>
+        <figcaption><h3>Board the matching riders</h3><p>One crossing brought the red ferry to Town quay. The two red riders boarded together, filling both seats. The blue riders waited for their own ferry.</p></figcaption>
+      </figure>
+      <figure>
+        <a class="screen" href="media/campaign-win.webp"><img loading="lazy" width="880" height="1908" src="media/campaign-win.webp" alt="Raincoat Pier complete with four crossings, a ten-coin first-clear reward and next, replay and chart choices."></a>
+        <figcaption><h3>Bring the riders home</h3><p>Red and blue each sailed to Town quay and then home. After four crossings, the first clear awarded 10 coins. The completion screen offered Next, Replay and Chart.</p></figcaption>
+      </figure>
+      <figure>
+        <a class="screen" href="media/campaign-loss.webp"><img loading="lazy" width="880" height="1908" src="media/campaign-loss.webp" alt="Raincoat Pier out of crossings at nine moves, with a forty-coin balance, a twenty-coin extension, an optional ad and free retry."></a>
+        <figcaption><h3>Recover a lost voyage</h3><p>At nine crossings, the player could retry for free, spend 20 coins for three more crossings, or choose an optional ad. The pictured save held 40 coins. A double tap on the coin extension charged 20 once. After relaunch the same ferry had crossed 9 of 12 times, with 20 coins left.</p></figcaption>
+      </figure>
+    </div>
+    <p class="retest"><strong>Rewarded replay.</strong> In a separate run with 10 coins, an ad from Google’s official test inventory returned the same voyage at 9 of 12 crossings. The player finished on the twelfth crossing and kept the 10 coins already earned for this harbor.</p>
+    <p class="retest"><strong>Interrupted voyage.</strong> In another run the app closed during an optional test ad, before the reward was earned. On relaunch, the voyage was still at 9 of 9 crossings with the same 10 coins. The creative offered no early-dismiss control before granting its reward. Voluntary early dismissal and a provider no-fill response remain unverified on this build.</p>
+  </section>
+  <section aria-labelledby="sign-title" class="chart">
+    <div>
+      <h2 id="sign-title">The signs at Dogleg Reach</h2>
+      <p>At the second harbor, the ferry carries four. “Up to 1” limits the load it can take back from Island. The other channels require “3 or more” and “4 aboard.” Picking up the wrong group first can strand the ferry. The player can Undo and try a different order.</p>
+      <p>During playtesting, Island art covered part of the first sign. The corrected board leaves the whole sign visible below the dock.</p>
+    </div>
+    <a class="screen" href="media/campaign-signs.webp"><img loading="lazy" width="880" height="1908" src="media/campaign-signs.webp" alt="Dogleg Reach with Up to 1 below Island, 3 or more and 4 aboard marked on their respective channels."></a>
+  </section>
+  <section id="campaign" aria-labelledby="campaign-title">
+    <div class="chart">
+      <div>
+        <p class="kicker">The harbor chart</p><h2 id="campaign-title">From Pilot Waters to the Last Headland</h2>
+        <dl class="numbers">
+          <div><dt>Harbors</dt><dd>104</dd></div>
+          <div><dt>Chapters</dt><dd>11</dd></div>
+          <div><dt>Optimal crossings</dt><dd>4–16</dd></div>
+        </dl>
+        <p>Four hand-built harbors open the campaign. The next hundred use 27 channel layouts. A different load limit can change which dock you must visit first, or make a previously safe return trip impossible.</p>
+        <p>The chart pictured here restored all four Pilot Waters clears from a returning player’s save. QA matched all 104 displayed names across eleven chart pages. A fresh player could browse every chapter, while tapping the locked final harbor kept the chart open.</p>
+      </div>
+      <a class="screen" href="media/campaign-chart.webp"><img loading="lazy" width="880" height="1908" src="media/campaign-chart.webp" alt="The Pilot Waters chart lists four cleared harbors on chapter one of eleven."></a>
+    </div>
+  </section>
+  <section aria-labelledby="outer-title">
+    <div class="sectionhead"><h2 id="outer-title">Beyond Pilot Waters</h2></div>
+    <div class="gallery">
+      <figure>
+        <a class="screen" href="media/campaign-region.webp"><img loading="lazy" width="880" height="1908" src="media/campaign-region.webp" alt="Reedmouth chart with Reed Bank, Eel Weir and Rush Cut named on the board, and channel limits of one and two."></a>
+        <figcaption><h3>The Reed Estuary</h3><p>Reedmouth opens the second chapter. Reed Bank, Eel Weir and Rush Cut have their own boarding counts. The signed channels allow loads up to one and two.</p></figcaption>
+      </figure>
+      <figure>
+        <a class="screen" href="media/campaign-final.webp"><img loading="lazy" width="880" height="1908" src="media/campaign-final.webp" alt="Voyage complete in Harbor of Lights after ten crossings, with 1,040 coins."></a>
+        <figcaption><h3>Harbor of Lights</h3><p>QA started a separate save with the preceding 103 harbors marked clear and 1,030 coins. Both ferries then sailed the final harbor in ten actual crossings. “Voyage complete!” appeared, with all 104 clears saved and 1,040 coins.</p></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="method" aria-labelledby="rules-title">
+    <h2 id="rules-title">How the puzzles were checked</h2>
+    <p>The automated rules check sailed all 104 harbors to completion in 1,046 crossings. It saved halfway through each optimal route, reloaded the voyage and finished it. An independent search tried every legal move needed to prove the shortest crossing count for each harbor.</p>
+    <p>Measured difficulty rises across all 104 entries. The ordering considers how many legal crossings the solver must inspect, how many choices make victory impossible without Undo, and how many alternatives appear along optimal routes. A later puzzle can have a shorter winning route and still take more search to find.</p>
+  </section>
+  <section class="sources" aria-labelledby="research-title">
+    <h2 id="research-title">Where the flow came from</h2>
+    <ul>
+      <li>The earlier Low Bridge playtest followed a first-time player from launch through boarding, recovery and replay. <a href="first-player-journey.html">Read the first-player journey.</a></li>
+      <li>The Bus Jam study mapped the transitions between play, reward and home. <a href="bus-jam-interfaces.html#ios">Read the iOS screen map.</a> <a href="https://www.youtube.com/watch?v=GjO8vM9NAKA&amp;t=9s">First boarding at 0:09.</a> <a href="https://www.youtube.com/watch?v=GjO8vM9NAKA&amp;t=19s">Reward at 0:19.</a> <a href="https://www.youtube.com/watch?v=GjO8vM9NAKA&amp;t=23s">Home at 0:23.</a></li>
+      <li>A second recording showed the route from an offer back to a playable attempt. <a href="https://www.youtube.com/watch?v=V385yq47NiY&amp;t=410s">Offer at 6:50.</a> <a href="https://www.youtube.com/watch?v=V385yq47NiY&amp;t=425s">Retry at 7:05.</a></li>
+    </ul>
+  </section>
+</main>
+<footer class="frame"><span>Low Bridge Studio</span><a href="../">Studio dashboard ↑</a></footer>
+</body>
+</html>
