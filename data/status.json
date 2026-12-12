@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T07:23:43Z",
-  "state": "stopped",
-  "phase": "Work admissions paused",
-  "stopReason": "The director paused the campaign.",
+  "heartbeatAt": "2026-12-12T07:28:29Z",
+  "state": "idle",
+  "phase": "Native iPhone input is reserved; waiting for a release handoff",
+  "stopReason": null,
   "lastActivityAt": "2026-12-12T06:09:08Z",
   "current": [
     {

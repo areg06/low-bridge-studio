@@ -1,11 +1,12 @@
 # Low Bridge studio
 
-> [!IMPORTANT]
-> **Studio stopped**
+> [!NOTE]
+> **Studio is idle**
 >
-> The director paused the campaign.
+> Native iPhone input is reserved; waiting for a release handoff
 >
-> Last check-in **12 Dec 2026, 11:23 Yerevan**.
+> Last check-in **12 Dec 2026, 11:28 Yerevan**.
+> Next check-in due by **12 Dec 2026, 11:43 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -13,7 +14,7 @@
 
 Visitor suggestions stay in GitHub for review. Only the director can send work into production or change the studio’s running state.
 
-[Continue the studio](https://github.com/areg06/low-bridge-studio/issues/new?template=continue.yml) · [Stop the studio](https://github.com/areg06/low-bridge-studio/issues/new?template=stop.yml)
+[Stop the studio](https://github.com/areg06/low-bridge-studio/issues/new?template=stop.yml) · [Continue the studio](https://github.com/areg06/low-bridge-studio/issues/new?template=continue.yml)
 
 ## Current work
 
