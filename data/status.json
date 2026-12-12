@@ -1,18 +1,208 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T09:42:08Z",
-  "state": "unknown",
-  "phase": "Studio connection unavailable",
+  "heartbeatAt": "2026-12-12T09:42:44Z",
+  "state": "running",
+  "phase": "Undo the first pickup · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": null,
-  "current": [],
-  "upNext": [],
-  "completed": [],
-  "runtime": {},
+  "lastActivityAt": "2026-12-12T09:42:44Z",
+  "current": [
+    {
+      "id": "",
+      "title": "Undo the first pickup",
+      "role": "Mobile interface",
+      "status": "working",
+      "updatedAt": "2026-12-12T09:42:44Z"
+    },
+    {
+      "id": "",
+      "title": "Native iPhone build",
+      "role": "Mobile interface",
+      "status": "awaiting_worker",
+      "updatedAt": "2026-12-12T09:42:43Z",
+      "githubIssue": 4
+    },
+    {
+      "id": "",
+      "title": "Show one crossing left",
+      "role": "Native engineering",
+      "status": "in_review",
+      "updatedAt": "2026-12-12T09:42:43Z"
+    },
+    {
+      "id": "",
+      "title": "Optional rewards and game economy",
+      "role": "Mobile studio",
+      "status": "in_review",
+      "updatedAt": "2026-12-12T09:28:00Z",
+      "githubIssue": 4
+    },
+    {
+      "id": "",
+      "title": "Tap the pickup or finish marker",
+      "role": "Game design",
+      "status": "in_review",
+      "updatedAt": "2026-12-12T08:20:11Z",
+      "githubIssue": 5
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T09:34:39Z"
+    },
+    {
+      "id": "",
+      "title": "Channel Load Check",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T09:34:39Z"
+    },
+    {
+      "id": "",
+      "title": "Readable Ferry Load",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T09:34:39Z"
+    }
+  ],
+  "upNext": [
+    {
+      "id": "",
+      "title": "Tap the pickup or finish marker",
+      "role": "Game design",
+      "status": "in_review",
+      "updatedAt": "2026-12-12T08:20:11Z",
+      "githubIssue": 5,
+      "summary": "Tapping the passenger pointer or the finish flag makes the same crossing as tapping its dock."
+    },
+    {
+      "id": "",
+      "title": "A replay target on the win screen",
+      "role": "Game design",
+      "status": "handoff_complete",
+      "updatedAt": "2026-12-12T08:12:43Z",
+      "githubIssue": 5,
+      "summary": "After a clear, the win screen gives the player an achievable target for the next voyage."
+    },
+    {
+      "id": "",
+      "title": "Which ferry sails next",
+      "role": "Production",
+      "status": "handoff_complete",
+      "updatedAt": "2026-12-12T08:30:14Z",
+      "githubIssue": 5,
+      "summary": "After one ferry reaches Home, the board identifies the ferry that will take the next turn."
+    },
+    {
+      "id": "",
+      "title": "Choose the next harbor improvement",
+      "role": "Game design",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T09:34:38Z",
+      "summary": "Game design reviews player friction and prepares one proposal for the next implementation handoff."
+    },
+    {
+      "id": "",
+      "title": "Show one crossing left",
+      "role": "Native engineering",
+      "status": "in_review",
+      "updatedAt": "2026-12-12T09:42:43Z",
+      "summary": "Engineering integrates the approved player change."
+    },
+    {
+      "id": "",
+      "title": "Recover the red ferry",
+      "role": "Mobile interface",
+      "status": "handoff_complete",
+      "updatedAt": "2026-12-12T09:21:13Z",
+      "summary": "Mobile interface engineering implements the on-screen change."
+    },
+    {
+      "id": "",
+      "title": "Undo the first pickup",
+      "role": "Mobile interface",
+      "status": "working",
+      "updatedAt": "2026-12-12T09:42:44Z",
+      "summary": "Mobile interface engineering implements the on-screen change."
+    }
+  ],
+  "completed": [
+    {
+      "id": "",
+      "title": "Recovery and saved progress",
+      "role": "Production",
+      "status": "done",
+      "updatedAt": "2026-12-12T09:27:04Z",
+      "githubIssue": 4
+    },
+    {
+      "id": "",
+      "title": "Choose the next harbor improvement",
+      "role": "Game design",
+      "status": "done",
+      "updatedAt": "2026-12-12T09:23:55Z"
+    },
+    {
+      "id": "",
+      "title": "Recover the red ferry",
+      "role": "Mobile interface",
+      "status": "done",
+      "updatedAt": "2026-12-12T09:21:13Z"
+    },
+    {
+      "id": "",
+      "title": "First-player experience",
+      "role": "Production",
+      "status": "done",
+      "updatedAt": "2026-12-12T09:13:26Z",
+      "githubIssue": 4
+    },
+    {
+      "id": "",
+      "title": "Which ferry sails next",
+      "role": "Production",
+      "status": "done",
+      "updatedAt": "2026-12-12T08:30:14Z",
+      "githubIssue": 5
+    },
+    {
+      "id": "",
+      "title": "Harbor puzzles and level progression",
+      "role": "Production",
+      "status": "done",
+      "updatedAt": "2026-12-12T08:26:38Z",
+      "githubIssue": 5
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Production",
+      "status": "done",
+      "updatedAt": "2026-12-12T08:21:32Z",
+      "githubIssue": 4
+    },
+    {
+      "id": "",
+      "title": "Show one crossing left",
+      "role": "Mobile interface",
+      "status": "done",
+      "updatedAt": "2026-12-12T08:19:29Z"
+    }
+  ],
+  "runtime": {
+    "service": "online",
+    "build": "idle",
+    "nativeInput": "available",
+    "installation": "awaiting_qa",
+    "installedAt": "2026-12-12T08:12:54Z",
+    "installedTitle": "See the shortest route"
+  },
   "counts": {
-    "active": 0,
+    "active": 1,
     "queued": 0,
-    "completed": 0
+    "blocked": 23,
+    "completed": 48
   },
   "staleAfterSeconds": 900
 }
