@@ -1,25 +1,17 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T09:28:53Z",
+  "heartbeatAt": "2026-12-12T09:30:04Z",
   "state": "running",
   "phase": "Show one crossing left · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T09:28:00Z",
+  "lastActivityAt": "2026-12-12T09:30:01Z",
   "current": [
     {
       "id": "",
       "title": "Show one crossing left",
       "role": "Native engineering",
       "status": "working",
-      "updatedAt": "2026-12-12T09:24:24Z"
-    },
-    {
-      "id": "",
-      "title": "First-player experience",
-      "role": "Production",
-      "status": "working",
-      "updatedAt": "2026-12-12T09:23:38Z",
-      "githubIssue": 4
+      "updatedAt": "2026-12-12T09:30:01Z"
     },
     {
       "id": "",
@@ -51,6 +43,14 @@
       "status": "in_review",
       "updatedAt": "2026-12-12T08:20:11Z",
       "githubIssue": 5
+    },
+    {
+      "id": "",
+      "title": "First-player experience",
+      "role": "Production",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T09:29:36Z",
+      "githubIssue": 4
     },
     {
       "id": "",
@@ -109,7 +109,7 @@
       "title": "Show one crossing left",
       "role": "Native engineering",
       "status": "working",
-      "updatedAt": "2026-12-12T09:24:24Z",
+      "updatedAt": "2026-12-12T09:30:01Z",
       "summary": "Engineering integrates the approved player change."
     },
     {
@@ -201,9 +201,9 @@
     "installedTitle": "See the shortest route"
   },
   "counts": {
-    "active": 3,
+    "active": 2,
     "queued": 0,
-    "blocked": 22,
+    "blocked": 23,
     "completed": 48
   },
   "staleAfterSeconds": 900
