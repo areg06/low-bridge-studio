@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T15:19:09Z",
+  "heartbeatAt": "2026-12-12T15:20:23Z",
   "state": "running",
   "phase": "Native mobile production · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T15:18:53Z",
+  "lastActivityAt": "2026-12-12T15:19:43Z",
   "current": [
     {
       "id": "",
       "title": "Native mobile production",
       "role": "Native engineering",
       "status": "working",
-      "updatedAt": "2026-12-12T15:12:34Z"
+      "updatedAt": "2026-12-12T15:19:42Z"
     },
     {
       "id": "",
@@ -25,7 +25,7 @@
       "title": "Native mobile production",
       "role": "Production",
       "status": "todo",
-      "updatedAt": "2026-12-12T15:17:42Z"
+      "updatedAt": "2026-12-12T15:19:42Z"
     },
     {
       "id": "",
@@ -36,17 +36,17 @@
     },
     {
       "id": "",
+      "title": "Ferry boarding and selection motion",
+      "role": "Game design",
+      "status": "in_review",
+      "updatedAt": "2026-12-12T15:19:42Z"
+    },
+    {
+      "id": "",
       "title": "Undo the first pickup",
       "role": "Mobile interface",
       "status": "awaiting_worker",
       "updatedAt": "2026-12-12T15:17:37Z"
-    },
-    {
-      "id": "",
-      "title": "Ferry boarding and selection motion",
-      "role": "Game design",
-      "status": "in_review",
-      "updatedAt": "2026-12-12T15:17:01Z"
     },
     {
       "id": "",
@@ -128,7 +128,7 @@
       "title": "Ferry boarding and selection motion",
       "role": "Game design",
       "status": "in_review",
-      "updatedAt": "2026-12-12T15:17:01Z",
+      "updatedAt": "2026-12-12T15:19:42Z",
       "summary": "Design is planning how boarding follows the selected ferry, in both normal and Reduce Motion settings."
     }
   ],
@@ -209,6 +209,50 @@
   "board": [
     {
       "title": "Native mobile production",
+      "role": "Game design",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T15:19:43Z",
+      "owner": "Game & UX Designer",
+      "key": "8290307a86816ccd",
+      "stage": "Design"
+    },
+    {
+      "title": "A clearer chapter map",
+      "role": "Game design",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T15:19:42Z",
+      "owner": "Game & UX Designer",
+      "key": "709481c43329ccb6",
+      "summary": "All 104 harbor titles and unlock messages fit the chart in source checks. The committed layout is awaiting its independent iPhone comparison."
+    },
+    {
+      "title": "Native mobile production",
+      "role": "Production",
+      "status": "todo",
+      "updatedAt": "2026-12-12T15:19:42Z",
+      "owner": "Studio Producer",
+      "key": "f16027ae8affdfef"
+    },
+    {
+      "title": "Native mobile production",
+      "role": "Native engineering",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:19:42Z",
+      "owner": "Unity Developer",
+      "key": "8f5bd80856170568"
+    },
+    {
+      "title": "Ferry boarding and selection motion",
+      "role": "Game design",
+      "status": "in_review",
+      "updatedAt": "2026-12-12T15:19:42Z",
+      "owner": "Game & UX Designer",
+      "key": "58bb734ea1e85e83",
+      "stage": "Design",
+      "summary": "Design is planning how boarding follows the selected ferry, in both normal and Reduce Motion settings."
+    },
+    {
+      "title": "Native mobile production",
       "role": "Game research",
       "status": "blocked",
       "updatedAt": "2026-12-12T15:18:53Z",
@@ -242,14 +286,6 @@
       "owner": "Mobile UI & Accessibility Developer",
       "key": "4fc69db26b1a42ac",
       "stage": "Interface"
-    },
-    {
-      "title": "Native mobile production",
-      "role": "Production",
-      "status": "todo",
-      "updatedAt": "2026-12-12T15:17:42Z",
-      "owner": "Studio Producer",
-      "key": "f16027ae8affdfef"
     },
     {
       "title": "Undo the first pickup",
@@ -289,25 +325,6 @@
       "stage": "Build"
     },
     {
-      "title": "Native mobile production",
-      "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T15:17:17Z",
-      "owner": "Game & UX Designer",
-      "key": "8290307a86816ccd",
-      "stage": "Design"
-    },
-    {
-      "title": "Ferry boarding and selection motion",
-      "role": "Game design",
-      "status": "in_review",
-      "updatedAt": "2026-12-12T15:17:01Z",
-      "owner": "Game & UX Designer",
-      "key": "58bb734ea1e85e83",
-      "stage": "Design",
-      "summary": "Design is planning how boarding follows the selected ferry, in both normal and Reduce Motion settings."
-    },
-    {
       "title": "Harbor puzzles and level progression",
       "role": "Mobile studio",
       "status": "blocked",
@@ -323,23 +340,6 @@
       "owner": "Unity Developer",
       "key": "da0abc5d717a50f8",
       "summary": "All 104 harbor titles and unlock messages fit the chart in source checks. The committed layout is awaiting its independent iPhone comparison."
-    },
-    {
-      "title": "A clearer chapter map",
-      "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T15:13:11Z",
-      "owner": "Game & UX Designer",
-      "key": "709481c43329ccb6",
-      "summary": "All 104 harbor titles and unlock messages fit the chart in source checks. The committed layout is awaiting its independent iPhone comparison."
-    },
-    {
-      "title": "Native mobile production",
-      "role": "Native engineering",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:12:34Z",
-      "owner": "Unity Developer",
-      "key": "8f5bd80856170568"
     },
     {
       "title": "Touch controls and accessibility",
