@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> Touch controls and accessibility · Automatic installs await release QA
+> Native mobile production · Automatic installs await release QA
 >
-> Last check-in **12 Dec 2026, 19:26 Yerevan**.
-> Next check-in due by **12 Dec 2026, 19:41 Yerevan**.
+> Last check-in **12 Dec 2026, 19:27 Yerevan**.
+> Next check-in due by **12 Dec 2026, 19:42 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,9 +18,9 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**2** active · **5** queued · **54** completed
+**2** active · **4** queued · **54** completed
 
-- **Touch controls and accessibility**  
+- **Native mobile production**  
   Production · Working · 12 Dec 2026, 19:26 Yerevan
 - **Native mobile production**  
   Native engineering · Working · 12 Dec 2026, 19:25 Yerevan
@@ -32,10 +32,10 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
   Native engineering · Todo · 12 Dec 2026, 19:23 Yerevan
 - **Native mobile production**  
   Mobile interface · Todo · 12 Dec 2026, 19:21 Yerevan
-- **Native mobile production**  
-  Production · Todo · 12 Dec 2026, 19:21 Yerevan
 - **Ferry boarding and selection motion**  
   Game design · In review · 12 Dec 2026, 19:19 Yerevan
+- **Undo the first pickup**  
+  Mobile interface · Awaiting worker · 12 Dec 2026, 19:17 Yerevan
 
 ## Recently completed
 
