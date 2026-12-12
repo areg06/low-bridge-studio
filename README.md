@@ -1,12 +1,12 @@
 # Low Bridge studio
 
-> [!NOTE]
-> **Studio is idle**
+> [!TIP]
+> **Studio is running**
 >
-> Native iPhone input is reserved; waiting for a release handoff
+> Dogleg Reach · New features are on hold for release QA
 >
-> Last check-in **12 Dec 2026, 11:30 Yerevan**.
-> Next check-in due by **12 Dec 2026, 11:45 Yerevan**.
+> Last check-in **12 Dec 2026, 11:32 Yerevan**.
+> Next check-in due by **12 Dec 2026, 11:47 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,45 +18,45 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**0** active · **0** queued · **28** completed
+**3** active · **0** queued · **35** completed
 
-- **Channel Load Check**  
-  Native engineering · Blocked · 12 Dec 2026, 11:30 Yerevan
-- **Safe Harbor Browsing**  
-  Native engineering · Blocked · 12 Dec 2026, 11:30 Yerevan
-- **Native mobile production**  
-  Mobile interface · Blocked · 12 Dec 2026, 11:30 Yerevan
-- **Readable Ferry Load**  
-  Native engineering · Blocked · 12 Dec 2026, 11:30 Yerevan
-- **Native mobile production**  
-  Mobile interface · Blocked · 12 Dec 2026, 11:30 Yerevan
-- **Native mobile production**  
-  Game design · Blocked · 12 Dec 2026, 11:30 Yerevan
-- **Readable text after returning to the game**  
-  Playtest and QA · Blocked · 12 Dec 2026, 10:09 Yerevan
+- **Dogleg Reach**  
+  Mobile interface · Working · 12 Dec 2026, 11:31 Yerevan
 - **Touch controls and accessibility**  
-  Mobile interface · Blocked · 12 Dec 2026, 10:08 Yerevan
+  Production · Working · 12 Dec 2026, 11:31 Yerevan
+- **Touch controls and accessibility**  
+  Game research · Working · 12 Dec 2026, 11:28 Yerevan
+- **Native iPhone build**  
+  Mobile interface · In review · 12 Dec 2026, 10:08 Yerevan
+- **Optional rewards and game economy**  
+  Mobile studio · In review · 12 Dec 2026, 09:09 Yerevan
+- **Bus Jam iPhone interface research**  
+  Production · Blocked · 12 Dec 2026, 11:31 Yerevan
+- **First-player experience**  
+  Playtest and QA · Blocked · 12 Dec 2026, 11:31 Yerevan
+- **First-player experience**  
+  Production · Blocked · 12 Dec 2026, 11:31 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 11:30 Yerevan**.
+Latest recorded activity **12 Dec 2026, 11:31 Yerevan**.
 
+- **Harbor puzzles and level progression**  
+  Production · Done · 12 Dec 2026, 10:05 Yerevan
+- **Recovery and saved progress**  
+  Mobile interface · Done · 12 Dec 2026, 09:48 Yerevan
+- **Harbor puzzles and level progression**  
+  Gameplay engineering · Done · 12 Dec 2026, 09:47 Yerevan
+- **Harbor puzzles and level progression**  
+  Production · Done · 12 Dec 2026, 09:12 Yerevan
+- **Native mobile production**  
+  Game research · Done · 12 Dec 2026, 09:05 Yerevan
+- **Harbor puzzles and level progression**  
+  Production · Done · 12 Dec 2026, 08:59 Yerevan
+- **Optional rewards and game economy**  
+  Production · Done · 12 Dec 2026, 08:51 Yerevan
 - **Readable text after returning to the game**  
   Production · Done · 12 Dec 2026, 01:16 Yerevan
-- **Bus Jam iPhone interface walkthrough**  
-  Mobile UX · Done · 12 Dec 2026, 01:07 Yerevan
-- **Bus Jam iPhone interface research**  
-  Game research · Done · 12 Dec 2026, 01:02 Yerevan
-- **Native mobile production**  
-  Game design · Done · 12 Dec 2026, 00:57 Yerevan
-- **Native mobile production**  
-  Game design · Done · 11 Dec 2026, 22:19 Yerevan
-- **Replay and saved progress**  
-  Game research · Done · 11 Dec 2026, 20:22 Yerevan
-- **Safe Harbor Browsing**  
-  Mobile interface · Done · 11 Dec 2026, 20:22 Yerevan
-- **First-player UX examination**  
-  Mobile UX · Done · 11 Dec 2026, 20:20 Yerevan
 
 ## Playtesting
 

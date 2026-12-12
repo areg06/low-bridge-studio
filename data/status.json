@@ -1,131 +1,131 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T07:30:50Z",
-  "state": "idle",
-  "phase": "Native iPhone input is reserved; waiting for a release handoff",
+  "heartbeatAt": "2026-12-12T07:32:15Z",
+  "state": "running",
+  "phase": "Dogleg Reach · New features are on hold for release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T07:30:32Z",
+  "lastActivityAt": "2026-12-12T07:31:56Z",
   "current": [
     {
       "id": "",
-      "title": "Channel Load Check",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T07:30:32Z"
-    },
-    {
-      "id": "",
-      "title": "Safe Harbor Browsing",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T07:30:32Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
+      "title": "Dogleg Reach",
       "role": "Mobile interface",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T07:30:32Z"
-    },
-    {
-      "id": "",
-      "title": "Readable Ferry Load",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T07:30:32Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Mobile interface",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T07:30:31Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T07:30:30Z"
-    },
-    {
-      "id": "",
-      "title": "Readable text after returning to the game",
-      "role": "Playtest and QA",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T06:09:08Z"
+      "status": "working",
+      "updatedAt": "2026-12-12T07:31:56Z"
     },
     {
       "id": "",
       "title": "Touch controls and accessibility",
+      "role": "Production",
+      "status": "working",
+      "updatedAt": "2026-12-12T07:31:54Z"
+    },
+    {
+      "id": "",
+      "title": "Touch controls and accessibility",
+      "role": "Game research",
+      "status": "working",
+      "updatedAt": "2026-12-12T07:28:30Z"
+    },
+    {
+      "id": "",
+      "title": "Native iPhone build",
       "role": "Mobile interface",
+      "status": "in_review",
+      "updatedAt": "2026-12-12T06:08:58Z"
+    },
+    {
+      "id": "",
+      "title": "Optional rewards and game economy",
+      "role": "Mobile studio",
+      "status": "in_review",
+      "updatedAt": "2026-12-12T05:09:21Z"
+    },
+    {
+      "id": "",
+      "title": "Bus Jam iPhone interface research",
+      "role": "Production",
       "status": "blocked",
-      "updatedAt": "2026-12-12T06:08:38Z"
+      "updatedAt": "2026-12-12T07:31:54Z"
+    },
+    {
+      "id": "",
+      "title": "First-player experience",
+      "role": "Playtest and QA",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T07:31:27Z"
+    },
+    {
+      "id": "",
+      "title": "First-player experience",
+      "role": "Production",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T07:31:03Z"
     }
   ],
   "completed": [
+    {
+      "id": "",
+      "title": "Harbor puzzles and level progression",
+      "role": "Production",
+      "status": "done",
+      "updatedAt": "2026-12-12T06:05:44Z"
+    },
+    {
+      "id": "",
+      "title": "Recovery and saved progress",
+      "role": "Mobile interface",
+      "status": "done",
+      "updatedAt": "2026-12-12T05:48:02Z"
+    },
+    {
+      "id": "",
+      "title": "Harbor puzzles and level progression",
+      "role": "Gameplay engineering",
+      "status": "done",
+      "updatedAt": "2026-12-12T05:47:56Z"
+    },
+    {
+      "id": "",
+      "title": "Harbor puzzles and level progression",
+      "role": "Production",
+      "status": "done",
+      "updatedAt": "2026-12-12T05:12:17Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Game research",
+      "status": "done",
+      "updatedAt": "2026-12-12T05:05:05Z"
+    },
+    {
+      "id": "",
+      "title": "Harbor puzzles and level progression",
+      "role": "Production",
+      "status": "done",
+      "updatedAt": "2026-12-12T04:59:42Z"
+    },
+    {
+      "id": "",
+      "title": "Optional rewards and game economy",
+      "role": "Production",
+      "status": "done",
+      "updatedAt": "2026-12-12T04:51:18Z"
+    },
     {
       "id": "",
       "title": "Readable text after returning to the game",
       "role": "Production",
       "status": "done",
       "updatedAt": "2026-12-11T21:16:14Z"
-    },
-    {
-      "id": "",
-      "title": "Bus Jam iPhone interface walkthrough",
-      "role": "Mobile UX",
-      "status": "done",
-      "updatedAt": "2026-12-11T21:07:55Z"
-    },
-    {
-      "id": "",
-      "title": "Bus Jam iPhone interface research",
-      "role": "Game research",
-      "status": "done",
-      "updatedAt": "2026-12-11T21:02:04Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Game design",
-      "status": "done",
-      "updatedAt": "2026-12-11T20:57:39Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Game design",
-      "status": "done",
-      "updatedAt": "2026-12-11T18:19:46Z"
-    },
-    {
-      "id": "",
-      "title": "Replay and saved progress",
-      "role": "Game research",
-      "status": "done",
-      "updatedAt": "2026-12-11T16:22:55Z"
-    },
-    {
-      "id": "",
-      "title": "Safe Harbor Browsing",
-      "role": "Mobile interface",
-      "status": "done",
-      "updatedAt": "2026-12-11T16:22:01Z"
-    },
-    {
-      "id": "",
-      "title": "First-player UX examination",
-      "role": "Mobile UX",
-      "status": "done",
-      "updatedAt": "2026-12-11T16:20:55Z"
     }
   ],
   "counts": {
-    "active": 0,
+    "active": 3,
     "queued": 0,
-    "blocked": 14,
-    "completed": 28
+    "blocked": 24,
+    "completed": 35
   },
   "staleAfterSeconds": 900
 }
