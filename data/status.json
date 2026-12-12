@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T07:32:15Z",
+  "heartbeatAt": "2026-12-12T07:33:47Z",
   "state": "running",
-  "phase": "Dogleg Reach · New features are on hold for release QA",
+  "phase": "First-player experience · New features are on hold for release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T07:31:56Z",
+  "lastActivityAt": "2026-12-12T07:33:04Z",
   "current": [
+    {
+      "id": "",
+      "title": "First-player experience",
+      "role": "Production",
+      "status": "working",
+      "updatedAt": "2026-12-12T07:33:04Z"
+    },
     {
       "id": "",
       "title": "Dogleg Reach",
       "role": "Mobile interface",
       "status": "working",
       "updatedAt": "2026-12-12T07:31:56Z"
-    },
-    {
-      "id": "",
-      "title": "Touch controls and accessibility",
-      "role": "Production",
-      "status": "working",
-      "updatedAt": "2026-12-12T07:31:54Z"
     },
     {
       "id": "",
@@ -43,6 +43,13 @@
     },
     {
       "id": "",
+      "title": "Touch controls and accessibility",
+      "role": "Production",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T07:33:03Z"
+    },
+    {
+      "id": "",
       "title": "Bus Jam iPhone interface research",
       "role": "Production",
       "status": "blocked",
@@ -54,13 +61,6 @@
       "role": "Playtest and QA",
       "status": "blocked",
       "updatedAt": "2026-12-12T07:31:27Z"
-    },
-    {
-      "id": "",
-      "title": "First-player experience",
-      "role": "Production",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T07:31:03Z"
     }
   ],
   "completed": [
