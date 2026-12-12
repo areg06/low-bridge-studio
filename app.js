@@ -1,5 +1,7 @@
 "use strict";
 const rawStatus = "https://raw.githubusercontent.com/areg06/low-bridge-studio/main/data/status.json";
+const repositoryStatus = "https://api.github.com/repos/areg06/low-bridge-studio/contents/data/status.json";
+let lastRepositoryRead = 0;
 const fallbackStatus = new URL("data/status.json", document.baseURI);
 const publicReport = new URL("reports/first-player-journey.html", document.baseURI);
 const $ = id => document.getElementById(id);
@@ -121,10 +123,10 @@ function render(data, tasksChanged) {
   renderTasks("completed", data.completed);
 }
 
-async function getSnapshot(url) {
+async function getSnapshot(url, headers = {}) {
   const requestUrl = new URL(url);
   requestUrl.searchParams.set("v", String(Math.floor(Date.now()/45000)));
-  const result = await fetch(requestUrl, {cache:"no-store",signal:AbortSignal.timeout(10000),credentials:"omit"});
+  const result = await fetch(requestUrl, {headers,cache:"no-store",signal:AbortSignal.timeout(10000),credentials:"omit"});
   if (!result.ok) throw new Error("Status unavailable");
   const data = await result.json();
   if (data?.schemaVersion !== 1 || !["running","idle","unknown","stopped"].includes(data.state)) throw new Error("Unrecognized status");
@@ -151,6 +153,14 @@ async function refresh() {
   try {
     let data;
     try { data = await getSnapshot(rawStatus); } catch { data = await getSnapshot(fallbackStatus); }
+    // GitHub's raw-file CDN can lag an accepted heartbeat. Limit direct repository reads per client.
+    if ((!Array.isArray(data.upNext) || Date.now()-timestamp(data.heartbeatAt)>150000) && Date.now()-lastRepositoryRead>180000) {
+      lastRepositoryRead = Date.now();
+      try {
+        const direct = await getSnapshot(repositoryStatus, {Accept:"application/vnd.github.raw+json"});
+        if (timestamp(direct.heartbeatAt) >= timestamp(data.heartbeatAt)) data = direct;
+      } catch { /* Keep the readable raw or Pages snapshot if the API rate limit is reached. */ }
+    }
     const incomingTime = timestamp(data.heartbeatAt);
     const currentTime = snapshot ? timestamp(snapshot.heartbeatAt) : null;
     if (!snapshot || currentTime === null || (incomingTime !== null && incomingTime >= currentTime)) {
