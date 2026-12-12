@@ -1,11 +1,18 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T15:05:37Z",
+  "heartbeatAt": "2026-12-12T15:06:51Z",
   "state": "running",
-  "phase": "Touch controls and accessibility · Automatic installs await release QA",
+  "phase": "Show the shared Island lesson · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T15:05:30Z",
+  "lastActivityAt": "2026-12-12T15:06:33Z",
   "current": [
+    {
+      "id": "",
+      "title": "Show the shared Island lesson",
+      "role": "Gameplay engineering",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:06:33Z"
+    },
     {
       "id": "",
       "title": "Touch controls and accessibility",
@@ -19,6 +26,13 @@
       "role": "Game design",
       "status": "working",
       "updatedAt": "2026-12-12T15:05:25Z"
+    },
+    {
+      "id": "",
+      "title": "Undo the first pickup",
+      "role": "Mobile interface",
+      "status": "todo",
+      "updatedAt": "2026-12-12T15:06:33Z"
     },
     {
       "id": "",
@@ -47,21 +61,6 @@
       "role": "Native engineering",
       "status": "awaiting_worker",
       "updatedAt": "2026-12-12T15:05:26Z"
-    },
-    {
-      "id": "",
-      "title": "Undo the first pickup",
-      "role": "Mobile interface",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T15:05:26Z"
-    },
-    {
-      "id": "",
-      "title": "First-player experience",
-      "role": "Native engineering",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T15:05:26Z",
-      "githubIssue": 4
     }
   ],
   "upNext": [
@@ -110,17 +109,17 @@
     {
       "id": "",
       "title": "Undo the first pickup",
-      "role": "Native engineering",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T15:05:26Z",
-      "summary": "Engineering integrates the approved player change."
+      "role": "Mobile interface",
+      "status": "todo",
+      "updatedAt": "2026-12-12T15:06:33Z",
+      "summary": "Mobile interface engineering implements the on-screen change."
     },
     {
       "id": "",
       "title": "Show the shared Island lesson",
       "role": "Gameplay engineering",
-      "status": "handoff_complete",
-      "updatedAt": "2026-12-12T14:59:11Z",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:06:33Z",
       "summary": "Gameplay engineering implements the change to play."
     },
     {
@@ -133,13 +132,6 @@
     }
   ],
   "completed": [
-    {
-      "id": "",
-      "title": "Show the shared Island lesson",
-      "role": "Gameplay engineering",
-      "status": "done",
-      "updatedAt": "2026-12-12T14:59:11Z"
-    },
     {
       "id": "",
       "title": "Recover the red ferry",
@@ -190,6 +182,14 @@
       "role": "Mobile interface",
       "status": "done",
       "updatedAt": "2026-12-12T09:21:13Z"
+    },
+    {
+      "id": "",
+      "title": "First-player experience",
+      "role": "Production",
+      "status": "done",
+      "updatedAt": "2026-12-12T09:13:26Z",
+      "githubIssue": 4
     }
   ],
   "runtime": {
@@ -200,13 +200,33 @@
     "installedAt": "2026-12-12T14:58:17Z"
   },
   "counts": {
-    "active": 2,
-    "queued": 2,
+    "active": 3,
+    "queued": 3,
     "blocked": 24,
-    "completed": 53
+    "completed": 52
   },
   "staleAfterSeconds": 900,
   "board": [
+    {
+      "title": "Show the shared Island lesson",
+      "role": "Gameplay engineering",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:06:33Z",
+      "owner": "Mobile Gameplay & Levels Developer",
+      "key": "304f2dbf2583156b",
+      "stage": "Gameplay",
+      "summary": "Gameplay engineering implements the change to play."
+    },
+    {
+      "title": "Undo the first pickup",
+      "role": "Mobile interface",
+      "status": "todo",
+      "updatedAt": "2026-12-12T15:06:33Z",
+      "owner": "Mobile UI & Accessibility Developer",
+      "key": "47f53540f5b88c8d",
+      "stage": "Interface",
+      "summary": "Mobile interface engineering implements the on-screen change."
+    },
     {
       "title": "Harbor puzzles and level progression",
       "role": "Game design",
@@ -249,16 +269,6 @@
       "key": "78c47376d0465cae",
       "stage": "Build",
       "summary": "Engineering integrates the approved player change."
-    },
-    {
-      "title": "Undo the first pickup",
-      "role": "Mobile interface",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T15:05:26Z",
-      "owner": "Mobile UI & Accessibility Developer",
-      "key": "47f53540f5b88c8d",
-      "stage": "Interface",
-      "summary": "Mobile interface engineering implements the on-screen change."
     },
     {
       "title": "First-player experience",
@@ -333,16 +343,6 @@
       "owner": "Unity Developer",
       "key": "b54098f7063d3cfe",
       "stage": "Build"
-    },
-    {
-      "title": "Show the shared Island lesson",
-      "role": "Gameplay engineering",
-      "status": "done",
-      "updatedAt": "2026-12-12T14:59:11Z",
-      "owner": "Mobile Gameplay & Levels Developer",
-      "key": "304f2dbf2583156b",
-      "stage": "Gameplay",
-      "summary": "Gameplay engineering implements the change to play."
     },
     {
       "title": "Recover the red ferry",
