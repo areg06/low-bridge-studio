@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T10:32:47Z",
+  "heartbeatAt": "2026-12-12T10:34:29Z",
   "state": "running",
   "phase": "Undo the first pickup · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T10:32:02Z",
+  "lastActivityAt": "2026-12-12T10:34:19Z",
   "current": [
     {
       "id": "",
@@ -134,7 +134,7 @@
       "title": "Native iPhone build",
       "role": "Mobile interface",
       "status": "done",
-      "updatedAt": "2026-12-12T10:31:51Z",
+      "updatedAt": "2026-12-12T10:34:19Z",
       "githubIssue": 4
     },
     {
