@@ -1,12 +1,12 @@
 # Low Bridge studio
 
-> [!TIP]
-> **Studio is running**
+> [!NOTE]
+> **Studio is idle**
 >
-> Native iPhone build · Automatic installs await release QA
+> Waiting for release repair or independent iPhone QA
 >
-> Last check-in **12 Dec 2026, 20:20 Yerevan**.
-> Next check-in due by **12 Dec 2026, 20:35 Yerevan**.
+> Last check-in **12 Dec 2026, 20:22 Yerevan**.
+> Next check-in due by **12 Dec 2026, 20:37 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,10 +18,8 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**1** active · **1** queued · **65** completed
+**0** active · **1** queued · **66** completed
 
-- **Native iPhone build**  
-  Native engineering · Working · 12 Dec 2026, 20:19 Yerevan
 - **Boarding and passenger feedback**  
   Native engineering · Todo · 12 Dec 2026, 20:20 Yerevan
 - **[First-player experience](https://github.com/areg06/low-bridge-studio/issues/4)**  
@@ -36,11 +34,15 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
   Native engineering · Blocked · 12 Dec 2026, 20:20 Yerevan
 - **Channel Load Check**  
   Native engineering · Blocked · 12 Dec 2026, 20:20 Yerevan
+- **Native mobile production**  
+  Mobile interface · Blocked · 12 Dec 2026, 20:20 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 20:20 Yerevan**.
+Latest recorded activity **12 Dec 2026, 20:22 Yerevan**.
 
+- **Native iPhone build**  
+  Native engineering · Done · 12 Dec 2026, 20:22 Yerevan
 - **Boarding and passenger feedback**  
   Mobile interface · Done · 12 Dec 2026, 20:18 Yerevan
 - **Native mobile production**  
@@ -55,8 +57,6 @@ Latest recorded activity **12 Dec 2026, 20:20 Yerevan**.
   Mobile studio · Done · 12 Dec 2026, 19:46 Yerevan
 - **Touch controls and accessibility**  
   Production · Done · 12 Dec 2026, 19:45 Yerevan
-- **Recovery and saved progress**  
-  Mobile studio · Done · 12 Dec 2026, 19:43 Yerevan
 
 ## Playtesting
 

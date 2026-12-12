@@ -1,18 +1,11 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T16:20:57Z",
-  "state": "running",
-  "phase": "Native iPhone build · Automatic installs await release QA",
+  "heartbeatAt": "2026-12-12T16:22:40Z",
+  "state": "idle",
+  "phase": "Waiting for release repair or independent iPhone QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T16:20:20Z",
+  "lastActivityAt": "2026-12-12T16:22:13Z",
   "current": [
-    {
-      "id": "",
-      "title": "Native iPhone build",
-      "role": "Native engineering",
-      "status": "working",
-      "updatedAt": "2026-12-12T16:19:40Z"
-    },
     {
       "id": "",
       "title": "Boarding and passenger feedback",
@@ -64,6 +57,13 @@
       "role": "Native engineering",
       "status": "blocked",
       "updatedAt": "2026-12-12T16:20:20Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T16:20:19Z"
     }
   ],
   "upNext": [
@@ -136,6 +136,13 @@
   "completed": [
     {
       "id": "",
+      "title": "Native iPhone build",
+      "role": "Native engineering",
+      "status": "done",
+      "updatedAt": "2026-12-12T16:22:13Z"
+    },
+    {
+      "id": "",
       "title": "Boarding and passenger feedback",
       "role": "Mobile interface",
       "status": "done",
@@ -182,13 +189,6 @@
       "role": "Production",
       "status": "done",
       "updatedAt": "2026-12-12T15:45:09Z"
-    },
-    {
-      "id": "",
-      "title": "Recovery and saved progress",
-      "role": "Mobile studio",
-      "status": "done",
-      "updatedAt": "2026-12-12T15:43:14Z"
     }
   ],
   "runtime": {
@@ -199,13 +199,22 @@
     "installedAt": "2026-12-12T15:23:19Z"
   },
   "counts": {
-    "active": 1,
+    "active": 0,
     "queued": 1,
     "blocked": 29,
-    "completed": 65
+    "completed": 66
   },
   "staleAfterSeconds": 900,
   "board": [
+    {
+      "title": "Native iPhone build",
+      "role": "Native engineering",
+      "status": "done",
+      "updatedAt": "2026-12-12T16:22:13Z",
+      "owner": "Unity Developer",
+      "key": "632ad6319f0f7b7e",
+      "stage": "Build"
+    },
     {
       "title": "Readable Ferry Load",
       "role": "Native engineering",
@@ -268,15 +277,6 @@
       "updatedAt": "2026-12-12T16:20:03Z",
       "owner": "Unity Developer",
       "key": "fccefc7457c13546",
-      "stage": "Build"
-    },
-    {
-      "title": "Native iPhone build",
-      "role": "Native engineering",
-      "status": "working",
-      "updatedAt": "2026-12-12T16:19:40Z",
-      "owner": "Unity Developer",
-      "key": "632ad6319f0f7b7e",
       "stage": "Build"
     },
     {
