@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> Building the native iPhone app · Automatic installs await release QA
+> Touch controls and accessibility · Automatic installs await release QA
 >
-> Last check-in **12 Dec 2026, 19:04 Yerevan**.
-> Next check-in due by **12 Dec 2026, 19:19 Yerevan**.
+> Last check-in **12 Dec 2026, 19:05 Yerevan**.
+> Next check-in due by **12 Dec 2026, 19:20 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,28 +18,28 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**2** active · **1** queued · **53** completed
+**2** active · **2** queued · **53** completed
 
-- **Native mobile production**  
-  Game design · Working · 12 Dec 2026, 19:04 Yerevan
-- **Native mobile production**  
-  Production · Working · 12 Dec 2026, 19:03 Yerevan
-- **Undo the first pickup**  
-  Native engineering · Todo · 12 Dec 2026, 19:04 Yerevan
-- **[First-player experience](https://github.com/areg06/low-bridge-studio/issues/4)**  
-  Native engineering · Awaiting worker · 12 Dec 2026, 19:04 Yerevan
-- **Undo the first pickup**  
-  Mobile interface · Awaiting worker · 12 Dec 2026, 19:04 Yerevan
+- **Touch controls and accessibility**  
+  Production · Working · 12 Dec 2026, 19:05 Yerevan
 - **Ferry boarding and selection motion**  
-  Game design · Awaiting worker · 12 Dec 2026, 19:04 Yerevan
-- **[Optional rewards and game economy](https://github.com/areg06/low-bridge-studio/issues/4)**  
-  Mobile studio · In review · 12 Dec 2026, 13:28 Yerevan
-- **[Tap the pickup or finish marker](https://github.com/areg06/low-bridge-studio/issues/5)**  
-  Game design · In review · 12 Dec 2026, 12:20 Yerevan
+  Game design · Working · 12 Dec 2026, 19:05 Yerevan
+- **Harbor puzzles and level progression**  
+  Game design · Todo · 12 Dec 2026, 19:05 Yerevan
+- **Native mobile production**  
+  Production · Todo · 12 Dec 2026, 19:05 Yerevan
+- **Native mobile production**  
+  Game design · Awaiting worker · 12 Dec 2026, 19:05 Yerevan
+- **Undo the first pickup**  
+  Native engineering · Awaiting worker · 12 Dec 2026, 19:05 Yerevan
+- **Undo the first pickup**  
+  Mobile interface · Awaiting worker · 12 Dec 2026, 19:05 Yerevan
+- **[First-player experience](https://github.com/areg06/low-bridge-studio/issues/4)**  
+  Native engineering · Awaiting worker · 12 Dec 2026, 19:05 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 19:04 Yerevan**.
+Latest recorded activity **12 Dec 2026, 19:05 Yerevan**.
 
 - **Show the shared Island lesson**  
   Gameplay engineering · Done · 12 Dec 2026, 18:59 Yerevan
