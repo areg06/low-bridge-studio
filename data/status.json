@@ -1,17 +1,24 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T07:41:39Z",
+  "heartbeatAt": "2026-12-12T07:42:50Z",
   "state": "running",
-  "phase": "Native mobile production · New features are on hold for release QA",
+  "phase": "First-player experience · New features are on hold for release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T07:41:35Z",
+  "lastActivityAt": "2026-12-12T07:42:47Z",
   "current": [
     {
       "id": "",
-      "title": "Native mobile production",
+      "title": "First-player experience",
       "role": "Production",
       "status": "working",
-      "updatedAt": "2026-12-12T07:41:13Z"
+      "updatedAt": "2026-12-12T07:42:20Z"
+    },
+    {
+      "id": "",
+      "title": "Dogleg Reach",
+      "role": "Mobile interface",
+      "status": "working",
+      "updatedAt": "2026-12-12T07:41:50Z"
     },
     {
       "id": "",
@@ -32,35 +39,28 @@
       "title": "First-player experience",
       "role": "Production",
       "status": "blocked",
-      "updatedAt": "2026-12-12T07:41:17Z"
-    },
-    {
-      "id": "",
-      "title": "Touch controls and accessibility",
-      "role": "Production",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T07:41:07Z"
-    },
-    {
-      "id": "",
-      "title": "Readable Ferry Load",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T07:34:34Z"
+      "updatedAt": "2026-12-12T07:42:47Z"
     },
     {
       "id": "",
       "title": "Native mobile production",
       "role": "Mobile interface",
       "status": "blocked",
-      "updatedAt": "2026-12-12T07:34:34Z"
+      "updatedAt": "2026-12-12T07:42:35Z"
     },
     {
       "id": "",
-      "title": "Safe Harbor Browsing",
+      "title": "Readable Ferry Load",
       "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-12T07:34:33Z"
+      "updatedAt": "2026-12-12T07:42:34Z"
+    },
+    {
+      "id": "",
+      "title": "Channel Load Check",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T07:42:34Z"
     }
   ],
   "completed": [
@@ -70,13 +70,6 @@
       "role": "Production",
       "status": "done",
       "updatedAt": "2026-12-12T07:41:35Z"
-    },
-    {
-      "id": "",
-      "title": "Dogleg Reach",
-      "role": "Mobile interface",
-      "status": "done",
-      "updatedAt": "2026-12-12T07:41:29Z"
     },
     {
       "id": "",
@@ -119,13 +112,20 @@
       "role": "Production",
       "status": "done",
       "updatedAt": "2026-12-12T04:59:42Z"
+    },
+    {
+      "id": "",
+      "title": "Optional rewards and game economy",
+      "role": "Production",
+      "status": "done",
+      "updatedAt": "2026-12-12T04:51:18Z"
     }
   ],
   "counts": {
-    "active": 1,
+    "active": 2,
     "queued": 0,
     "blocked": 24,
-    "completed": 37
+    "completed": 36
   },
   "staleAfterSeconds": 900
 }
