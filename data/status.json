@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T15:14:34Z",
+  "heartbeatAt": "2026-12-12T15:16:31Z",
   "state": "running",
   "phase": "Building the native iPhone app · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T15:14:37Z",
+  "lastActivityAt": "2026-12-12T15:16:12Z",
   "current": [
     {
       "id": "",
@@ -25,7 +25,7 @@
       "title": "A clearer chapter map",
       "role": "Native engineering",
       "status": "todo",
-      "updatedAt": "2026-12-12T15:14:37Z"
+      "updatedAt": "2026-12-12T15:15:20Z"
     },
     {
       "id": "",
@@ -80,7 +80,7 @@
       "title": "A clearer chapter map",
       "role": "Native engineering",
       "status": "todo",
-      "updatedAt": "2026-12-12T15:14:37Z",
+      "updatedAt": "2026-12-12T15:15:20Z",
       "summary": "All 104 harbor titles and unlock messages fit the chart in source checks. The committed layout is awaiting its independent iPhone comparison."
     },
     {
@@ -208,10 +208,18 @@
   "staleAfterSeconds": 900,
   "board": [
     {
+      "title": "Harbor puzzles and level progression",
+      "role": "Mobile studio",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T15:16:12Z",
+      "owner": "Studio team",
+      "key": "23c3ca0ace0cb75c"
+    },
+    {
       "title": "A clearer chapter map",
       "role": "Native engineering",
       "status": "todo",
-      "updatedAt": "2026-12-12T15:14:37Z",
+      "updatedAt": "2026-12-12T15:15:20Z",
       "owner": "Unity Developer",
       "key": "da0abc5d717a50f8",
       "summary": "All 104 harbor titles and unlock messages fit the chart in source checks. The committed layout is awaiting its independent iPhone comparison."
@@ -258,14 +266,6 @@
       "key": "78c47376d0465cae",
       "stage": "Build",
       "summary": "Engineering integrates the approved player change."
-    },
-    {
-      "title": "Harbor puzzles and level progression",
-      "role": "Mobile studio",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T15:11:14Z",
-      "owner": "Studio team",
-      "key": "23c3ca0ace0cb75c"
     },
     {
       "title": "Ferry boarding and selection motion",
