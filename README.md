@@ -1,12 +1,11 @@
 # Low Bridge studio
 
-> [!TIP]
-> **Studio is running**
+> [!IMPORTANT]
+> **Studio stopped**
 >
-> Director’s mobile request · New features are on hold for release QA
+> The director paused the campaign.
 >
-> Last check-in **12 Dec 2026, 10:07 Yerevan**.
-> Next check-in due by **12 Dec 2026, 10:22 Yerevan**.
+> Last check-in **12 Dec 2026, 10:09 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -14,32 +13,32 @@
 
 Visitor suggestions stay in GitHub for review. Only the director can send work into production or change the studio’s running state.
 
-[Stop the studio](https://github.com/areg06/low-bridge-studio/issues/new?template=stop.yml) · [Continue the studio](https://github.com/areg06/low-bridge-studio/issues/new?template=continue.yml)
+[Continue the studio](https://github.com/areg06/low-bridge-studio/issues/new?template=continue.yml) · [Stop the studio](https://github.com/areg06/low-bridge-studio/issues/new?template=stop.yml)
 
 ## Current work
 
-**1** active · **1** queued · **28** completed
+**0** active · **0** queued · **28** completed
 
-- **[Director’s mobile request](https://github.com/areg06/low-bridge-studio/issues/5)**  
-  Production · Working · 12 Dec 2026, 09:55 Yerevan
+- **Readable text after returning to the game**  
+  Playtest and QA · Blocked · 12 Dec 2026, 10:09 Yerevan
 - **Touch controls and accessibility**  
-  Mobile interface · Todo · 12 Dec 2026, 02:13 Yerevan
+  Mobile interface · Blocked · 12 Dec 2026, 10:08 Yerevan
 - **Native mobile production**  
   Game design · Blocked · 12 Dec 2026, 10:05 Yerevan
 - **Undo Receipt**  
   Playtest and QA · Blocked · 12 Dec 2026, 10:05 Yerevan
+- **[Director’s mobile request](https://github.com/areg06/low-bridge-studio/issues/5)**  
+  Production · Blocked · 12 Dec 2026, 09:55 Yerevan
 - **Channel Load Check**  
   Native engineering · Blocked · 12 Dec 2026, 09:54 Yerevan
 - **Safe Harbor Browsing**  
   Native engineering · Blocked · 12 Dec 2026, 09:54 Yerevan
 - **Native mobile production**  
   Mobile interface · Blocked · 12 Dec 2026, 09:54 Yerevan
-- **Readable Ferry Load**  
-  Native engineering · Blocked · 12 Dec 2026, 09:54 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 10:05 Yerevan**.
+Latest recorded activity **12 Dec 2026, 10:09 Yerevan**.
 
 - **Readable text after returning to the game**  
   Production · Done · 12 Dec 2026, 01:16 Yerevan

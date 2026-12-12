@@ -1,25 +1,24 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T06:07:41Z",
-  "state": "running",
-  "phase": "Director’s mobile request · New features are on hold for release QA",
-  "stopReason": null,
-  "lastActivityAt": "2026-12-12T06:05:08Z",
+  "heartbeatAt": "2026-12-12T06:09:10Z",
+  "state": "stopped",
+  "phase": "Work admissions paused",
+  "stopReason": "The director paused the campaign.",
+  "lastActivityAt": "2026-12-12T06:09:08Z",
   "current": [
     {
       "id": "",
-      "title": "Director’s mobile request",
-      "role": "Production",
-      "status": "working",
-      "updatedAt": "2026-12-12T05:55:09Z",
-      "githubIssue": 5
+      "title": "Readable text after returning to the game",
+      "role": "Playtest and QA",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T06:09:08Z"
     },
     {
       "id": "",
       "title": "Touch controls and accessibility",
       "role": "Mobile interface",
-      "status": "todo",
-      "updatedAt": "2026-12-11T22:13:35Z"
+      "status": "blocked",
+      "updatedAt": "2026-12-12T06:08:38Z"
     },
     {
       "id": "",
@@ -34,6 +33,14 @@
       "role": "Playtest and QA",
       "status": "blocked",
       "updatedAt": "2026-12-12T06:05:07Z"
+    },
+    {
+      "id": "",
+      "title": "Director’s mobile request",
+      "role": "Production",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T05:55:09Z",
+      "githubIssue": 5
     },
     {
       "id": "",
@@ -55,13 +62,6 @@
       "role": "Mobile interface",
       "status": "blocked",
       "updatedAt": "2026-12-12T05:54:32Z"
-    },
-    {
-      "id": "",
-      "title": "Readable Ferry Load",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T05:54:30Z"
     }
   ],
   "completed": [
@@ -123,9 +123,9 @@
     }
   ],
   "counts": {
-    "active": 1,
-    "queued": 1,
-    "blocked": 12,
+    "active": 0,
+    "queued": 0,
+    "blocked": 14,
     "completed": 28
   },
   "staleAfterSeconds": 900
