@@ -5,8 +5,8 @@
 >
 > Native iPhone build · Automatic installs await release QA
 >
-> Last check-in **12 Dec 2026, 19:57 Yerevan**.
-> Next check-in due by **12 Dec 2026, 20:12 Yerevan**.
+> Last check-in **12 Dec 2026, 19:59 Yerevan**.
+> Next check-in due by **12 Dec 2026, 20:14 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,14 +18,12 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**3** active · **0** queued · **62** completed
+**2** active · **0** queued · **63** completed
 
 - **Native iPhone build**  
   Native engineering · Working · 12 Dec 2026, 19:56 Yerevan
 - **Native mobile production**  
   Mobile interface · Working · 12 Dec 2026, 19:50 Yerevan
-- **Native mobile production**  
-  Game research · Working · 12 Dec 2026, 19:50 Yerevan
 - **[First-player experience](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Native engineering · Awaiting worker · 12 Dec 2026, 19:05 Yerevan
 - **[Optional rewards and game economy](https://github.com/areg06/low-bridge-studio/issues/4)**  
@@ -36,11 +34,15 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
   Native engineering · Blocked · 12 Dec 2026, 19:50 Yerevan
 - **Safe Harbor Browsing**  
   Native engineering · Blocked · 12 Dec 2026, 19:50 Yerevan
+- **Channel Load Check**  
+  Native engineering · Blocked · 12 Dec 2026, 19:50 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 19:56 Yerevan**.
+Latest recorded activity **12 Dec 2026, 19:58 Yerevan**.
 
+- **Native mobile production**  
+  Game research · Done · 12 Dec 2026, 19:58 Yerevan
 - **A clearer chapter map**  
   Production · Done · 12 Dec 2026, 19:52 Yerevan
 - **Harbor puzzles and level progression**  
@@ -55,8 +57,6 @@ Latest recorded activity **12 Dec 2026, 19:56 Yerevan**.
   Native engineering · Done · 12 Dec 2026, 19:35 Yerevan
 - **Boarding and passenger feedback**  
   Mobile interface · Done · 12 Dec 2026, 19:30 Yerevan
-- **Channel Load Check**  
-  Gameplay engineering · Done · 12 Dec 2026, 19:30 Yerevan
 
 ## Playtesting
 

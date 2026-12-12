@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T15:57:30Z",
+  "heartbeatAt": "2026-12-12T15:59:17Z",
   "state": "running",
   "phase": "Native iPhone build · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T15:56:53Z",
+  "lastActivityAt": "2026-12-12T15:58:53Z",
   "current": [
     {
       "id": "",
@@ -19,13 +19,6 @@
       "role": "Mobile interface",
       "status": "working",
       "updatedAt": "2026-12-12T15:50:48Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Game research",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:50:19Z"
     },
     {
       "id": "",
@@ -61,6 +54,13 @@
     {
       "id": "",
       "title": "Safe Harbor Browsing",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T15:50:18Z"
+    },
+    {
+      "id": "",
+      "title": "Channel Load Check",
       "role": "Native engineering",
       "status": "blocked",
       "updatedAt": "2026-12-12T15:50:18Z"
@@ -136,6 +136,13 @@
   "completed": [
     {
       "id": "",
+      "title": "Native mobile production",
+      "role": "Game research",
+      "status": "done",
+      "updatedAt": "2026-12-12T15:58:53Z"
+    },
+    {
+      "id": "",
       "title": "A clearer chapter map",
       "role": "Production",
       "status": "done",
@@ -182,13 +189,6 @@
       "role": "Mobile interface",
       "status": "done",
       "updatedAt": "2026-12-12T15:30:25Z"
-    },
-    {
-      "id": "",
-      "title": "Channel Load Check",
-      "role": "Gameplay engineering",
-      "status": "done",
-      "updatedAt": "2026-12-12T15:30:25Z"
     }
   ],
   "runtime": {
@@ -199,13 +199,21 @@
     "installedAt": "2026-12-12T15:23:19Z"
   },
   "counts": {
-    "active": 3,
+    "active": 2,
     "queued": 0,
     "blocked": 28,
-    "completed": 62
+    "completed": 63
   },
   "staleAfterSeconds": 900,
   "board": [
+    {
+      "title": "Native mobile production",
+      "role": "Game research",
+      "status": "done",
+      "updatedAt": "2026-12-12T15:58:53Z",
+      "owner": "Mobile Games Researcher",
+      "key": "02d8874ad989a12c"
+    },
     {
       "title": "Native iPhone build",
       "role": "Native engineering",
@@ -232,14 +240,6 @@
       "owner": "Mobile UI & Accessibility Developer",
       "key": "a0f3d8f41399a636",
       "stage": "Interface"
-    },
-    {
-      "title": "Native mobile production",
-      "role": "Game research",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:50:19Z",
-      "owner": "Mobile Games Researcher",
-      "key": "02d8874ad989a12c"
     },
     {
       "title": "Readable Ferry Load",
