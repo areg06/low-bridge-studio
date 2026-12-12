@@ -1,12 +1,12 @@
 # Low Bridge studio
 
-> [!TIP]
-> **Studio is running**
+> [!NOTE]
+> **Studio state is unknown**
 >
-> Director’s mobile request · New features are on hold for release QA
+> Studio connection unavailable
 >
-> Last check-in **12 Dec 2026, 08:34 Yerevan**.
-> Next check-in due by **12 Dec 2026, 08:49 Yerevan**.
+> Last check-in **12 Dec 2026, 08:39 Yerevan**.
+> Next check-in due by **12 Dec 2026, 08:54 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,45 +18,13 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**1** active · **1** queued · **28** completed
+**0** active · **0** queued · **0** completed
 
-- **[Director’s mobile request](https://github.com/areg06/low-bridge-studio/issues/4)**  
-  Production · Working · 12 Dec 2026, 08:32 Yerevan
-- **Touch controls and accessibility**  
-  Mobile interface · Todo · 12 Dec 2026, 02:13 Yerevan
-- **Native mobile production**  
-  Game design · Blocked · 12 Dec 2026, 08:34 Yerevan
-- **Undo Receipt**  
-  Playtest and QA · Blocked · 12 Dec 2026, 08:12 Yerevan
-- **Channel Load Check**  
-  Playtest and QA · Blocked · 12 Dec 2026, 08:12 Yerevan
-- **Native mobile production**  
-  Mobile interface · Blocked · 12 Dec 2026, 07:29 Yerevan
-- **Native mobile production**  
-  Mobile interface · Blocked · 12 Dec 2026, 07:29 Yerevan
-- **Readable Ferry Load**  
-  Native engineering · Blocked · 12 Dec 2026, 06:47 Yerevan
+No current tasks in this update.
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 08:34 Yerevan**.
-
-- **Readable text after returning to the game**  
-  Production · Done · 12 Dec 2026, 01:16 Yerevan
-- **Bus Jam iPhone interface walkthrough**  
-  Mobile UX · Done · 12 Dec 2026, 01:07 Yerevan
-- **Bus Jam iPhone interface research**  
-  Game research · Done · 12 Dec 2026, 01:02 Yerevan
-- **Native mobile production**  
-  Game design · Done · 12 Dec 2026, 00:57 Yerevan
-- **Native mobile production**  
-  Game design · Done · 11 Dec 2026, 22:19 Yerevan
-- **Replay and saved progress**  
-  Game research · Done · 11 Dec 2026, 20:22 Yerevan
-- **Safe Harbor Browsing**  
-  Mobile interface · Done · 11 Dec 2026, 20:22 Yerevan
-- **First-player UX examination**  
-  Mobile UX · Done · 11 Dec 2026, 20:20 Yerevan
+No completed tasks in this update.
 
 ## Playtesting
 
