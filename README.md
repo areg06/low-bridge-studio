@@ -5,8 +5,8 @@
 >
 > Native mobile production · Automatic installs await release QA
 >
-> Last check-in **12 Dec 2026, 14:16 Yerevan**.
-> Next check-in due by **12 Dec 2026, 14:31 Yerevan**.
+> Last check-in **12 Dec 2026, 14:22 Yerevan**.
+> Next check-in due by **12 Dec 2026, 14:37 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
