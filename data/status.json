@@ -1,11 +1,18 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T04:56:17Z",
+  "heartbeatAt": "2026-12-12T04:57:32Z",
   "state": "idle",
   "phase": "Native iPhone input is reserved; waiting for a release handoff",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T04:55:38Z",
+  "lastActivityAt": "2026-12-12T04:57:31Z",
   "current": [
+    {
+      "id": "",
+      "title": "Readable text after returning to the game",
+      "role": "Playtest and QA",
+      "status": "todo",
+      "updatedAt": "2026-12-12T04:57:31Z"
+    },
     {
       "id": "",
       "title": "Touch controls and accessibility",
@@ -55,13 +62,6 @@
       "role": "Mobile interface",
       "status": "blocked",
       "updatedAt": "2026-12-12T03:29:42Z"
-    },
-    {
-      "id": "",
-      "title": "Readable Ferry Load",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T02:47:16Z"
     }
   ],
   "completed": [
@@ -124,8 +124,8 @@
   ],
   "counts": {
     "active": 0,
-    "queued": 1,
-    "blocked": 12,
+    "queued": 2,
+    "blocked": 11,
     "completed": 28
   },
   "staleAfterSeconds": 900
