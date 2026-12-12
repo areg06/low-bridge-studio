@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T09:26:32Z",
+  "heartbeatAt": "2026-12-12T09:27:42Z",
   "state": "running",
   "phase": "Show one crossing left · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T09:26:25Z",
+  "lastActivityAt": "2026-12-12T09:27:28Z",
   "current": [
     {
       "id": "",
@@ -30,14 +30,6 @@
     },
     {
       "id": "",
-      "title": "Recovery and saved progress",
-      "role": "Production",
-      "status": "in_review",
-      "updatedAt": "2026-12-12T09:24:24Z",
-      "githubIssue": 4
-    },
-    {
-      "id": "",
       "title": "Native iPhone build",
       "role": "Mobile interface",
       "status": "awaiting_worker",
@@ -58,6 +50,14 @@
       "role": "Mobile studio",
       "status": "in_review",
       "updatedAt": "2026-12-12T05:09:21Z",
+      "githubIssue": 4
+    },
+    {
+      "id": "",
+      "title": "First-player experience",
+      "role": "Playtest and QA",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T09:27:28Z",
       "githubIssue": 4
     },
     {
@@ -132,6 +132,14 @@
   "completed": [
     {
       "id": "",
+      "title": "Recovery and saved progress",
+      "role": "Production",
+      "status": "done",
+      "updatedAt": "2026-12-12T09:27:04Z",
+      "githubIssue": 4
+    },
+    {
+      "id": "",
       "title": "Choose the next harbor improvement",
       "role": "Game design",
       "status": "done",
@@ -182,14 +190,6 @@
       "role": "Mobile interface",
       "status": "done",
       "updatedAt": "2026-12-12T08:19:29Z"
-    },
-    {
-      "id": "",
-      "title": "A replay target on the win screen",
-      "role": "Game design",
-      "status": "done",
-      "updatedAt": "2026-12-12T08:12:43Z",
-      "githubIssue": 5
     }
   ],
   "runtime": {
@@ -204,7 +204,7 @@
     "active": 3,
     "queued": 0,
     "blocked": 22,
-    "completed": 47
+    "completed": 48
   },
   "staleAfterSeconds": 900
 }
