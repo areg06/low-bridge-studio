@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T08:04:31Z",
+  "heartbeatAt": "2026-12-12T08:06:33Z",
   "state": "running",
   "phase": "Building the native iPhone app · Director installations await QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T08:00:46Z",
+  "lastActivityAt": "2026-12-12T08:06:31Z",
   "current": [
     {
       "id": "",
@@ -13,13 +13,6 @@
       "status": "working",
       "updatedAt": "2026-12-12T08:00:46Z",
       "githubIssue": 5
-    },
-    {
-      "id": "",
-      "title": "Choose the next harbor improvement",
-      "role": "Game design",
-      "status": "working",
-      "updatedAt": "2026-12-12T07:58:12Z"
     },
     {
       "id": "",
@@ -67,6 +60,14 @@
       "status": "in_review",
       "updatedAt": "2026-12-12T07:54:58Z",
       "githubIssue": 5
+    },
+    {
+      "id": "",
+      "title": "Native iPhone build",
+      "role": "Mobile interface",
+      "status": "in_review",
+      "updatedAt": "2026-12-12T06:08:58Z",
+      "githubIssue": 4
     }
   ],
   "upNext": [
@@ -101,8 +102,8 @@
       "id": "",
       "title": "Choose the next harbor improvement",
       "role": "Game design",
-      "status": "working",
-      "updatedAt": "2026-12-12T07:58:12Z",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T07:57:31Z",
       "summary": "Game design reviews player friction and prepares one proposal for the next implementation handoff."
     },
     {
@@ -115,6 +116,13 @@
     }
   ],
   "completed": [
+    {
+      "id": "",
+      "title": "Choose the next harbor improvement",
+      "role": "Game design",
+      "status": "done",
+      "updatedAt": "2026-12-12T08:06:31Z"
+    },
     {
       "id": "",
       "title": "Show one crossing left",
@@ -169,14 +177,6 @@
       "status": "done",
       "updatedAt": "2026-12-12T05:12:17Z",
       "githubIssue": 4
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Game research",
-      "status": "done",
-      "updatedAt": "2026-12-12T05:05:05Z",
-      "githubIssue": 4
     }
   ],
   "runtime": {
@@ -186,10 +186,10 @@
     "installation": "awaiting_qa"
   },
   "counts": {
-    "active": 3,
+    "active": 2,
     "queued": 3,
     "blocked": 23,
-    "completed": 38
+    "completed": 39
   },
   "staleAfterSeconds": 900
 }

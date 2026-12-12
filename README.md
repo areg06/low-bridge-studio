@@ -5,8 +5,8 @@
 >
 > Building the native iPhone app · Director installations await QA
 >
-> Last check-in **12 Dec 2026, 12:04 Yerevan**.
-> Next check-in due by **12 Dec 2026, 12:19 Yerevan**.
+> Last check-in **12 Dec 2026, 12:06 Yerevan**.
+> Next check-in due by **12 Dec 2026, 12:21 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,12 +18,10 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**3** active · **3** queued · **38** completed
+**2** active · **3** queued · **39** completed
 
 - **[A replay target on the win screen](https://github.com/areg06/low-bridge-studio/issues/5)**  
   Mobile interface · Working · 12 Dec 2026, 12:00 Yerevan
-- **Choose the next harbor improvement**  
-  Game design · Working · 12 Dec 2026, 11:58 Yerevan
 - **[Native mobile production](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Production · Working · 12 Dec 2026, 11:56 Yerevan
 - **[Recovery and saved progress](https://github.com/areg06/low-bridge-studio/issues/4)**  
@@ -36,11 +34,15 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
   Native engineering · Awaiting worker · 12 Dec 2026, 11:59 Yerevan
 - **[Which ferry sails next](https://github.com/areg06/low-bridge-studio/issues/5)**  
   Production · In review · 12 Dec 2026, 11:54 Yerevan
+- **[Native iPhone build](https://github.com/areg06/low-bridge-studio/issues/4)**  
+  Mobile interface · In review · 12 Dec 2026, 10:08 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 12:00 Yerevan**.
+Latest recorded activity **12 Dec 2026, 12:06 Yerevan**.
 
+- **Choose the next harbor improvement**  
+  Game design · Done · 12 Dec 2026, 12:06 Yerevan
 - **Show one crossing left**  
   Game design · Done · 12 Dec 2026, 11:58 Yerevan
 - **[Tap the pickup or finish marker](https://github.com/areg06/low-bridge-studio/issues/5)**  
@@ -55,8 +57,6 @@ Latest recorded activity **12 Dec 2026, 12:00 Yerevan**.
   Gameplay engineering · Done · 12 Dec 2026, 09:47 Yerevan
 - **[Harbor puzzles and level progression](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Production · Done · 12 Dec 2026, 09:12 Yerevan
-- **[Native mobile production](https://github.com/areg06/low-bridge-studio/issues/4)**  
-  Game research · Done · 12 Dec 2026, 09:05 Yerevan
 
 ## Playtesting
 
