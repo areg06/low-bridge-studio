@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> Recovery and saved progress · Automatic installs await release QA
+> Undo the first pickup · Automatic installs await release QA
 >
-> Last check-in **12 Dec 2026, 13:21 Yerevan**.
-> Next check-in due by **12 Dec 2026, 13:36 Yerevan**.
+> Last check-in **12 Dec 2026, 13:22 Yerevan**.
+> Next check-in due by **12 Dec 2026, 13:37 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,8 +18,12 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**1** active · **1** queued · **46** completed
+**3** active · **1** queued · **46** completed
 
+- **Undo the first pickup**  
+  Mobile interface · Working · 12 Dec 2026, 13:21 Yerevan
+- **Choose the next harbor improvement**  
+  Game design · Working · 12 Dec 2026, 13:21 Yerevan
 - **[Recovery and saved progress](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Native engineering · Working · 12 Dec 2026, 13:11 Yerevan
 - **Show one crossing left**  
@@ -31,10 +35,6 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 - **[Optional rewards and game economy](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Mobile studio · In review · 12 Dec 2026, 09:09 Yerevan
 - **Channel Load Check**  
-  Native engineering · Blocked · 12 Dec 2026, 13:11 Yerevan
-- **Readable Ferry Load**  
-  Native engineering · Blocked · 12 Dec 2026, 13:11 Yerevan
-- **Safe Harbor Browsing**  
   Native engineering · Blocked · 12 Dec 2026, 13:11 Yerevan
 
 ## Recently completed

@@ -1,11 +1,25 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T09:21:18Z",
+  "heartbeatAt": "2026-12-12T09:22:28Z",
   "state": "running",
-  "phase": "Recovery and saved progress · Automatic installs await release QA",
+  "phase": "Undo the first pickup · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T09:21:13Z",
+  "lastActivityAt": "2026-12-12T09:21:24Z",
   "current": [
+    {
+      "id": "",
+      "title": "Undo the first pickup",
+      "role": "Mobile interface",
+      "status": "working",
+      "updatedAt": "2026-12-12T09:21:24Z"
+    },
+    {
+      "id": "",
+      "title": "Choose the next harbor improvement",
+      "role": "Game design",
+      "status": "working",
+      "updatedAt": "2026-12-12T09:21:23Z"
+    },
     {
       "id": "",
       "title": "Recovery and saved progress",
@@ -51,20 +65,6 @@
       "role": "Native engineering",
       "status": "blocked",
       "updatedAt": "2026-12-12T09:11:24Z"
-    },
-    {
-      "id": "",
-      "title": "Readable Ferry Load",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T09:11:24Z"
-    },
-    {
-      "id": "",
-      "title": "Safe Harbor Browsing",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T09:11:24Z"
     }
   ],
   "upNext": [
@@ -99,8 +99,8 @@
       "id": "",
       "title": "Choose the next harbor improvement",
       "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T09:11:24Z",
+      "status": "working",
+      "updatedAt": "2026-12-12T09:21:23Z",
       "summary": "Game design reviews player friction and prepares one proposal for the next implementation handoff."
     },
     {
@@ -122,10 +122,10 @@
     {
       "id": "",
       "title": "Undo the first pickup",
-      "role": "Game design",
-      "status": "handoff_complete",
-      "updatedAt": "2026-12-12T08:10:36Z",
-      "summary": "The design handoff defines the player experience."
+      "role": "Mobile interface",
+      "status": "working",
+      "updatedAt": "2026-12-12T09:21:24Z",
+      "summary": "Mobile interface engineering implements the on-screen change."
     }
   ],
   "completed": [
@@ -200,7 +200,7 @@
     "installedTitle": "See the shortest route"
   },
   "counts": {
-    "active": 1,
+    "active": 3,
     "queued": 1,
     "blocked": 23,
     "completed": 46
