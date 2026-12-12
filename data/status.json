@@ -1,24 +1,31 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T16:00:31Z",
+  "heartbeatAt": "2026-12-12T16:01:43Z",
   "state": "running",
-  "phase": "Native iPhone build · Automatic installs await release QA",
+  "phase": "Boarding and passenger feedback · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T16:00:18Z",
+  "lastActivityAt": "2026-12-12T16:01:18Z",
   "current": [
+    {
+      "id": "",
+      "title": "Boarding and passenger feedback",
+      "role": "Mobile interface",
+      "status": "working",
+      "updatedAt": "2026-12-12T16:01:18Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Game design",
+      "status": "working",
+      "updatedAt": "2026-12-12T16:01:02Z"
+    },
     {
       "id": "",
       "title": "Native iPhone build",
       "role": "Native engineering",
       "status": "working",
       "updatedAt": "2026-12-12T15:56:53Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Mobile interface",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:50:48Z"
     },
     {
       "id": "",
@@ -54,13 +61,6 @@
     {
       "id": "",
       "title": "Safe Harbor Browsing",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T15:50:18Z"
-    },
-    {
-      "id": "",
-      "title": "Channel Load Check",
       "role": "Native engineering",
       "status": "blocked",
       "updatedAt": "2026-12-12T15:50:18Z"
@@ -136,6 +136,13 @@
   "completed": [
     {
       "id": "",
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "done",
+      "updatedAt": "2026-12-12T16:01:00Z"
+    },
+    {
+      "id": "",
       "title": "Readable Ferry Load",
       "role": "Mobile interface",
       "status": "done",
@@ -182,13 +189,6 @@
       "role": "Game design",
       "status": "done",
       "updatedAt": "2026-12-12T15:36:24Z"
-    },
-    {
-      "id": "",
-      "title": "A clearer chapter map",
-      "role": "Native engineering",
-      "status": "done",
-      "updatedAt": "2026-12-12T15:35:31Z"
     }
   ],
   "runtime": {
@@ -199,13 +199,40 @@
     "installedAt": "2026-12-12T15:23:19Z"
   },
   "counts": {
-    "active": 2,
+    "active": 3,
     "queued": 0,
-    "blocked": 28,
-    "completed": 63
+    "blocked": 27,
+    "completed": 64
   },
   "staleAfterSeconds": 900,
   "board": [
+    {
+      "title": "Boarding and passenger feedback",
+      "role": "Mobile interface",
+      "status": "working",
+      "updatedAt": "2026-12-12T16:01:18Z",
+      "owner": "Mobile UI & Accessibility Developer",
+      "key": "b3af4ee030f40034",
+      "stage": "Interface"
+    },
+    {
+      "title": "Native mobile production",
+      "role": "Game design",
+      "status": "working",
+      "updatedAt": "2026-12-12T16:01:02Z",
+      "owner": "Game & UX Designer",
+      "key": "8290307a86816ccd",
+      "stage": "Design"
+    },
+    {
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "done",
+      "updatedAt": "2026-12-12T16:01:00Z",
+      "owner": "Mobile UI & Accessibility Developer",
+      "key": "a0f3d8f41399a636",
+      "stage": "Interface"
+    },
     {
       "title": "Readable Ferry Load",
       "role": "Mobile interface",
@@ -240,15 +267,6 @@
       "owner": "Studio Producer",
       "key": "709481c43329ccb6",
       "summary": "The chart uses numbered buoys and one harbor detail card. Source checks cover the names and unlock messages for all 104 stops."
-    },
-    {
-      "title": "Native mobile production",
-      "role": "Mobile interface",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:50:48Z",
-      "owner": "Mobile UI & Accessibility Developer",
-      "key": "a0f3d8f41399a636",
-      "stage": "Interface"
     },
     {
       "title": "Readable Ferry Load",
@@ -355,15 +373,6 @@
       "owner": "Unity Developer",
       "key": "da0abc5d717a50f8",
       "summary": "The chart uses numbered buoys and one harbor detail card. Source checks cover the names and unlock messages for all 104 stops."
-    },
-    {
-      "title": "Native mobile production",
-      "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T15:31:34Z",
-      "owner": "Game & UX Designer",
-      "key": "8290307a86816ccd",
-      "stage": "Design"
     },
     {
       "title": "Boarding and passenger feedback",

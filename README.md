@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> Native iPhone build · Automatic installs await release QA
+> Boarding and passenger feedback · Automatic installs await release QA
 >
-> Last check-in **12 Dec 2026, 20:00 Yerevan**.
-> Next check-in due by **12 Dec 2026, 20:15 Yerevan**.
+> Last check-in **12 Dec 2026, 20:01 Yerevan**.
+> Next check-in due by **12 Dec 2026, 20:16 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,12 +18,14 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**2** active · **0** queued · **63** completed
+**3** active · **0** queued · **64** completed
 
+- **Boarding and passenger feedback**  
+  Mobile interface · Working · 12 Dec 2026, 20:01 Yerevan
+- **Native mobile production**  
+  Game design · Working · 12 Dec 2026, 20:01 Yerevan
 - **Native iPhone build**  
   Native engineering · Working · 12 Dec 2026, 19:56 Yerevan
-- **Native mobile production**  
-  Mobile interface · Working · 12 Dec 2026, 19:50 Yerevan
 - **[First-player experience](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Native engineering · Awaiting worker · 12 Dec 2026, 19:05 Yerevan
 - **[Optional rewards and game economy](https://github.com/areg06/low-bridge-studio/issues/4)**  
@@ -34,13 +36,13 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
   Native engineering · Blocked · 12 Dec 2026, 19:50 Yerevan
 - **Safe Harbor Browsing**  
   Native engineering · Blocked · 12 Dec 2026, 19:50 Yerevan
-- **Channel Load Check**  
-  Native engineering · Blocked · 12 Dec 2026, 19:50 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 20:00 Yerevan**.
+Latest recorded activity **12 Dec 2026, 20:01 Yerevan**.
 
+- **Native mobile production**  
+  Mobile interface · Done · 12 Dec 2026, 20:01 Yerevan
 - **Readable Ferry Load**  
   Mobile interface · Done · 12 Dec 2026, 20:00 Yerevan
 - **Native mobile production**  
@@ -55,8 +57,6 @@ Latest recorded activity **12 Dec 2026, 20:00 Yerevan**.
   Mobile studio · Done · 12 Dec 2026, 19:43 Yerevan
 - **Ferry boarding and selection motion**  
   Game design · Done · 12 Dec 2026, 19:36 Yerevan
-- **A clearer chapter map**  
-  Native engineering · Done · 12 Dec 2026, 19:35 Yerevan
 
 ## Playtesting
 
