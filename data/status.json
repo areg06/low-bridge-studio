@@ -1,18 +1,26 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T08:16:57Z",
+  "heartbeatAt": "2026-12-12T08:19:12Z",
   "state": "running",
   "phase": "Tap the pickup or finish marker · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T08:16:44Z",
+  "lastActivityAt": "2026-12-12T08:19:04Z",
   "current": [
     {
       "id": "",
       "title": "Tap the pickup or finish marker",
+      "role": "Game design",
+      "status": "working",
+      "updatedAt": "2026-12-12T08:19:04Z",
+      "githubIssue": 5
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
       "role": "Production",
       "status": "working",
-      "updatedAt": "2026-12-12T08:16:31Z",
-      "githubIssue": 5
+      "updatedAt": "2026-12-12T08:19:03Z",
+      "githubIssue": 4
     },
     {
       "id": "",
@@ -28,14 +36,6 @@
       "role": "Mobile interface",
       "status": "working",
       "updatedAt": "2026-12-12T08:08:15Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Production",
-      "status": "todo",
-      "updatedAt": "2026-12-12T08:16:44Z",
-      "githubIssue": 4
     },
     {
       "id": "",
@@ -74,9 +74,9 @@
     {
       "id": "",
       "title": "Tap the pickup or finish marker",
-      "role": "Production",
+      "role": "Game design",
       "status": "working",
-      "updatedAt": "2026-12-12T08:16:31Z",
+      "updatedAt": "2026-12-12T08:19:04Z",
       "githubIssue": 5,
       "summary": "Tapping the passenger pointer or the finish flag makes the same crossing as tapping its dock."
     },
@@ -203,8 +203,8 @@
     "installedTitle": "See the shortest route"
   },
   "counts": {
-    "active": 3,
-    "queued": 4,
+    "active": 4,
+    "queued": 3,
     "blocked": 23,
     "completed": 40
   },
