@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T07:59:24Z",
+  "heartbeatAt": "2026-12-12T08:02:46Z",
   "state": "running",
   "phase": "A replay target on the win screen · Director installations await QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T07:59:23Z",
+  "lastActivityAt": "2026-12-12T08:00:46Z",
   "current": [
     {
       "id": "",
       "title": "A replay target on the win screen",
       "role": "Mobile interface",
       "status": "working",
-      "updatedAt": "2026-12-12T07:58:27Z",
+      "updatedAt": "2026-12-12T08:00:46Z",
       "githubIssue": 5
     },
     {
@@ -84,7 +84,7 @@
       "title": "A replay target on the win screen",
       "role": "Mobile interface",
       "status": "working",
-      "updatedAt": "2026-12-12T07:58:27Z",
+      "updatedAt": "2026-12-12T08:00:46Z",
       "githubIssue": 5,
       "summary": "After a clear, the win screen gives the player an achievable target for the next voyage."
     },

@@ -5,8 +5,8 @@
 >
 > A replay target on the win screen · Director installations await QA
 >
-> Last check-in **12 Dec 2026, 11:59 Yerevan**.
-> Next check-in due by **12 Dec 2026, 12:14 Yerevan**.
+> Last check-in **12 Dec 2026, 12:02 Yerevan**.
+> Next check-in due by **12 Dec 2026, 12:17 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -21,7 +21,7 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 **3** active · **3** queued · **38** completed
 
 - **[A replay target on the win screen](https://github.com/areg06/low-bridge-studio/issues/5)**  
-  Mobile interface · Working · 12 Dec 2026, 11:58 Yerevan
+  Mobile interface · Working · 12 Dec 2026, 12:00 Yerevan
 - **Choose the next harbor improvement**  
   Game design · Working · 12 Dec 2026, 11:58 Yerevan
 - **[Native mobile production](https://github.com/areg06/low-bridge-studio/issues/4)**  
@@ -39,7 +39,7 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 11:59 Yerevan**.
+Latest recorded activity **12 Dec 2026, 12:00 Yerevan**.
 
 - **Show one crossing left**  
   Game design · Done · 12 Dec 2026, 11:58 Yerevan
