@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-11T23:25:42Z",
+  "heartbeatAt": "2026-12-12T00:27:12Z",
   "state": "running",
   "phase": "Readable text after returning to the game · New features are on hold for release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-11T23:25:42Z",
+  "lastActivityAt": "2026-12-12T00:26:42Z",
   "current": [
     {
       "id": "",
       "title": "Readable text after returning to the game",
       "role": "Playtest and QA",
       "status": "working",
-      "updatedAt": "2026-12-11T22:59:07Z"
+      "updatedAt": "2026-12-12T00:26:42Z"
     },
     {
       "id": "",
@@ -22,45 +22,45 @@
     },
     {
       "id": "",
-      "title": "Undo Receipt",
-      "role": "Playtest and QA",
+      "title": "Safe Harbor Browsing",
+      "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-11T23:25:42Z"
+      "updatedAt": "2026-12-12T00:26:42Z"
+    },
+    {
+      "id": "",
+      "title": "Channel Load Check",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T00:26:42Z"
     },
     {
       "id": "",
       "title": "Readable Ferry Load",
       "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-11T23:15:39Z"
-    },
-    {
-      "id": "",
-      "title": "Channel Load Check",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T23:15:39Z"
-    },
-    {
-      "id": "",
-      "title": "Safe Harbor Browsing",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-11T23:15:38Z"
+      "updatedAt": "2026-12-12T00:26:42Z"
     },
     {
       "id": "",
       "title": "Channel Load Check",
       "role": "Playtest and QA",
       "status": "blocked",
-      "updatedAt": "2026-12-11T23:15:38Z"
+      "updatedAt": "2026-12-12T00:12:29Z"
+    },
+    {
+      "id": "",
+      "title": "Undo Receipt",
+      "role": "Playtest and QA",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T00:12:29Z"
     },
     {
       "id": "",
       "title": "Native mobile production",
       "role": "Mobile interface",
       "status": "blocked",
-      "updatedAt": "2026-12-11T23:15:38Z"
+      "updatedAt": "2026-12-11T23:57:02Z"
     }
   ],
   "completed": [
