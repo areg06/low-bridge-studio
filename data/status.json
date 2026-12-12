@@ -1,11 +1,19 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T04:18:03Z",
-  "state": "idle",
-  "phase": "Waiting for release repair or independent iPhone QA",
+  "heartbeatAt": "2026-12-12T04:22:55Z",
+  "state": "running",
+  "phase": "Director’s mobile request · New features are on hold for release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T04:12:19Z",
+  "lastActivityAt": "2026-12-12T04:22:36Z",
   "current": [
+    {
+      "id": "",
+      "title": "Director’s mobile request",
+      "role": "Production",
+      "status": "working",
+      "updatedAt": "2026-12-12T04:22:36Z",
+      "githubIssue": 4
+    },
     {
       "id": "",
       "title": "Touch controls and accessibility",
@@ -51,13 +59,6 @@
     {
       "id": "",
       "title": "Channel Load Check",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T02:47:16Z"
-    },
-    {
-      "id": "",
-      "title": "Safe Harbor Browsing",
       "role": "Native engineering",
       "status": "blocked",
       "updatedAt": "2026-12-12T02:47:16Z"
@@ -122,7 +123,7 @@
     }
   ],
   "counts": {
-    "active": 0,
+    "active": 1,
     "queued": 1,
     "blocked": 11,
     "completed": 28
