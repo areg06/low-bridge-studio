@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T07:45:12Z",
+  "heartbeatAt": "2026-12-12T07:46:28Z",
   "state": "running",
-  "phase": "Touch controls and accessibility · New features are on hold for release QA",
+  "phase": "First-player experience · New features are on hold for release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T07:44:11Z",
+  "lastActivityAt": "2026-12-12T07:45:50Z",
   "current": [
     {
       "id": "",
-      "title": "Touch controls and accessibility",
+      "title": "First-player experience",
       "role": "Production",
       "status": "working",
-      "updatedAt": "2026-12-12T07:43:37Z"
+      "updatedAt": "2026-12-12T07:45:50Z"
     },
     {
       "id": "",
@@ -29,17 +29,17 @@
     },
     {
       "id": "",
-      "title": "First-player experience",
+      "title": "Touch controls and accessibility",
       "role": "Production",
       "status": "blocked",
-      "updatedAt": "2026-12-12T07:43:37Z"
+      "updatedAt": "2026-12-12T07:45:50Z"
     },
     {
       "id": "",
       "title": "First-player experience",
       "role": "Production",
       "status": "blocked",
-      "updatedAt": "2026-12-12T07:42:47Z"
+      "updatedAt": "2026-12-12T07:43:37Z"
     },
     {
       "id": "",
