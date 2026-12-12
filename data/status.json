@@ -1,11 +1,25 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T11:05:40Z",
+  "heartbeatAt": "2026-12-12T11:06:51Z",
   "state": "running",
-  "phase": "Building the native iPhone app · Automatic installs await release QA",
+  "phase": "Choose the next harbor improvement · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T11:05:10Z",
+  "lastActivityAt": "2026-12-12T11:06:37Z",
   "current": [
+    {
+      "id": "",
+      "title": "Choose the next harbor improvement",
+      "role": "Game design",
+      "status": "working",
+      "updatedAt": "2026-12-12T11:06:37Z"
+    },
+    {
+      "id": "",
+      "title": "Show the shared Island lesson",
+      "role": "Gameplay engineering",
+      "status": "working",
+      "updatedAt": "2026-12-12T11:06:37Z"
+    },
     {
       "id": "",
       "title": "Undo the first pickup",
@@ -20,13 +34,6 @@
       "status": "working",
       "updatedAt": "2026-12-12T11:03:40Z",
       "githubIssue": 4
-    },
-    {
-      "id": "",
-      "title": "Recover the red ferry",
-      "role": "Native engineering",
-      "status": "in_review",
-      "updatedAt": "2026-12-12T11:03:39Z"
     },
     {
       "id": "",
@@ -46,22 +53,15 @@
     },
     {
       "id": "",
+      "title": "Recover the red ferry",
+      "role": "Playtest and QA",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T11:06:16Z"
+    },
+    {
+      "id": "",
       "title": "Native mobile production",
       "role": "Mobile interface",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T11:05:10Z"
-    },
-    {
-      "id": "",
-      "title": "Channel Load Check",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T11:05:10Z"
-    },
-    {
-      "id": "",
-      "title": "Readable Ferry Load",
-      "role": "Native engineering",
       "status": "blocked",
       "updatedAt": "2026-12-12T11:05:10Z"
     }
@@ -98,8 +98,8 @@
       "id": "",
       "title": "Choose the next harbor improvement",
       "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T11:05:09Z",
+      "status": "working",
+      "updatedAt": "2026-12-12T11:06:37Z",
       "summary": "Game design reviews player friction and prepares one proposal for the next implementation handoff."
     },
     {
@@ -113,10 +113,10 @@
     {
       "id": "",
       "title": "Recover the red ferry",
-      "role": "Native engineering",
-      "status": "in_review",
-      "updatedAt": "2026-12-12T11:03:39Z",
-      "summary": "Engineering integrates the approved player change."
+      "role": "Playtest and QA",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T11:06:16Z",
+      "summary": "Playtesters verify this change in the game."
     },
     {
       "id": "",
@@ -125,9 +125,24 @@
       "status": "working",
       "updatedAt": "2026-12-12T11:04:40Z",
       "summary": "Mobile interface engineering implements the on-screen change."
+    },
+    {
+      "id": "",
+      "title": "Show the shared Island lesson",
+      "role": "Gameplay engineering",
+      "status": "working",
+      "updatedAt": "2026-12-12T11:06:37Z",
+      "summary": "Gameplay engineering implements the change to play."
     }
   ],
   "completed": [
+    {
+      "id": "",
+      "title": "Recover the red ferry",
+      "role": "Native engineering",
+      "status": "done",
+      "updatedAt": "2026-12-12T11:05:46Z"
+    },
     {
       "id": "",
       "title": "Native iPhone build",
@@ -145,7 +160,7 @@
     },
     {
       "id": "",
-      "title": "Choose the next harbor improvement",
+      "title": "Show the shared Island lesson",
       "role": "Game design",
       "status": "done",
       "updatedAt": "2026-12-12T10:16:30Z"
@@ -179,29 +194,21 @@
       "status": "done",
       "updatedAt": "2026-12-12T09:13:26Z",
       "githubIssue": 4
-    },
-    {
-      "id": "",
-      "title": "Which ferry sails next",
-      "role": "Production",
-      "status": "done",
-      "updatedAt": "2026-12-12T08:30:14Z",
-      "githubIssue": 5
     }
   ],
   "runtime": {
     "service": "online",
-    "build": "building",
+    "build": "idle",
     "nativeInput": "available",
     "installation": "awaiting_qa",
     "installedAt": "2026-12-12T08:12:54Z",
     "installedTitle": "See the shortest route"
   },
   "counts": {
-    "active": 2,
+    "active": 4,
     "queued": 0,
-    "blocked": 23,
-    "completed": 51
+    "blocked": 24,
+    "completed": 52
   },
   "staleAfterSeconds": 900
 }
