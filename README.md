@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> Native iPhone build · Automatic installs await release QA
+> A clearer chapter map · Automatic installs await release QA
 >
-> Last check-in **12 Dec 2026, 19:42 Yerevan**.
-> Next check-in due by **12 Dec 2026, 19:57 Yerevan**.
+> Last check-in **12 Dec 2026, 19:43 Yerevan**.
+> Next check-in due by **12 Dec 2026, 19:58 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,31 +18,31 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**3** active · **0** queued · **59** completed
+**4** active · **0** queued · **59** completed
 
+- **A clearer chapter map**  
+  Game design · Working · 12 Dec 2026, 19:43 Yerevan
+- **Touch controls and accessibility**  
+  Production · Working · 12 Dec 2026, 19:43 Yerevan
 - **Native iPhone build**  
   Native engineering · Working · 12 Dec 2026, 19:42 Yerevan
 - **Native mobile production**  
   Mobile interface · Working · 12 Dec 2026, 19:40 Yerevan
-- **Touch controls and accessibility**  
-  Production · Working · 12 Dec 2026, 19:40 Yerevan
 - **[First-player experience](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Native engineering · Awaiting worker · 12 Dec 2026, 19:05 Yerevan
 - **[Optional rewards and game economy](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Mobile studio · In review · 12 Dec 2026, 13:28 Yerevan
 - **[Tap the pickup or finish marker](https://github.com/areg06/low-bridge-studio/issues/5)**  
   Game design · In review · 12 Dec 2026, 12:20 Yerevan
-- **A clearer chapter map**  
-  Game design · Blocked · 12 Dec 2026, 19:40 Yerevan
 - **Harbor puzzles and level progression**  
   Mobile studio · Blocked · 12 Dec 2026, 19:39 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 19:42 Yerevan**.
+Latest recorded activity **12 Dec 2026, 19:43 Yerevan**.
 
 - **Recovery and saved progress**  
-  Mobile studio · Done · 12 Dec 2026, 19:42 Yerevan
+  Mobile studio · Done · 12 Dec 2026, 19:43 Yerevan
 - **Ferry boarding and selection motion**  
   Game design · Done · 12 Dec 2026, 19:36 Yerevan
 - **A clearer chapter map**  

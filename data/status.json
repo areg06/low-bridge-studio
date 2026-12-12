@@ -1,11 +1,25 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T15:42:35Z",
+  "heartbeatAt": "2026-12-12T15:43:51Z",
   "state": "running",
-  "phase": "Native iPhone build · Automatic installs await release QA",
+  "phase": "A clearer chapter map · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T15:42:09Z",
+  "lastActivityAt": "2026-12-12T15:43:36Z",
   "current": [
+    {
+      "id": "",
+      "title": "A clearer chapter map",
+      "role": "Game design",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:43:36Z"
+    },
+    {
+      "id": "",
+      "title": "Touch controls and accessibility",
+      "role": "Production",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:43:24Z"
+    },
     {
       "id": "",
       "title": "Native iPhone build",
@@ -19,13 +33,6 @@
       "role": "Mobile interface",
       "status": "working",
       "updatedAt": "2026-12-12T15:40:28Z"
-    },
-    {
-      "id": "",
-      "title": "Touch controls and accessibility",
-      "role": "Production",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:40:27Z"
     },
     {
       "id": "",
@@ -53,13 +60,6 @@
     },
     {
       "id": "",
-      "title": "A clearer chapter map",
-      "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T15:40:34Z"
-    },
-    {
-      "id": "",
       "title": "Harbor puzzles and level progression",
       "role": "Mobile studio",
       "status": "blocked",
@@ -80,8 +80,8 @@
       "id": "",
       "title": "A clearer chapter map",
       "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T15:40:34Z",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:43:36Z",
       "summary": "The chart uses numbered buoys and one harbor detail card. Source checks cover the names and unlock messages for all 104 stops."
     },
     {
@@ -139,7 +139,7 @@
       "title": "Recovery and saved progress",
       "role": "Mobile studio",
       "status": "done",
-      "updatedAt": "2026-12-12T15:42:09Z"
+      "updatedAt": "2026-12-12T15:43:14Z"
     },
     {
       "id": "",
@@ -199,18 +199,35 @@
     "installedAt": "2026-12-12T15:23:19Z"
   },
   "counts": {
-    "active": 3,
+    "active": 4,
     "queued": 0,
-    "blocked": 31,
+    "blocked": 30,
     "completed": 59
   },
   "staleAfterSeconds": 900,
   "board": [
     {
+      "title": "A clearer chapter map",
+      "role": "Game design",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:43:36Z",
+      "owner": "Game & UX Designer",
+      "key": "709481c43329ccb6",
+      "summary": "The chart uses numbered buoys and one harbor detail card. Source checks cover the names and unlock messages for all 104 stops."
+    },
+    {
+      "title": "Touch controls and accessibility",
+      "role": "Production",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:43:24Z",
+      "owner": "Studio Producer",
+      "key": "f97228271d66f29e"
+    },
+    {
       "title": "Recovery and saved progress",
       "role": "Mobile studio",
       "status": "done",
-      "updatedAt": "2026-12-12T15:42:09Z",
+      "updatedAt": "2026-12-12T15:43:14Z",
       "owner": "Studio team",
       "key": "c11891839a6d285f"
     },
@@ -224,15 +241,6 @@
       "stage": "Build"
     },
     {
-      "title": "A clearer chapter map",
-      "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T15:40:34Z",
-      "owner": "Game & UX Designer",
-      "key": "709481c43329ccb6",
-      "summary": "The chart uses numbered buoys and one harbor detail card. Source checks cover the names and unlock messages for all 104 stops."
-    },
-    {
       "title": "Native mobile production",
       "role": "Mobile interface",
       "status": "working",
@@ -240,14 +248,6 @@
       "owner": "Mobile UI & Accessibility Developer",
       "key": "a0f3d8f41399a636",
       "stage": "Interface"
-    },
-    {
-      "title": "Touch controls and accessibility",
-      "role": "Production",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:40:27Z",
-      "owner": "Studio Producer",
-      "key": "f97228271d66f29e"
     },
     {
       "title": "Harbor puzzles and level progression",
