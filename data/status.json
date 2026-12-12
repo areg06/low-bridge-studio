@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T07:44:02Z",
+  "heartbeatAt": "2026-12-12T07:45:12Z",
   "state": "running",
   "phase": "Touch controls and accessibility · New features are on hold for release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T07:43:37Z",
+  "lastActivityAt": "2026-12-12T07:44:11Z",
   "current": [
     {
       "id": "",
@@ -12,13 +12,6 @@
       "role": "Production",
       "status": "working",
       "updatedAt": "2026-12-12T07:43:37Z"
-    },
-    {
-      "id": "",
-      "title": "Dogleg Reach",
-      "role": "Mobile interface",
-      "status": "working",
-      "updatedAt": "2026-12-12T07:41:50Z"
     },
     {
       "id": "",
@@ -61,9 +54,23 @@
       "role": "Native engineering",
       "status": "blocked",
       "updatedAt": "2026-12-12T07:42:34Z"
+    },
+    {
+      "id": "",
+      "title": "Channel Load Check",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T07:42:34Z"
     }
   ],
   "completed": [
+    {
+      "id": "",
+      "title": "Dogleg Reach",
+      "role": "Mobile interface",
+      "status": "done",
+      "updatedAt": "2026-12-12T07:44:11Z"
+    },
     {
       "id": "",
       "title": "Harbor puzzles and level progression",
@@ -112,20 +119,13 @@
       "role": "Production",
       "status": "done",
       "updatedAt": "2026-12-12T04:59:42Z"
-    },
-    {
-      "id": "",
-      "title": "Optional rewards and game economy",
-      "role": "Production",
-      "status": "done",
-      "updatedAt": "2026-12-12T04:51:18Z"
     }
   ],
   "counts": {
-    "active": 2,
+    "active": 1,
     "queued": 0,
     "blocked": 24,
-    "completed": 36
+    "completed": 37
   },
   "staleAfterSeconds": 900
 }
