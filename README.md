@@ -5,7 +5,7 @@
 >
 > The director paused the campaign.
 >
-> Last check-in **12 Dec 2026, 10:30 Yerevan**.
+> Last check-in **12 Dec 2026, 10:35 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
