@@ -1,18 +1,11 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T16:27:53Z",
-  "state": "running",
-  "phase": "Boarding and passenger feedback · Automatic installs await release QA",
+  "heartbeatAt": "2026-12-12T16:32:18Z",
+  "state": "idle",
+  "phase": "Waiting for release repair or independent iPhone QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T16:27:46Z",
+  "lastActivityAt": "2026-12-12T16:32:12Z",
   "current": [
-    {
-      "id": "",
-      "title": "Boarding and passenger feedback",
-      "role": "Native engineering",
-      "status": "working",
-      "updatedAt": "2026-12-12T16:27:46Z"
-    },
     {
       "id": "",
       "title": "First-player experience",
@@ -36,6 +29,13 @@
       "status": "in_review",
       "updatedAt": "2026-12-12T08:20:11Z",
       "githubIssue": 5
+    },
+    {
+      "id": "",
+      "title": "Boarding and passenger feedback",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T16:32:12Z"
     },
     {
       "id": "",
@@ -199,9 +199,9 @@
     "installedAt": "2026-12-12T15:23:19Z"
   },
   "counts": {
-    "active": 1,
+    "active": 0,
     "queued": 0,
-    "blocked": 29,
+    "blocked": 30,
     "completed": 66
   },
   "staleAfterSeconds": 900,
@@ -209,8 +209,8 @@
     {
       "title": "Boarding and passenger feedback",
       "role": "Native engineering",
-      "status": "working",
-      "updatedAt": "2026-12-12T16:27:46Z",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T16:32:12Z",
       "owner": "Unity Developer",
       "key": "fccefc7457c13546",
       "stage": "Build"
