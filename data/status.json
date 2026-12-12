@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T10:36:12Z",
+  "heartbeatAt": "2026-12-12T10:37:24Z",
   "state": "running",
-  "phase": "Undo the first pickup · Automatic installs await release QA",
+  "phase": "Building the native iPhone app · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T10:35:55Z",
+  "lastActivityAt": "2026-12-12T10:36:17Z",
   "current": [
+    {
+      "id": "",
+      "title": "Recover the red ferry",
+      "role": "Native engineering",
+      "status": "working",
+      "updatedAt": "2026-12-12T10:36:17Z"
+    },
     {
       "id": "",
       "title": "Undo the first pickup",
       "role": "Mobile interface",
       "status": "working",
       "updatedAt": "2026-12-12T10:32:02Z"
-    },
-    {
-      "id": "",
-      "title": "Recover the red ferry",
-      "role": "Native engineering",
-      "status": "working",
-      "updatedAt": "2026-12-12T10:13:40Z"
     },
     {
       "id": "",
@@ -116,7 +116,7 @@
       "title": "Recover the red ferry",
       "role": "Native engineering",
       "status": "working",
-      "updatedAt": "2026-12-12T10:13:40Z",
+      "updatedAt": "2026-12-12T10:36:17Z",
       "summary": "Engineering integrates the approved player change."
     },
     {
@@ -192,7 +192,7 @@
   ],
   "runtime": {
     "service": "online",
-    "build": "idle",
+    "build": "building",
     "nativeInput": "available",
     "installation": "awaiting_qa",
     "installedAt": "2026-12-12T08:12:54Z",
