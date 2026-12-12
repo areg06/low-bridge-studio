@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> Native mobile production · Automatic installs await release QA
+> Native iPhone build · Automatic installs await release QA
 >
-> Last check-in **12 Dec 2026, 14:22 Yerevan**.
-> Next check-in due by **12 Dec 2026, 14:37 Yerevan**.
+> Last check-in **12 Dec 2026, 14:23 Yerevan**.
+> Next check-in due by **12 Dec 2026, 14:38 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,10 +18,8 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**2** active · **0** queued · **49** completed
+**1** active · **0** queued · **50** completed
 
-- **Native mobile production**  
-  Gameplay engineering · Working · 12 Dec 2026, 14:13 Yerevan
 - **[Native iPhone build](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Mobile interface · Working · 12 Dec 2026, 14:13 Yerevan
 - **Recover the red ferry**  
@@ -36,11 +34,15 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
   Mobile interface · Blocked · 12 Dec 2026, 14:13 Yerevan
 - **Channel Load Check**  
   Native engineering · Blocked · 12 Dec 2026, 14:13 Yerevan
+- **Readable Ferry Load**  
+  Native engineering · Blocked · 12 Dec 2026, 14:13 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 14:16 Yerevan**.
+Latest recorded activity **12 Dec 2026, 14:23 Yerevan**.
 
+- **Native mobile production**  
+  Gameplay engineering · Done · 12 Dec 2026, 14:23 Yerevan
 - **Choose the next harbor improvement**  
   Game design · Done · 12 Dec 2026, 14:16 Yerevan
 - **[Recovery and saved progress](https://github.com/areg06/low-bridge-studio/issues/4)**  
@@ -55,8 +57,6 @@ Latest recorded activity **12 Dec 2026, 14:16 Yerevan**.
   Production · Done · 12 Dec 2026, 12:30 Yerevan
 - **[Harbor puzzles and level progression](https://github.com/areg06/low-bridge-studio/issues/5)**  
   Production · Done · 12 Dec 2026, 12:26 Yerevan
-- **[Native mobile production](https://github.com/areg06/low-bridge-studio/issues/4)**  
-  Production · Done · 12 Dec 2026, 12:21 Yerevan
 
 ## Playtesting
 

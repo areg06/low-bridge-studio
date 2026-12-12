@@ -1,18 +1,11 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T10:22:03Z",
+  "heartbeatAt": "2026-12-12T10:23:45Z",
   "state": "running",
-  "phase": "Native mobile production · Automatic installs await release QA",
+  "phase": "Native iPhone build · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T10:16:30Z",
+  "lastActivityAt": "2026-12-12T10:23:26Z",
   "current": [
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Gameplay engineering",
-      "status": "working",
-      "updatedAt": "2026-12-12T10:13:40Z"
-    },
     {
       "id": "",
       "title": "Native iPhone build",
@@ -61,6 +54,13 @@
     {
       "id": "",
       "title": "Channel Load Check",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T10:13:38Z"
+    },
+    {
+      "id": "",
+      "title": "Readable Ferry Load",
       "role": "Native engineering",
       "status": "blocked",
       "updatedAt": "2026-12-12T10:13:38Z"
@@ -130,6 +130,13 @@
   "completed": [
     {
       "id": "",
+      "title": "Native mobile production",
+      "role": "Gameplay engineering",
+      "status": "done",
+      "updatedAt": "2026-12-12T10:23:26Z"
+    },
+    {
+      "id": "",
       "title": "Choose the next harbor improvement",
       "role": "Game design",
       "status": "done",
@@ -180,14 +187,6 @@
       "status": "done",
       "updatedAt": "2026-12-12T08:26:38Z",
       "githubIssue": 5
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Production",
-      "status": "done",
-      "updatedAt": "2026-12-12T08:21:32Z",
-      "githubIssue": 4
     }
   ],
   "runtime": {
@@ -199,10 +198,10 @@
     "installedTitle": "See the shortest route"
   },
   "counts": {
-    "active": 2,
+    "active": 1,
     "queued": 0,
     "blocked": 24,
-    "completed": 49
+    "completed": 50
   },
   "staleAfterSeconds": 900
 }
