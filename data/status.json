@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T09:19:04Z",
+  "heartbeatAt": "2026-12-12T09:21:18Z",
   "state": "running",
   "phase": "Recovery and saved progress · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T09:13:26Z",
+  "lastActivityAt": "2026-12-12T09:21:13Z",
   "current": [
     {
       "id": "",
@@ -13,13 +13,6 @@
       "status": "working",
       "updatedAt": "2026-12-12T09:11:26Z",
       "githubIssue": 4
-    },
-    {
-      "id": "",
-      "title": "Recover the red ferry",
-      "role": "Mobile interface",
-      "status": "working",
-      "updatedAt": "2026-12-12T09:11:26Z"
     },
     {
       "id": "",
@@ -62,6 +55,13 @@
     {
       "id": "",
       "title": "Readable Ferry Load",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T09:11:24Z"
+    },
+    {
+      "id": "",
+      "title": "Safe Harbor Browsing",
       "role": "Native engineering",
       "status": "blocked",
       "updatedAt": "2026-12-12T09:11:24Z"
@@ -115,8 +115,8 @@
       "id": "",
       "title": "Recover the red ferry",
       "role": "Mobile interface",
-      "status": "working",
-      "updatedAt": "2026-12-12T09:11:26Z",
+      "status": "handoff_complete",
+      "updatedAt": "2026-12-12T09:21:13Z",
       "summary": "Mobile interface engineering implements the on-screen change."
     },
     {
@@ -129,6 +129,13 @@
     }
   ],
   "completed": [
+    {
+      "id": "",
+      "title": "Recover the red ferry",
+      "role": "Mobile interface",
+      "status": "done",
+      "updatedAt": "2026-12-12T09:21:13Z"
+    },
     {
       "id": "",
       "title": "First-player experience",
@@ -182,13 +189,6 @@
       "role": "Game design",
       "status": "done",
       "updatedAt": "2026-12-12T08:10:36Z"
-    },
-    {
-      "id": "",
-      "title": "Recover the red ferry",
-      "role": "Game design",
-      "status": "done",
-      "updatedAt": "2026-12-12T08:06:31Z"
     }
   ],
   "runtime": {
@@ -200,10 +200,10 @@
     "installedTitle": "See the shortest route"
   },
   "counts": {
-    "active": 2,
+    "active": 1,
     "queued": 1,
     "blocked": 23,
-    "completed": 45
+    "completed": 46
   },
   "staleAfterSeconds": 900
 }

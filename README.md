@@ -5,8 +5,8 @@
 >
 > Recovery and saved progress · Automatic installs await release QA
 >
-> Last check-in **12 Dec 2026, 13:19 Yerevan**.
-> Next check-in due by **12 Dec 2026, 13:34 Yerevan**.
+> Last check-in **12 Dec 2026, 13:21 Yerevan**.
+> Next check-in due by **12 Dec 2026, 13:36 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,12 +18,10 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**2** active · **1** queued · **45** completed
+**1** active · **1** queued · **46** completed
 
 - **[Recovery and saved progress](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Native engineering · Working · 12 Dec 2026, 13:11 Yerevan
-- **Recover the red ferry**  
-  Mobile interface · Working · 12 Dec 2026, 13:11 Yerevan
 - **Show one crossing left**  
   Native engineering · Todo · 12 Dec 2026, 13:11 Yerevan
 - **[Native iPhone build](https://github.com/areg06/low-bridge-studio/issues/4)**  
@@ -36,11 +34,15 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
   Native engineering · Blocked · 12 Dec 2026, 13:11 Yerevan
 - **Readable Ferry Load**  
   Native engineering · Blocked · 12 Dec 2026, 13:11 Yerevan
+- **Safe Harbor Browsing**  
+  Native engineering · Blocked · 12 Dec 2026, 13:11 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 13:13 Yerevan**.
+Latest recorded activity **12 Dec 2026, 13:21 Yerevan**.
 
+- **Recover the red ferry**  
+  Mobile interface · Done · 12 Dec 2026, 13:21 Yerevan
 - **[First-player experience](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Production · Done · 12 Dec 2026, 13:13 Yerevan
 - **[Which ferry sails next](https://github.com/areg06/low-bridge-studio/issues/5)**  
@@ -55,8 +57,6 @@ Latest recorded activity **12 Dec 2026, 13:13 Yerevan**.
   Game design · Done · 12 Dec 2026, 12:12 Yerevan
 - **Undo the first pickup**  
   Game design · Done · 12 Dec 2026, 12:10 Yerevan
-- **Recover the red ferry**  
-  Game design · Done · 12 Dec 2026, 12:06 Yerevan
 
 ## Playtesting
 
