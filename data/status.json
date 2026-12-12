@@ -1,11 +1,18 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T15:20:23Z",
+  "heartbeatAt": "2026-12-12T15:21:39Z",
   "state": "running",
-  "phase": "Native mobile production · Automatic installs await release QA",
+  "phase": "Touch controls and accessibility · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T15:19:43Z",
+  "lastActivityAt": "2026-12-12T15:21:28Z",
   "current": [
+    {
+      "id": "",
+      "title": "Touch controls and accessibility",
+      "role": "Production",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:20:59Z"
+    },
     {
       "id": "",
       "title": "Native mobile production",
@@ -15,17 +22,10 @@
     },
     {
       "id": "",
-      "title": "Touch controls and accessibility",
-      "role": "Production",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:12:34Z"
-    },
-    {
-      "id": "",
       "title": "Native mobile production",
       "role": "Production",
       "status": "todo",
-      "updatedAt": "2026-12-12T15:19:42Z"
+      "updatedAt": "2026-12-12T15:21:23Z"
     },
     {
       "id": "",
@@ -202,16 +202,41 @@
   "counts": {
     "active": 2,
     "queued": 2,
-    "blocked": 28,
+    "blocked": 29,
     "completed": 54
   },
   "staleAfterSeconds": 900,
   "board": [
     {
       "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T15:21:28Z",
+      "owner": "Mobile UI & Accessibility Developer",
+      "key": "a0f3d8f41399a636",
+      "stage": "Interface"
+    },
+    {
+      "title": "Native mobile production",
+      "role": "Production",
+      "status": "todo",
+      "updatedAt": "2026-12-12T15:21:23Z",
+      "owner": "Studio Producer",
+      "key": "f16027ae8affdfef"
+    },
+    {
+      "title": "Touch controls and accessibility",
+      "role": "Production",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:20:59Z",
+      "owner": "Studio Producer",
+      "key": "f97228271d66f29e"
+    },
+    {
+      "title": "Native mobile production",
       "role": "Game design",
       "status": "blocked",
-      "updatedAt": "2026-12-12T15:19:43Z",
+      "updatedAt": "2026-12-12T15:20:28Z",
       "owner": "Game & UX Designer",
       "key": "8290307a86816ccd",
       "stage": "Design"
@@ -224,14 +249,6 @@
       "owner": "Game & UX Designer",
       "key": "709481c43329ccb6",
       "summary": "All 104 harbor titles and unlock messages fit the chart in source checks. The committed layout is awaiting its independent iPhone comparison."
-    },
-    {
-      "title": "Native mobile production",
-      "role": "Production",
-      "status": "todo",
-      "updatedAt": "2026-12-12T15:19:42Z",
-      "owner": "Studio Producer",
-      "key": "f16027ae8affdfef"
     },
     {
       "title": "Native mobile production",
@@ -340,14 +357,6 @@
       "owner": "Unity Developer",
       "key": "da0abc5d717a50f8",
       "summary": "All 104 harbor titles and unlock messages fit the chart in source checks. The committed layout is awaiting its independent iPhone comparison."
-    },
-    {
-      "title": "Touch controls and accessibility",
-      "role": "Production",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:12:34Z",
-      "owner": "Studio Producer",
-      "key": "f97228271d66f29e"
     },
     {
       "title": "Undo the first pickup",
