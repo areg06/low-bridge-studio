@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T14:59:31Z",
+  "heartbeatAt": "2026-12-12T15:01:47Z",
   "state": "running",
   "phase": "Building the native iPhone app · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T14:59:11Z",
+  "lastActivityAt": "2026-12-12T15:01:31Z",
   "current": [
     {
       "id": "",
@@ -12,6 +12,13 @@
       "role": "Native engineering",
       "status": "working",
       "updatedAt": "2026-12-12T14:54:49Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Game design",
+      "status": "todo",
+      "updatedAt": "2026-12-12T15:01:31Z"
     },
     {
       "id": "",
@@ -57,13 +64,6 @@
       "role": "Playtest and QA",
       "status": "blocked",
       "updatedAt": "2026-12-12T14:56:55Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Mobile interface",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T14:47:32Z"
     }
   ],
   "upNext": [
@@ -203,12 +203,21 @@
   },
   "counts": {
     "active": 1,
-    "queued": 1,
+    "queued": 2,
     "blocked": 24,
     "completed": 53
   },
   "staleAfterSeconds": 900,
   "board": [
+    {
+      "title": "Native mobile production",
+      "role": "Game design",
+      "status": "todo",
+      "updatedAt": "2026-12-12T15:01:31Z",
+      "owner": "Game & UX Designer",
+      "key": "8290307a86816ccd",
+      "stage": "Design"
+    },
     {
       "title": "Show the shared Island lesson",
       "role": "Gameplay engineering",
