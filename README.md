@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> First-player experience · New features are on hold for release QA
+> Native mobile production · New features are on hold for release QA
 >
-> Last check-in **12 Dec 2026, 11:40 Yerevan**.
-> Next check-in due by **12 Dec 2026, 11:55 Yerevan**.
+> Last check-in **12 Dec 2026, 11:41 Yerevan**.
+> Next check-in due by **12 Dec 2026, 11:56 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,33 +18,35 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**2** active · **0** queued · **36** completed
+**1** active · **0** queued · **37** completed
 
-- **First-player experience**  
-  Production · Working · 12 Dec 2026, 11:40 Yerevan
-- **Touch controls and accessibility**  
-  Game research · Working · 12 Dec 2026, 11:28 Yerevan
+- **Native mobile production**  
+  Production · Working · 12 Dec 2026, 11:41 Yerevan
 - **Native iPhone build**  
   Mobile interface · In review · 12 Dec 2026, 10:08 Yerevan
 - **Optional rewards and game economy**  
   Mobile studio · In review · 12 Dec 2026, 09:09 Yerevan
+- **First-player experience**  
+  Production · Blocked · 12 Dec 2026, 11:41 Yerevan
+- **Touch controls and accessibility**  
+  Production · Blocked · 12 Dec 2026, 11:41 Yerevan
 - **Readable Ferry Load**  
   Native engineering · Blocked · 12 Dec 2026, 11:34 Yerevan
 - **Native mobile production**  
   Mobile interface · Blocked · 12 Dec 2026, 11:34 Yerevan
 - **Safe Harbor Browsing**  
   Native engineering · Blocked · 12 Dec 2026, 11:34 Yerevan
-- **Channel Load Check**  
-  Native engineering · Blocked · 12 Dec 2026, 11:34 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 11:40 Yerevan**.
+Latest recorded activity **12 Dec 2026, 11:41 Yerevan**.
 
-- **Dogleg Reach**  
-  Mobile interface · Done · 12 Dec 2026, 11:38 Yerevan
 - **Harbor puzzles and level progression**  
-  Production · Done · 12 Dec 2026, 10:05 Yerevan
+  Production · Done · 12 Dec 2026, 11:41 Yerevan
+- **Dogleg Reach**  
+  Mobile interface · Done · 12 Dec 2026, 11:41 Yerevan
+- **Touch controls and accessibility**  
+  Game research · Done · 12 Dec 2026, 11:41 Yerevan
 - **Recovery and saved progress**  
   Mobile interface · Done · 12 Dec 2026, 09:48 Yerevan
 - **Harbor puzzles and level progression**  
@@ -55,8 +57,6 @@ Latest recorded activity **12 Dec 2026, 11:40 Yerevan**.
   Game research · Done · 12 Dec 2026, 09:05 Yerevan
 - **Harbor puzzles and level progression**  
   Production · Done · 12 Dec 2026, 08:59 Yerevan
-- **Optional rewards and game economy**  
-  Production · Done · 12 Dec 2026, 08:51 Yerevan
 
 ## Playtesting
 

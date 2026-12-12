@@ -1,24 +1,17 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T07:40:26Z",
+  "heartbeatAt": "2026-12-12T07:41:39Z",
   "state": "running",
-  "phase": "First-player experience · New features are on hold for release QA",
+  "phase": "Native mobile production · New features are on hold for release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T07:40:23Z",
+  "lastActivityAt": "2026-12-12T07:41:35Z",
   "current": [
     {
       "id": "",
-      "title": "First-player experience",
+      "title": "Native mobile production",
       "role": "Production",
       "status": "working",
-      "updatedAt": "2026-12-12T07:40:23Z"
-    },
-    {
-      "id": "",
-      "title": "Touch controls and accessibility",
-      "role": "Game research",
-      "status": "working",
-      "updatedAt": "2026-12-12T07:28:30Z"
+      "updatedAt": "2026-12-12T07:41:13Z"
     },
     {
       "id": "",
@@ -33,6 +26,20 @@
       "role": "Mobile studio",
       "status": "in_review",
       "updatedAt": "2026-12-12T05:09:21Z"
+    },
+    {
+      "id": "",
+      "title": "First-player experience",
+      "role": "Production",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T07:41:17Z"
+    },
+    {
+      "id": "",
+      "title": "Touch controls and accessibility",
+      "role": "Production",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T07:41:07Z"
     },
     {
       "id": "",
@@ -54,29 +61,29 @@
       "role": "Native engineering",
       "status": "blocked",
       "updatedAt": "2026-12-12T07:34:33Z"
-    },
-    {
-      "id": "",
-      "title": "Channel Load Check",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T07:34:33Z"
     }
   ],
   "completed": [
     {
       "id": "",
-      "title": "Dogleg Reach",
-      "role": "Mobile interface",
-      "status": "done",
-      "updatedAt": "2026-12-12T07:38:03Z"
-    },
-    {
-      "id": "",
       "title": "Harbor puzzles and level progression",
       "role": "Production",
       "status": "done",
-      "updatedAt": "2026-12-12T06:05:44Z"
+      "updatedAt": "2026-12-12T07:41:35Z"
+    },
+    {
+      "id": "",
+      "title": "Dogleg Reach",
+      "role": "Mobile interface",
+      "status": "done",
+      "updatedAt": "2026-12-12T07:41:29Z"
+    },
+    {
+      "id": "",
+      "title": "Touch controls and accessibility",
+      "role": "Game research",
+      "status": "done",
+      "updatedAt": "2026-12-12T07:41:07Z"
     },
     {
       "id": "",
@@ -112,20 +119,13 @@
       "role": "Production",
       "status": "done",
       "updatedAt": "2026-12-12T04:59:42Z"
-    },
-    {
-      "id": "",
-      "title": "Optional rewards and game economy",
-      "role": "Production",
-      "status": "done",
-      "updatedAt": "2026-12-12T04:51:18Z"
     }
   ],
   "counts": {
-    "active": 2,
+    "active": 1,
     "queued": 0,
     "blocked": 24,
-    "completed": 36
+    "completed": 37
   },
   "staleAfterSeconds": 900
 }
