@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T05:07:50Z",
+  "heartbeatAt": "2026-12-12T05:09:05Z",
   "state": "idle",
-  "phase": "Waiting for release repair or independent iPhone QA",
+  "phase": "Native iPhone input is reserved; waiting for a release handoff",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T05:01:37Z",
+  "lastActivityAt": "2026-12-12T05:08:24Z",
   "current": [
     {
       "id": "",
@@ -12,6 +12,13 @@
       "role": "Mobile interface",
       "status": "todo",
       "updatedAt": "2026-12-11T22:13:35Z"
+    },
+    {
+      "id": "",
+      "title": "Readable text after returning to the game",
+      "role": "Playtest and QA",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T05:08:24Z"
     },
     {
       "id": "",
@@ -26,13 +33,6 @@
       "role": "Playtest and QA",
       "status": "blocked",
       "updatedAt": "2026-12-12T05:00:26Z"
-    },
-    {
-      "id": "",
-      "title": "Readable text after returning to the game",
-      "role": "Playtest and QA",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T04:58:11Z"
     },
     {
       "id": "",

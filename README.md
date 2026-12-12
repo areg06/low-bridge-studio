@@ -3,10 +3,10 @@
 > [!NOTE]
 > **Studio is idle**
 >
-> Waiting for release repair or independent iPhone QA
+> Native iPhone input is reserved; waiting for a release handoff
 >
-> Last check-in **12 Dec 2026, 09:07 Yerevan**.
-> Next check-in due by **12 Dec 2026, 09:22 Yerevan**.
+> Last check-in **12 Dec 2026, 09:09 Yerevan**.
+> Next check-in due by **12 Dec 2026, 09:24 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -22,12 +22,12 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 - **Touch controls and accessibility**  
   Mobile interface · Todo · 12 Dec 2026, 02:13 Yerevan
+- **Readable text after returning to the game**  
+  Playtest and QA · Blocked · 12 Dec 2026, 09:08 Yerevan
 - **Native mobile production**  
   Game design · Blocked · 12 Dec 2026, 09:01 Yerevan
 - **Undo Receipt**  
   Playtest and QA · Blocked · 12 Dec 2026, 09:00 Yerevan
-- **Readable text after returning to the game**  
-  Playtest and QA · Blocked · 12 Dec 2026, 08:58 Yerevan
 - **[Director’s mobile request](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Production · Blocked · 12 Dec 2026, 08:55 Yerevan
 - **Channel Load Check**  
@@ -39,7 +39,7 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 09:01 Yerevan**.
+Latest recorded activity **12 Dec 2026, 09:08 Yerevan**.
 
 - **Readable text after returning to the game**  
   Production · Done · 12 Dec 2026, 01:16 Yerevan
