@@ -1,11 +1,18 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T15:52:28Z",
+  "heartbeatAt": "2026-12-12T15:53:39Z",
   "state": "running",
-  "phase": "Native mobile production · Automatic installs await release QA",
+  "phase": "Native iPhone build · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T15:52:14Z",
+  "lastActivityAt": "2026-12-12T15:53:33Z",
   "current": [
+    {
+      "id": "",
+      "title": "Native iPhone build",
+      "role": "Native engineering",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:53:33Z"
+    },
     {
       "id": "",
       "title": "Native mobile production",
@@ -19,13 +26,6 @@
       "role": "Game research",
       "status": "working",
       "updatedAt": "2026-12-12T15:50:19Z"
-    },
-    {
-      "id": "",
-      "title": "Native iPhone build",
-      "role": "Native engineering",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T15:50:17Z"
     },
     {
       "id": "",
@@ -199,13 +199,22 @@
     "installedAt": "2026-12-12T15:23:19Z"
   },
   "counts": {
-    "active": 2,
+    "active": 3,
     "queued": 0,
     "blocked": 28,
     "completed": 62
   },
   "staleAfterSeconds": 900,
   "board": [
+    {
+      "title": "Native iPhone build",
+      "role": "Native engineering",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:53:33Z",
+      "owner": "Unity Developer",
+      "key": "632ad6319f0f7b7e",
+      "stage": "Build"
+    },
     {
       "title": "A clearer chapter map",
       "role": "Production",
@@ -286,15 +295,6 @@
       "owner": "Mobile UI & Accessibility Developer",
       "key": "0a0ade7990093aa5",
       "stage": "Interface"
-    },
-    {
-      "title": "Native iPhone build",
-      "role": "Native engineering",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T15:50:17Z",
-      "owner": "Unity Developer",
-      "key": "632ad6319f0f7b7e",
-      "stage": "Build"
     },
     {
       "title": "Harbor puzzles and level progression",
