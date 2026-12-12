@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T16:15:13Z",
+  "heartbeatAt": "2026-12-12T16:18:34Z",
   "state": "running",
   "phase": "Show the shared Island lesson · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T16:14:58Z",
+  "lastActivityAt": "2026-12-12T16:18:21Z",
   "current": [
     {
       "id": "",
@@ -12,13 +12,6 @@
       "role": "Native engineering",
       "status": "working",
       "updatedAt": "2026-12-12T16:14:58Z"
-    },
-    {
-      "id": "",
-      "title": "Boarding and passenger feedback",
-      "role": "Mobile interface",
-      "status": "working",
-      "updatedAt": "2026-12-12T16:01:18Z"
     },
     {
       "id": "",
@@ -62,6 +55,13 @@
       "id": "",
       "title": "Native mobile production",
       "role": "Mobile interface",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T16:05:19Z"
+    },
+    {
+      "id": "",
+      "title": "Channel Load Check",
+      "role": "Native engineering",
       "status": "blocked",
       "updatedAt": "2026-12-12T16:05:19Z"
     }
@@ -136,6 +136,13 @@
   "completed": [
     {
       "id": "",
+      "title": "Boarding and passenger feedback",
+      "role": "Mobile interface",
+      "status": "done",
+      "updatedAt": "2026-12-12T16:18:21Z"
+    },
+    {
+      "id": "",
       "title": "Native mobile production",
       "role": "Mobile interface",
       "status": "done",
@@ -182,13 +189,6 @@
       "role": "Mobile studio",
       "status": "done",
       "updatedAt": "2026-12-12T15:43:14Z"
-    },
-    {
-      "id": "",
-      "title": "Ferry boarding and selection motion",
-      "role": "Game design",
-      "status": "done",
-      "updatedAt": "2026-12-12T15:36:24Z"
     }
   ],
   "runtime": {
@@ -199,13 +199,22 @@
     "installedAt": "2026-12-12T15:23:19Z"
   },
   "counts": {
-    "active": 2,
+    "active": 1,
     "queued": 1,
     "blocked": 28,
-    "completed": 64
+    "completed": 65
   },
   "staleAfterSeconds": 900,
   "board": [
+    {
+      "title": "Boarding and passenger feedback",
+      "role": "Mobile interface",
+      "status": "done",
+      "updatedAt": "2026-12-12T16:18:21Z",
+      "owner": "Mobile UI & Accessibility Developer",
+      "key": "b3af4ee030f40034",
+      "stage": "Interface"
+    },
     {
       "title": "Show the shared Island lesson",
       "role": "Native engineering",
@@ -288,15 +297,6 @@
       "owner": "Game & UX Designer",
       "key": "8290307a86816ccd",
       "stage": "Design"
-    },
-    {
-      "title": "Boarding and passenger feedback",
-      "role": "Mobile interface",
-      "status": "working",
-      "updatedAt": "2026-12-12T16:01:18Z",
-      "owner": "Mobile UI & Accessibility Developer",
-      "key": "b3af4ee030f40034",
-      "stage": "Interface"
     },
     {
       "title": "Native mobile production",

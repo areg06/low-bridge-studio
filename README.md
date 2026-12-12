@@ -5,8 +5,8 @@
 >
 > Show the shared Island lesson · Automatic installs await release QA
 >
-> Last check-in **12 Dec 2026, 20:15 Yerevan**.
-> Next check-in due by **12 Dec 2026, 20:30 Yerevan**.
+> Last check-in **12 Dec 2026, 20:18 Yerevan**.
+> Next check-in due by **12 Dec 2026, 20:33 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,12 +18,10 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**2** active · **1** queued · **64** completed
+**1** active · **1** queued · **65** completed
 
 - **Show the shared Island lesson**  
   Native engineering · Working · 12 Dec 2026, 20:14 Yerevan
-- **Boarding and passenger feedback**  
-  Mobile interface · Working · 12 Dec 2026, 20:01 Yerevan
 - **Native iPhone build**  
   Native engineering · Todo · 12 Dec 2026, 20:04 Yerevan
 - **[First-player experience](https://github.com/areg06/low-bridge-studio/issues/4)**  
@@ -36,11 +34,15 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
   Game design · Blocked · 12 Dec 2026, 20:05 Yerevan
 - **Native mobile production**  
   Mobile interface · Blocked · 12 Dec 2026, 20:05 Yerevan
+- **Channel Load Check**  
+  Native engineering · Blocked · 12 Dec 2026, 20:05 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 20:14 Yerevan**.
+Latest recorded activity **12 Dec 2026, 20:18 Yerevan**.
 
+- **Boarding and passenger feedback**  
+  Mobile interface · Done · 12 Dec 2026, 20:18 Yerevan
 - **Native mobile production**  
   Mobile interface · Done · 12 Dec 2026, 20:01 Yerevan
 - **Readable Ferry Load**  
@@ -55,8 +57,6 @@ Latest recorded activity **12 Dec 2026, 20:14 Yerevan**.
   Production · Done · 12 Dec 2026, 19:45 Yerevan
 - **Recovery and saved progress**  
   Mobile studio · Done · 12 Dec 2026, 19:43 Yerevan
-- **Ferry boarding and selection motion**  
-  Game design · Done · 12 Dec 2026, 19:36 Yerevan
 
 ## Playtesting
 
