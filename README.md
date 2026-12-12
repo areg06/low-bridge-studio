@@ -5,8 +5,8 @@
 >
 > Building the native iPhone app · Automatic installs await release QA
 >
-> Last check-in **12 Dec 2026, 15:04 Yerevan**.
-> Next check-in due by **12 Dec 2026, 15:19 Yerevan**.
+> Last check-in **12 Dec 2026, 15:05 Yerevan**.
+> Next check-in due by **12 Dec 2026, 15:20 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,28 +18,28 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**1** active · **0** queued · **51** completed
+**2** active · **0** queued · **51** completed
 
+- **Undo the first pickup**  
+  Mobile interface · Working · 12 Dec 2026, 15:04 Yerevan
 - **[First-player experience](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Native engineering · Working · 12 Dec 2026, 15:03 Yerevan
-- **Undo the first pickup**  
-  Mobile interface · Awaiting worker · 12 Dec 2026, 15:03 Yerevan
 - **Recover the red ferry**  
   Native engineering · In review · 12 Dec 2026, 15:03 Yerevan
 - **[Optional rewards and game economy](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Mobile studio · In review · 12 Dec 2026, 13:28 Yerevan
 - **[Tap the pickup or finish marker](https://github.com/areg06/low-bridge-studio/issues/5)**  
   Game design · In review · 12 Dec 2026, 12:20 Yerevan
-- **Choose the next harbor improvement**  
-  Game design · Blocked · 12 Dec 2026, 14:50 Yerevan
-- **Safe Harbor Browsing**  
-  Native engineering · Blocked · 12 Dec 2026, 14:50 Yerevan
+- **Native mobile production**  
+  Mobile interface · Blocked · 12 Dec 2026, 15:05 Yerevan
+- **Channel Load Check**  
+  Native engineering · Blocked · 12 Dec 2026, 15:05 Yerevan
 - **Readable Ferry Load**  
-  Native engineering · Blocked · 12 Dec 2026, 14:50 Yerevan
+  Native engineering · Blocked · 12 Dec 2026, 15:05 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 15:03 Yerevan**.
+Latest recorded activity **12 Dec 2026, 15:05 Yerevan**.
 
 - **[Native iPhone build](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Mobile interface · Done · 12 Dec 2026, 14:34 Yerevan

@@ -1,11 +1,18 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T11:04:26Z",
+  "heartbeatAt": "2026-12-12T11:05:40Z",
   "state": "running",
   "phase": "Building the native iPhone app · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T11:03:40Z",
+  "lastActivityAt": "2026-12-12T11:05:10Z",
   "current": [
+    {
+      "id": "",
+      "title": "Undo the first pickup",
+      "role": "Mobile interface",
+      "status": "working",
+      "updatedAt": "2026-12-12T11:04:40Z"
+    },
     {
       "id": "",
       "title": "First-player experience",
@@ -13,13 +20,6 @@
       "status": "working",
       "updatedAt": "2026-12-12T11:03:40Z",
       "githubIssue": 4
-    },
-    {
-      "id": "",
-      "title": "Undo the first pickup",
-      "role": "Mobile interface",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T11:03:40Z"
     },
     {
       "id": "",
@@ -46,24 +46,24 @@
     },
     {
       "id": "",
-      "title": "Choose the next harbor improvement",
-      "role": "Game design",
+      "title": "Native mobile production",
+      "role": "Mobile interface",
       "status": "blocked",
-      "updatedAt": "2026-12-12T10:50:08Z"
+      "updatedAt": "2026-12-12T11:05:10Z"
     },
     {
       "id": "",
-      "title": "Safe Harbor Browsing",
+      "title": "Channel Load Check",
       "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-12T10:50:08Z"
+      "updatedAt": "2026-12-12T11:05:10Z"
     },
     {
       "id": "",
       "title": "Readable Ferry Load",
       "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-12T10:50:08Z"
+      "updatedAt": "2026-12-12T11:05:10Z"
     }
   ],
   "upNext": [
@@ -99,7 +99,7 @@
       "title": "Choose the next harbor improvement",
       "role": "Game design",
       "status": "blocked",
-      "updatedAt": "2026-12-12T10:50:08Z",
+      "updatedAt": "2026-12-12T11:05:09Z",
       "summary": "Game design reviews player friction and prepares one proposal for the next implementation handoff."
     },
     {
@@ -122,8 +122,8 @@
       "id": "",
       "title": "Undo the first pickup",
       "role": "Mobile interface",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T11:03:40Z",
+      "status": "working",
+      "updatedAt": "2026-12-12T11:04:40Z",
       "summary": "Mobile interface engineering implements the on-screen change."
     }
   ],
@@ -198,7 +198,7 @@
     "installedTitle": "See the shortest route"
   },
   "counts": {
-    "active": 1,
+    "active": 2,
     "queued": 0,
     "blocked": 23,
     "completed": 51
