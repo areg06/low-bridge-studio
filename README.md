@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> Show the shared Island lesson · Automatic installs await release QA
+> Native iPhone build · Automatic installs await release QA
 >
-> Last check-in **12 Dec 2026, 20:18 Yerevan**.
-> Next check-in due by **12 Dec 2026, 20:33 Yerevan**.
+> Last check-in **12 Dec 2026, 20:19 Yerevan**.
+> Next check-in due by **12 Dec 2026, 20:34 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,18 +18,18 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**1** active · **1** queued · **65** completed
+**1** active · **0** queued · **65** completed
 
-- **Show the shared Island lesson**  
-  Native engineering · Working · 12 Dec 2026, 20:14 Yerevan
 - **Native iPhone build**  
-  Native engineering · Todo · 12 Dec 2026, 20:04 Yerevan
+  Native engineering · Working · 12 Dec 2026, 20:19 Yerevan
 - **[First-player experience](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Native engineering · Awaiting worker · 12 Dec 2026, 19:05 Yerevan
 - **[Optional rewards and game economy](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Mobile studio · In review · 12 Dec 2026, 13:28 Yerevan
 - **[Tap the pickup or finish marker](https://github.com/areg06/low-bridge-studio/issues/5)**  
   Game design · In review · 12 Dec 2026, 12:20 Yerevan
+- **Show the shared Island lesson**  
+  Native engineering · Blocked · 12 Dec 2026, 20:19 Yerevan
 - **Choose the next harbor improvement**  
   Game design · Blocked · 12 Dec 2026, 20:05 Yerevan
 - **Native mobile production**  
@@ -39,7 +39,7 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 20:18 Yerevan**.
+Latest recorded activity **12 Dec 2026, 20:19 Yerevan**.
 
 - **Boarding and passenger feedback**  
   Mobile interface · Done · 12 Dec 2026, 20:18 Yerevan

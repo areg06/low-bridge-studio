@@ -1,24 +1,17 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T16:18:34Z",
+  "heartbeatAt": "2026-12-12T16:19:45Z",
   "state": "running",
-  "phase": "Show the shared Island lesson · Automatic installs await release QA",
+  "phase": "Native iPhone build · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T16:18:21Z",
+  "lastActivityAt": "2026-12-12T16:19:40Z",
   "current": [
-    {
-      "id": "",
-      "title": "Show the shared Island lesson",
-      "role": "Native engineering",
-      "status": "working",
-      "updatedAt": "2026-12-12T16:14:58Z"
-    },
     {
       "id": "",
       "title": "Native iPhone build",
       "role": "Native engineering",
-      "status": "todo",
-      "updatedAt": "2026-12-12T16:04:56Z"
+      "status": "working",
+      "updatedAt": "2026-12-12T16:19:40Z"
     },
     {
       "id": "",
@@ -43,6 +36,13 @@
       "status": "in_review",
       "updatedAt": "2026-12-12T08:20:11Z",
       "githubIssue": 5
+    },
+    {
+      "id": "",
+      "title": "Show the shared Island lesson",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T16:19:27Z"
     },
     {
       "id": "",
@@ -120,8 +120,8 @@
       "id": "",
       "title": "Show the shared Island lesson",
       "role": "Native engineering",
-      "status": "working",
-      "updatedAt": "2026-12-12T16:14:58Z",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T16:19:27Z",
       "summary": "Engineering integrates the approved player change."
     },
     {
@@ -200,12 +200,31 @@
   },
   "counts": {
     "active": 1,
-    "queued": 1,
-    "blocked": 28,
+    "queued": 0,
+    "blocked": 29,
     "completed": 65
   },
   "staleAfterSeconds": 900,
   "board": [
+    {
+      "title": "Native iPhone build",
+      "role": "Native engineering",
+      "status": "working",
+      "updatedAt": "2026-12-12T16:19:40Z",
+      "owner": "Unity Developer",
+      "key": "632ad6319f0f7b7e",
+      "stage": "Build"
+    },
+    {
+      "title": "Show the shared Island lesson",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T16:19:27Z",
+      "owner": "Unity Developer",
+      "key": "1637dc775966c945",
+      "stage": "Build",
+      "summary": "Engineering integrates the approved player change."
+    },
     {
       "title": "Boarding and passenger feedback",
       "role": "Mobile interface",
@@ -214,16 +233,6 @@
       "owner": "Mobile UI & Accessibility Developer",
       "key": "b3af4ee030f40034",
       "stage": "Interface"
-    },
-    {
-      "title": "Show the shared Island lesson",
-      "role": "Native engineering",
-      "status": "working",
-      "updatedAt": "2026-12-12T16:14:58Z",
-      "owner": "Unity Developer",
-      "key": "1637dc775966c945",
-      "stage": "Build",
-      "summary": "Engineering integrates the approved player change."
     },
     {
       "title": "Choose the next harbor improvement",
@@ -279,15 +288,6 @@
       "owner": "Mobile UI & Accessibility Developer",
       "key": "0a0ade7990093aa5",
       "stage": "Interface"
-    },
-    {
-      "title": "Native iPhone build",
-      "role": "Native engineering",
-      "status": "todo",
-      "updatedAt": "2026-12-12T16:04:56Z",
-      "owner": "Unity Developer",
-      "key": "632ad6319f0f7b7e",
-      "stage": "Build"
     },
     {
       "title": "Native mobile production",
