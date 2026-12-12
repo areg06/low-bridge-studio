@@ -1,11 +1,18 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T08:24:00Z",
+  "heartbeatAt": "2026-12-12T08:25:11Z",
   "state": "running",
-  "phase": "Harbor puzzles and level progression · Automatic installs await release QA",
+  "phase": "Building the native iPhone app · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T08:21:47Z",
+  "lastActivityAt": "2026-12-12T08:24:45Z",
   "current": [
+    {
+      "id": "",
+      "title": "Show one crossing left",
+      "role": "Native engineering",
+      "status": "working",
+      "updatedAt": "2026-12-12T08:24:45Z"
+    },
     {
       "id": "",
       "title": "Harbor puzzles and level progression",
@@ -13,13 +20,6 @@
       "status": "working",
       "updatedAt": "2026-12-12T08:21:47Z",
       "githubIssue": 5
-    },
-    {
-      "id": "",
-      "title": "Show one crossing left",
-      "role": "Native engineering",
-      "status": "working",
-      "updatedAt": "2026-12-12T08:21:37Z"
     },
     {
       "id": "",
@@ -110,7 +110,7 @@
       "title": "Show one crossing left",
       "role": "Native engineering",
       "status": "working",
-      "updatedAt": "2026-12-12T08:21:37Z",
+      "updatedAt": "2026-12-12T08:24:45Z",
       "summary": "Engineering integrates the approved player change."
     },
     {
@@ -194,7 +194,7 @@
   ],
   "runtime": {
     "service": "online",
-    "build": "idle",
+    "build": "building",
     "nativeInput": "available",
     "installation": "awaiting_qa",
     "installedAt": "2026-12-12T08:12:54Z",

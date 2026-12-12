@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> Harbor puzzles and level progression · Automatic installs await release QA
+> Building the native iPhone app · Automatic installs await release QA
 >
-> Last check-in **12 Dec 2026, 12:24 Yerevan**.
-> Next check-in due by **12 Dec 2026, 12:39 Yerevan**.
+> Last check-in **12 Dec 2026, 12:25 Yerevan**.
+> Next check-in due by **12 Dec 2026, 12:40 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -20,10 +20,10 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 **3** active · **2** queued · **42** completed
 
+- **Show one crossing left**  
+  Native engineering · Working · 12 Dec 2026, 12:24 Yerevan
 - **[Harbor puzzles and level progression](https://github.com/areg06/low-bridge-studio/issues/5)**  
   Production · Working · 12 Dec 2026, 12:21 Yerevan
-- **Show one crossing left**  
-  Native engineering · Working · 12 Dec 2026, 12:21 Yerevan
 - **Recover the red ferry**  
   Mobile interface · Working · 12 Dec 2026, 12:19 Yerevan
 - **[Native iPhone build](https://github.com/areg06/low-bridge-studio/issues/4)**  
@@ -39,7 +39,7 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 12:21 Yerevan**.
+Latest recorded activity **12 Dec 2026, 12:24 Yerevan**.
 
 - **[Native mobile production](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Production · Done · 12 Dec 2026, 12:21 Yerevan
