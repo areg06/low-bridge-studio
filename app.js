@@ -118,6 +118,11 @@ function render(data, tasksChanged) {
   if (runtime.build === "building") signals.push("iPhone build compiling");
   if (runtime.nativeInput === "reserved") signals.push("iPhone test lane reserved");
   if (runtime.installation === "awaiting_qa") signals.push("installation awaits QA");
+  const installed = timestamp(runtime.installedAt);
+  if (installed !== null) {
+    const releaseTitle = typeof runtime.installedTitle === "string" ? " · "+runtime.installedTitle : "";
+    signals.push("Last installed on iPhone simulator "+displayDate.format(installed)+releaseTitle);
+  }
   $("native-runtime").textContent = signals.join(" · ");
   renderTasks("current", data.current);
   renderTasks("completed", data.completed);
