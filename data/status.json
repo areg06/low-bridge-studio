@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T16:22:40Z",
-  "state": "idle",
-  "phase": "Waiting for release repair or independent iPhone QA",
+  "heartbeatAt": "2026-12-12T16:23:53Z",
+  "state": "running",
+  "phase": "Boarding and passenger feedback · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T16:22:13Z",
+  "lastActivityAt": "2026-12-12T16:22:53Z",
   "current": [
     {
       "id": "",
       "title": "Boarding and passenger feedback",
       "role": "Native engineering",
-      "status": "todo",
-      "updatedAt": "2026-12-12T16:20:03Z"
+      "status": "working",
+      "updatedAt": "2026-12-12T16:22:53Z"
     },
     {
       "id": "",
@@ -199,13 +199,22 @@
     "installedAt": "2026-12-12T15:23:19Z"
   },
   "counts": {
-    "active": 0,
-    "queued": 1,
+    "active": 1,
+    "queued": 0,
     "blocked": 29,
     "completed": 66
   },
   "staleAfterSeconds": 900,
   "board": [
+    {
+      "title": "Boarding and passenger feedback",
+      "role": "Native engineering",
+      "status": "working",
+      "updatedAt": "2026-12-12T16:22:53Z",
+      "owner": "Unity Developer",
+      "key": "fccefc7457c13546",
+      "stage": "Build"
+    },
     {
       "title": "Native iPhone build",
       "role": "Native engineering",
@@ -269,15 +278,6 @@
       "owner": "Mobile UI & Accessibility Developer",
       "key": "0a0ade7990093aa5",
       "stage": "Interface"
-    },
-    {
-      "title": "Boarding and passenger feedback",
-      "role": "Native engineering",
-      "status": "todo",
-      "updatedAt": "2026-12-12T16:20:03Z",
-      "owner": "Unity Developer",
-      "key": "fccefc7457c13546",
-      "stage": "Build"
     },
     {
       "title": "Show the shared Island lesson",
