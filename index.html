@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#124d48">
   <meta name="description" content="Follow Low Bridge's iPhone development studio, see what the team is working on, and send a task or suggestion.">
-  <title>Low Bridge — Studio watch</title>
+  <title>Low Bridge — Studio board</title>
   <link rel="stylesheet" href="./styles.css">
   <script src="./app.js" defer></script>
 </head>
@@ -13,28 +13,24 @@
 <a class="skip" href="#main">Skip to studio activity</a>
 <header class="nav frame">
   <a class="identity" href="./" aria-label="Low Bridge studio home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><strong>Low Bridge</strong><span class="word-studio">Studio</span></a>
-  <nav aria-label="Studio navigation"><a href="#up-next">Up next</a><a href="https://github.com/areg06/low-bridge-studio/issues">Requests <span aria-hidden="true">↗</span></a></nav>
+  <nav aria-label="Studio navigation"><a href="#board" aria-current="page">Board</a><a href="#up-next">Up next</a><a href="https://github.com/areg06/low-bridge-studio/issues">Requests <span aria-hidden="true">↗</span></a></nav>
 </header>
 <main class="frame" id="main">
-  <section class="hero" aria-labelledby="page-title">
-    <div class="hero-copy">
-      <p class="kicker"><span class="dash"></span> Mobile game development</p>
-      <h1 id="page-title">Studio watch<span>.</span></h1>
-      <div class="signal" role="status"><span class="lamp" id="lamp"></span><strong id="signal-title">Checking studio status</strong></div>
-      <p class="phase" id="phase">Looking for the latest update from the studio.</p>
-    </div>
-    <div class="harbor" aria-hidden="true">
-      <div class="sun"></div><div class="headland far"></div><div class="headland near"></div>
-      <div class="light-house"><i class="tower-foot"></i><i class="tower-body"></i><i class="tower-door"></i><i class="balcony"></i><i class="lantern"></i><i class="roof"></i><i class="spire"></i></div>
-      <div class="sea"></div><div class="reflection"></div><span class="art-line"></span>
-    </div>
+  <section class="board-heading" aria-labelledby="page-title">
+    <div><p class="kicker"><span class="dash"></span> iPhone development</p><h1 id="page-title">Studio board<span>.</span></h1></div>
+    <div class="check-in"><div class="signal" role="status"><span class="lamp" id="lamp"></span><strong id="signal-title">Connecting to the studio</strong></div>
+      <p class="phase" id="phase">Waiting for a check-in.</p><p class="check-time">Last sync <time id="heartbeat">—</time></p></div>
   </section>
-  <div class="telemetry" aria-label="Latest studio updates">
-    <div><p class="label">Last check-in</p><strong id="heartbeat">Awaiting signal</strong><small id="heartbeat-time">—</small></div>
-    <div><p class="label">Latest activity</p><strong id="activity">Awaiting update</strong><small id="activity-time">—</small></div>
-    <div><p class="label">Production queue</p><strong id="queue">—</strong><small id="totals">Awaiting counts</small></div>
-  </div>
-  <p class="notice" id="fetch-notice" hidden></p>
+  <section id="board" class="board" aria-label="Live task board">
+    <div class="board-tools">
+      <div class="working-strip"><strong>Working now</strong><div id="workers" aria-live="polite">Checking activity…</div></div>
+      <div class="board-filters"><label class="owner-filter">Owner <select id="owner"><option value="">Everyone</option></select></label>
+      <label class="lane-picker">List <select id="lane-select" aria-label="Board list"></select></label>
+      <button id="refresh" type="button" aria-label="Refresh board" title="Refresh board">↻</button></div>
+    </div>
+    <p class="notice" id="fetch-notice" hidden></p>
+    <div id="lanes" class="lanes" tabindex="0" aria-label="Task lists"><p class="waiting">Loading tasks…</p></div>
+  </section>
   <section class="requests" aria-labelledby="requests-title">
     <div><h2 id="requests-title">Send the studio a task</h2><p>Director requests enter production. Visitor suggestions go to the director for review.</p></div>
     <div class="actions"><a class="button" href="https://github.com/areg06/low-bridge-studio/issues/new?template=task.yml">Give a task <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/areg06/low-bridge-studio/issues?q=is%3Aissue%20is%3Aopen">Open requests <span aria-hidden="true">↗</span></a></div>
@@ -44,10 +40,6 @@
     <ul id="up-next-list"><li class="empty">Waiting for the next studio update.</li></ul>
     <p class="runtime-line" id="native-runtime" aria-live="polite"></p>
   </section>
-  <div class="work-columns">
-    <section class="log" aria-labelledby="current-title"><div class="log-heading"><span class="rule-icon working" aria-hidden="true"></span><h2 id="current-title">Current work</h2><span class="count" id="current-count">—</span></div><ul id="current-list"><li class="empty">Waiting for the studio update.</li></ul></section>
-    <section class="log" aria-labelledby="completed-title"><div class="log-heading"><span class="rule-icon complete" aria-hidden="true">✓</span><h2 id="completed-title">Recently completed</h2><span class="count" id="completed-count">—</span></div><ul id="completed-list"><li class="empty">Waiting for the studio update.</li></ul></section>
-  </div>
   <section class="report" aria-labelledby="campaign-title"><div><p class="label">iPhone game</p><h2 id="campaign-title">One crossing left</h2><p>Follow the last move at Reedmouth and the two-Undo recovery at Salt Wharf in eight iPhone captures.</p></div><a class="text-link" href="./reports/campaign-walkthrough.html#warning-and-recovery">See the phone captures <span aria-hidden="true">→</span></a></section>
   <section class="report" id="report" hidden><div><p class="label">Playtesting</p><h2>First-player journey</h2><p>Follow a playthrough and see the findings from the native iPhone build.</p></div><a class="text-link" href="./reports/first-player-journey.html">Read the report <span aria-hidden="true">→</span></a></section>
   <section class="report" aria-labelledby="bus-jam-title"><div><p class="label">Comparable-game research</p><h2 id="bus-jam-title">Bus Jam screen map</h2><p>Trace the board, rewards, shop and retry paths in published gameplay footage.</p></div><a class="text-link" href="./reports/bus-jam-interfaces.html">Explore the screen map <span aria-hidden="true">→</span></a></section>

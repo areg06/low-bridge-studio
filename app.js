@@ -31,12 +31,6 @@ const displayDate = new Intl.DateTimeFormat(undefined, {
   month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short"
 });
 
-function renderClock(key, value, now) {
-  const time = timestamp(value);
-  $(key).textContent = shortAge(time, now);
-  $(key + "-time").textContent = time === null ? "No check-in recorded" : displayDate.format(time);
-}
-
 function signal(data, now) {
   const time = timestamp(data.heartbeatAt);
   const limit = Number.isInteger(data.staleAfterSeconds) && data.staleAfterSeconds > 29
@@ -97,19 +91,181 @@ function renderTasks(key, records) {
   list.replaceChildren(fragment);
 }
 
+const lanes = [
+  {id:"active", label:"In progress", empty:"No agents are working on a card."},
+  {id:"queued", label:"Queued", empty:"The queue is clear."},
+  {id:"review", label:"In review", empty:"No handoffs are waiting for review."},
+  {id:"blocked", label:"Blocked", empty:"No blocked tasks."},
+  {id:"done", label:"Done", empty:"No completed tasks yet."}
+];
+const taskStates = {
+  working:["active","Working"], awaiting_worker:["queued","Awaiting worker"],
+  in_progress:["queued","Assigned"], todo:["queued","Ready"], backlog:["queued","Backlog"],
+  in_review:["review","Review"], blocked:["blocked","Blocked"], done:["done","Completed"]
+};
+const ownerStyles = {
+  "Studio Producer":["SP","sand"],"Mobile Gameplay & Levels Developer":["GP","green"],
+  "Mobile UI & Accessibility Developer":["UI","blue"],"Mobile Game UX Designer":["UX","lilac"],
+  "Game & UX Designer":["GD","lilac"],"QA & Playtest Lead":["QA","rose"],
+  "Mobile Games Researcher":["GR","aqua"],"Game Economy & Monetization Designer":["GE","sand"],
+  "Unity Developer":["UD","teal"],"iPhone UX Examiner":["UX","rose"]
+};
+const shown = new Map();
+let boardCards = [];
+let boardSignature;
+let boardSignal;
+let completeBoard = false;
+function element(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+function avatar(name) {
+  const [initials, color] = ownerStyles[name] || [name.split(/\s+/).slice(0,2).map(s => s[0]).join("").toUpperCase(),"neutral"];
+  const span = element("span","avatar " + color,initials);
+  span.setAttribute("aria-hidden","true");
+  return span;
+}
+function initializeLists() {
+  const columns = document.createDocumentFragment();
+  for (const lane of lanes) {
+    $("lane-select").add(new Option(lane.label,lane.id));
+    const section = element("section","lane " + lane.id);
+    section.id = "lane-" + lane.id;
+    section.setAttribute("aria-labelledby","heading-" + lane.id);
+    const header = element("header","lane-head");
+    const label = element("h2","",lane.label);
+    label.id = "heading-" + lane.id;
+    const count = element("span","lane-count","—");
+    header.append(label,count);
+    section.append(header,element("ul","cards"),element("div","lane-end"));
+    columns.append(section);
+  }
+  $("lanes").replaceChildren(columns);
+}
+function taskCard(task, open) {
+  const item = element("li","task");
+  const detail = element("details");
+  detail.dataset.key = task.key;
+  detail.open = open;
+  const summary = element("summary");
+  const statusName = task.status === "working" && boardSignal !== "live" ? "Last reported working" : taskStates[task.status][1];
+  const top = element("span","card-top");
+  top.append(element("span","card-stage",task.stage || statusName),element("span","chevron","⌄"));
+  top.lastChild.setAttribute("aria-hidden","true");
+  const title = element("strong","card-title",task.title);
+  const owner = element("span","card-owner");
+  owner.append(avatar(task.owner),element("span","",task.owner));
+  summary.append(top,title,owner);
+  detail.append(summary);
+  const extra = element("div","card-detail");
+  extra.append(element("p","",statusName));
+  if (task.summary) extra.append(element("p","",task.summary));
+  const time = timestamp(task.updatedAt);
+  if (time !== null) {
+    const stamp = element("time","","Updated " + displayDate.format(time));
+    stamp.dateTime = task.updatedAt; extra.append(stamp);
+  }
+  if (Number.isSafeInteger(task.githubIssue) && task.githubIssue > 0) {
+    const link = element("a","","Open request #" + task.githubIssue + " ↗");
+    link.href = "https://github.com/areg06/low-bridge-studio/issues/" + task.githubIssue;
+    extra.append(link);
+  }
+  detail.append(extra); item.append(detail); return item;
+}
+function renderLists() {
+  const pick = $("owner").value;
+  const focus = document.activeElement;
+  const focusKey = focus?.closest("details")?.dataset.key;
+  const focusLane = focus?.closest(".lane")?.id;
+  const open = new Set([...$("lanes").querySelectorAll("details[open]")].map(el => el.dataset.key));
+  for (const lane of lanes) {
+    const section = $("lane-" + lane.id);
+    const tasks = boardCards.filter(t => taskStates[t.status][0] === lane.id && (!pick || t.owner === pick));
+    section.querySelector(".lane-count").textContent = String(tasks.length);
+    const limit = shown.get(lane.id) || 6;
+    const list = section.querySelector("ul");
+    list.replaceChildren(...tasks.slice(0,limit).map(t => taskCard(t,open.has(t.key))));
+    if (!tasks.length) {
+      const empty = pick ? "No matching tasks." : lane.empty;
+      list.append(element("li","empty-card",!completeBoard && !boardCards.length ? "Awaiting studio data." : empty));
+    }
+    const footer = section.querySelector(".lane-end");
+    footer.replaceChildren();
+    if (tasks.length > limit) {
+      const more = element("button","show-more","Show more (" + (tasks.length-limit) + ")");
+      more.type = "button";
+      more.onclick = () => {
+        shown.set(lane.id,limit+8); renderLists();
+        list.children[limit]?.querySelector("summary")?.focus({preventScroll:true});
+      };
+      footer.append(more);
+    }
+  }
+  if (focusKey) {
+    const card = [...$("lanes").querySelectorAll("details")].find(el => el.dataset.key === focusKey);
+    card?.querySelector(focus.tagName === "A" ? "a" : "summary")?.focus({preventScroll:true});
+  } else if (focusLane && focus.classList.contains("show-more")) {
+    $(focusLane).querySelector(".show-more")?.focus({preventScroll:true});
+  }
+}
+function updateBoard(data, state) {
+  const all = Array.isArray(data.board);
+  const input = all ? data.board : [...(data.current || []),...(data.completed || [])];
+  const signature = JSON.stringify([all,input,state]);
+  if (boardSignature === signature) return;
+  boardSignature = signature; boardSignal = state; completeBoard = all;
+  boardCards = input.filter(t => t && Object.hasOwn(taskStates,t.status) && typeof t.title === "string").map((t,i) => ({
+    ...t, key:t.key || "snapshot-" + i, owner:t.owner || t.role || "Unassigned"
+  }));
+  const owners = [...new Set(boardCards.map(t => t.owner))].sort();
+  const filter = $("owner"), previous = filter.value;
+  filter.replaceChildren(new Option("Everyone",""),...owners.map(name => new Option(name,name)));
+  if (owners.includes(previous)) filter.value = previous;
+  const workers = $("workers");
+  workers.replaceChildren();
+  if (state === "live") {
+    for (const name of new Set(boardCards.filter(t => t.status === "working").map(t => t.owner))) {
+      const btn = element("button","worker",name);
+      btn.type = "button"; btn.prepend(avatar(name)); btn.title = "Show tasks for " + name;
+      btn.onclick = () => { filter.value = name; shown.clear(); renderLists(); };
+      workers.append(btn);
+    }
+  }
+  if (!workers.childElementCount) workers.textContent = state === "idle" ? "No active agents" :
+    state === "halted" ? "Paused" : state === "live" && data.runtime?.build === "building" ? "Native build running" : "No confirmed activity";
+  renderLists();
+}
+initializeLists();
+$("owner").addEventListener("change",() => { shown.clear(); renderLists(); });
+$("lane-select").addEventListener("change",() => {
+  const wrap = $("lanes"), section = $("lane-" + $("lane-select").value);
+  wrap.scrollLeft += section.getBoundingClientRect().left - wrap.getBoundingClientRect().left;
+});
+$("lanes").addEventListener("scroll", () => {
+  const wrap = $("lanes"), left = wrap.getBoundingClientRect().left;
+  const nearest = lanes.reduce((best,lane) =>
+    Math.abs($("lane-" + lane.id).getBoundingClientRect().left - left) <
+    Math.abs($("lane-" + best.id).getBoundingClientRect().left - left) ? lane : best);
+  $("lane-select").value = nearest.id;
+},{passive:true});
+$("refresh").addEventListener("click",refresh);
+
 function render(data, tasksChanged) {
   const now = Date.now();
   const [state,title,phase] = signal(data, now);
   document.body.className = state;
   if ($("signal-title").textContent !== title) $("signal-title").textContent = title;
   $("phase").textContent = phase;
-  renderClock("heartbeat", data.heartbeatAt, now);
-  renderClock("activity", data.lastActivityAt, now);
+  const checked = timestamp(data.heartbeatAt);
+  $("heartbeat").textContent = shortAge(checked,now);
+  if (checked !== null) {
+    $("heartbeat").dateTime = data.heartbeatAt;
+    $("heartbeat").title = displayDate.format(checked);
+  }
+  if (tasksChanged || state !== boardSignal) updateBoard(data,state);
   if (!tasksChanged) return;
-  const count = data.counts || {};
-  const measured = key => Number.isInteger(count[key]) && count[key] >= 0;
-  $("queue").textContent = measured("queued") ? count.queued + " queued" : "Awaiting counts";
-  $("totals").textContent = ["active","completed"].filter(measured).map(key => count[key] + " " + key).join(" · ") || "—";
   renderTasks("up-next", data.upNext);
   const runtime = data.runtime || {};
   const signals = [];
@@ -124,13 +280,11 @@ function render(data, tasksChanged) {
     signals.push("Last installed on iPhone simulator "+displayDate.format(installed)+releaseTitle);
   }
   $("native-runtime").textContent = signals.join(" · ");
-  renderTasks("current", data.current);
-  renderTasks("completed", data.completed);
 }
 
 async function getSnapshot(url, headers = {}) {
   const requestUrl = new URL(url);
-  requestUrl.searchParams.set("v", String(Math.floor(Date.now()/45000)));
+  requestUrl.searchParams.set("v", String(Math.floor(Date.now()/30000)));
   const result = await fetch(requestUrl, {headers,cache:"no-store",signal:AbortSignal.timeout(10000),credentials:"omit"});
   if (!result.ok) throw new Error("Status unavailable");
   const data = await result.json();
@@ -155,11 +309,12 @@ async function checkReport() {
 async function refresh() {
   if (refreshing || document.hidden) return;
   refreshing = true;
+  $("refresh").disabled = true;
   try {
     let data;
     try { data = await getSnapshot(rawStatus); } catch { data = await getSnapshot(fallbackStatus); }
     // GitHub's raw-file CDN can lag an accepted heartbeat. Limit direct repository reads per client.
-    if ((!Array.isArray(data.upNext) || Date.now()-timestamp(data.heartbeatAt)>150000) && Date.now()-lastRepositoryRead>180000) {
+    if ((!Array.isArray(data.board) || Date.now()-timestamp(data.heartbeatAt)>150000) && Date.now()-lastRepositoryRead>180000) {
       lastRepositoryRead = Date.now();
       try {
         const direct = await getSnapshot(repositoryStatus, {Accept:"application/vnd.github.raw+json"});
@@ -181,11 +336,12 @@ async function refresh() {
     $("fetch-notice").hidden = false;
   } finally {
     refreshing = false;
+    $("refresh").disabled = false;
   }
 }
 
 refresh();
 checkReport();
 setInterval(() => { if (snapshot && !document.hidden) render(snapshot, false); }, 10000);
-setInterval(() => { refresh(); if (!document.hidden) checkReport(); }, 45000);
+setInterval(() => { refresh(); if (!document.hidden) checkReport(); }, 30000);
 document.addEventListener("visibilitychange", () => { if (!document.hidden) { refresh(); checkReport(); } });
