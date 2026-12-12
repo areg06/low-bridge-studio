@@ -5,8 +5,8 @@
 >
 > Show the shared Island lesson · Automatic installs await release QA
 >
-> Last check-in **12 Dec 2026, 20:05 Yerevan**.
-> Next check-in due by **12 Dec 2026, 20:20 Yerevan**.
+> Last check-in **12 Dec 2026, 20:10 Yerevan**.
+> Next check-in due by **12 Dec 2026, 20:25 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
