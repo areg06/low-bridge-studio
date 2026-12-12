@@ -1,11 +1,18 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T15:40:50Z",
+  "heartbeatAt": "2026-12-12T15:42:35Z",
   "state": "running",
-  "phase": "Native mobile production · Automatic installs await release QA",
+  "phase": "Native iPhone build · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T15:40:34Z",
+  "lastActivityAt": "2026-12-12T15:42:09Z",
   "current": [
+    {
+      "id": "",
+      "title": "Native iPhone build",
+      "role": "Native engineering",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:42:06Z"
+    },
     {
       "id": "",
       "title": "Native mobile production",
@@ -19,20 +26,6 @@
       "role": "Production",
       "status": "working",
       "updatedAt": "2026-12-12T15:40:27Z"
-    },
-    {
-      "id": "",
-      "title": "Native iPhone build",
-      "role": "Native engineering",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:39:17Z"
-    },
-    {
-      "id": "",
-      "title": "Recovery and saved progress",
-      "role": "Mobile studio",
-      "status": "todo",
-      "updatedAt": "2026-12-12T15:39:18Z"
     },
     {
       "id": "",
@@ -64,6 +57,13 @@
       "role": "Game design",
       "status": "blocked",
       "updatedAt": "2026-12-12T15:40:34Z"
+    },
+    {
+      "id": "",
+      "title": "Harbor puzzles and level progression",
+      "role": "Mobile studio",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T15:39:19Z"
     }
   ],
   "upNext": [
@@ -136,6 +136,13 @@
   "completed": [
     {
       "id": "",
+      "title": "Recovery and saved progress",
+      "role": "Mobile studio",
+      "status": "done",
+      "updatedAt": "2026-12-12T15:42:09Z"
+    },
+    {
+      "id": "",
       "title": "Ferry boarding and selection motion",
       "role": "Game design",
       "status": "done",
@@ -182,13 +189,6 @@
       "role": "Native engineering",
       "status": "done",
       "updatedAt": "2026-12-12T15:11:20Z"
-    },
-    {
-      "id": "",
-      "title": "Show the shared Island lesson",
-      "role": "Gameplay engineering",
-      "status": "done",
-      "updatedAt": "2026-12-12T15:08:08Z"
     }
   ],
   "runtime": {
@@ -200,12 +200,29 @@
   },
   "counts": {
     "active": 3,
-    "queued": 1,
+    "queued": 0,
     "blocked": 31,
-    "completed": 58
+    "completed": 59
   },
   "staleAfterSeconds": 900,
   "board": [
+    {
+      "title": "Recovery and saved progress",
+      "role": "Mobile studio",
+      "status": "done",
+      "updatedAt": "2026-12-12T15:42:09Z",
+      "owner": "Studio team",
+      "key": "c11891839a6d285f"
+    },
+    {
+      "title": "Native iPhone build",
+      "role": "Native engineering",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:42:06Z",
+      "owner": "Unity Developer",
+      "key": "632ad6319f0f7b7e",
+      "stage": "Build"
+    },
     {
       "title": "A clearer chapter map",
       "role": "Game design",
@@ -239,23 +256,6 @@
       "updatedAt": "2026-12-12T15:39:19Z",
       "owner": "Studio team",
       "key": "23c3ca0ace0cb75c"
-    },
-    {
-      "title": "Recovery and saved progress",
-      "role": "Mobile studio",
-      "status": "todo",
-      "updatedAt": "2026-12-12T15:39:18Z",
-      "owner": "Studio team",
-      "key": "c11891839a6d285f"
-    },
-    {
-      "title": "Native iPhone build",
-      "role": "Native engineering",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:39:17Z",
-      "owner": "Unity Developer",
-      "key": "632ad6319f0f7b7e",
-      "stage": "Build"
     },
     {
       "title": "Native mobile production",
