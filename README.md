@@ -5,8 +5,8 @@
 >
 > First-player experience · New features are on hold for release QA
 >
-> Last check-in **12 Dec 2026, 11:38 Yerevan**.
-> Next check-in due by **12 Dec 2026, 11:53 Yerevan**.
+> Last check-in **12 Dec 2026, 11:40 Yerevan**.
+> Next check-in due by **12 Dec 2026, 11:55 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -21,7 +21,7 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 **2** active · **0** queued · **36** completed
 
 - **First-player experience**  
-  Production · Working · 12 Dec 2026, 11:33 Yerevan
+  Production · Working · 12 Dec 2026, 11:40 Yerevan
 - **Touch controls and accessibility**  
   Game research · Working · 12 Dec 2026, 11:28 Yerevan
 - **Native iPhone build**  
@@ -39,7 +39,7 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 11:38 Yerevan**.
+Latest recorded activity **12 Dec 2026, 11:40 Yerevan**.
 
 - **Dogleg Reach**  
   Mobile interface · Done · 12 Dec 2026, 11:38 Yerevan
