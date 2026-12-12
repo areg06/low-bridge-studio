@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T14:57:02Z",
+  "heartbeatAt": "2026-12-12T14:58:27Z",
   "state": "running",
   "phase": "Building the native iPhone app · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T14:56:55Z",
+  "lastActivityAt": "2026-12-12T14:58:10Z",
   "current": [
     {
       "id": "",
@@ -33,7 +33,7 @@
       "title": "Ferry boarding and selection motion",
       "role": "Game design",
       "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T14:56:54Z"
+      "updatedAt": "2026-12-12T14:58:10Z"
     },
     {
       "id": "",
@@ -130,7 +130,7 @@
       "title": "Ferry boarding and selection motion",
       "role": "Game design",
       "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T14:56:54Z",
+      "updatedAt": "2026-12-12T14:58:10Z",
       "summary": "Design is planning how boarding follows the selected ferry, in both normal and Reduce Motion settings."
     }
   ],
@@ -200,8 +200,7 @@
     "build": "building",
     "nativeInput": "reserved",
     "installation": "awaiting_qa",
-    "installedAt": "2026-12-12T08:12:54Z",
-    "installedTitle": "See the shortest route"
+    "installedAt": "2026-12-12T14:58:17Z"
   },
   "counts": {
     "active": 2,
