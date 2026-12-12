@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T14:48:08Z",
-  "state": "idle",
-  "phase": "Waiting for release repair or independent iPhone QA",
+  "heartbeatAt": "2026-12-12T14:49:18Z",
+  "state": "running",
+  "phase": "Undo the first pickup · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T14:47:32Z",
+  "lastActivityAt": "2026-12-12T14:48:25Z",
   "current": [
     {
       "id": "",
       "title": "Undo the first pickup",
       "role": "Native engineering",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T14:47:31Z"
+      "status": "working",
+      "updatedAt": "2026-12-12T14:48:25Z"
     },
     {
       "id": "",
       "title": "Show the shared Island lesson",
       "role": "Gameplay engineering",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T14:47:31Z"
+      "status": "working",
+      "updatedAt": "2026-12-12T14:48:21Z"
     },
     {
       "id": "",
@@ -121,16 +121,16 @@
       "id": "",
       "title": "Undo the first pickup",
       "role": "Native engineering",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T14:47:31Z",
+      "status": "working",
+      "updatedAt": "2026-12-12T14:48:25Z",
       "summary": "Engineering integrates the approved player change."
     },
     {
       "id": "",
       "title": "Show the shared Island lesson",
       "role": "Gameplay engineering",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T14:47:31Z",
+      "status": "working",
+      "updatedAt": "2026-12-12T14:48:21Z",
       "summary": "Gameplay engineering implements the change to play."
     }
   ],
@@ -204,7 +204,7 @@
     "installedTitle": "See the shortest route"
   },
   "counts": {
-    "active": 0,
+    "active": 2,
     "queued": 0,
     "blocked": 27,
     "completed": 52
