@@ -1,11 +1,19 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T08:10:33Z",
+  "heartbeatAt": "2026-12-12T08:11:43Z",
   "state": "running",
-  "phase": "First-player experience · Director installations await QA",
+  "phase": "A replay target on the win screen · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T08:10:22Z",
+  "lastActivityAt": "2026-12-12T08:11:42Z",
   "current": [
+    {
+      "id": "",
+      "title": "A replay target on the win screen",
+      "role": "Game design",
+      "status": "working",
+      "updatedAt": "2026-12-12T08:11:12Z",
+      "githubIssue": 5
+    },
     {
       "id": "",
       "title": "First-player experience",
@@ -23,18 +31,19 @@
     },
     {
       "id": "",
-      "title": "Choose the next harbor improvement",
-      "role": "Game design",
-      "status": "working",
-      "updatedAt": "2026-12-12T08:08:11Z"
-    },
-    {
-      "id": "",
       "title": "Native mobile production",
       "role": "Production",
       "status": "working",
       "updatedAt": "2026-12-12T07:56:26Z",
       "githubIssue": 4
+    },
+    {
+      "id": "",
+      "title": "Tap the pickup or finish marker",
+      "role": "Production",
+      "status": "todo",
+      "updatedAt": "2026-12-12T08:10:54Z",
+      "githubIssue": 5
     },
     {
       "id": "",
@@ -59,14 +68,6 @@
       "status": "todo",
       "updatedAt": "2026-12-12T07:50:17Z",
       "githubIssue": 5
-    },
-    {
-      "id": "",
-      "title": "A replay target on the win screen",
-      "role": "Game design",
-      "status": "in_review",
-      "updatedAt": "2026-12-12T08:08:13Z",
-      "githubIssue": 5
     }
   ],
   "upNext": [
@@ -74,8 +75,8 @@
       "id": "",
       "title": "Tap the pickup or finish marker",
       "role": "Production",
-      "status": "handoff_complete",
-      "updatedAt": "2026-12-12T07:56:25Z",
+      "status": "todo",
+      "updatedAt": "2026-12-12T08:10:54Z",
       "githubIssue": 5,
       "summary": "Tapping the passenger pointer or the finish flag makes the same crossing as tapping its dock."
     },
@@ -83,8 +84,8 @@
       "id": "",
       "title": "A replay target on the win screen",
       "role": "Game design",
-      "status": "in_review",
-      "updatedAt": "2026-12-12T08:08:13Z",
+      "status": "working",
+      "updatedAt": "2026-12-12T08:11:12Z",
       "githubIssue": 5,
       "summary": "After a clear, the win screen gives the player an achievable target for the next voyage."
     },
@@ -101,8 +102,8 @@
       "id": "",
       "title": "Choose the next harbor improvement",
       "role": "Game design",
-      "status": "working",
-      "updatedAt": "2026-12-12T08:08:11Z",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T07:57:31Z",
       "summary": "Game design reviews player friction and prepares one proposal for the next implementation handoff."
     },
     {
@@ -112,12 +113,27 @@
       "status": "working",
       "updatedAt": "2026-12-12T08:08:15Z",
       "summary": "Mobile interface engineering implements the on-screen change."
+    },
+    {
+      "id": "",
+      "title": "Recover the red ferry",
+      "role": "Game design",
+      "status": "handoff_complete",
+      "updatedAt": "2026-12-12T08:06:31Z",
+      "summary": "The design handoff defines the player experience."
     }
   ],
   "completed": [
     {
       "id": "",
       "title": "Choose the next harbor improvement",
+      "role": "Game design",
+      "status": "done",
+      "updatedAt": "2026-12-12T08:10:36Z"
+    },
+    {
+      "id": "",
+      "title": "Recover the red ferry",
       "role": "Game design",
       "status": "done",
       "updatedAt": "2026-12-12T08:06:31Z"
@@ -128,14 +144,6 @@
       "role": "Game design",
       "status": "done",
       "updatedAt": "2026-12-12T07:58:02Z"
-    },
-    {
-      "id": "",
-      "title": "Tap the pickup or finish marker",
-      "role": "Production",
-      "status": "done",
-      "updatedAt": "2026-12-12T07:56:25Z",
-      "githubIssue": 5
     },
     {
       "id": "",
@@ -186,7 +194,7 @@
   },
   "counts": {
     "active": 4,
-    "queued": 3,
+    "queued": 4,
     "blocked": 23,
     "completed": 39
   },
