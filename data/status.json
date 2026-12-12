@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T15:21:39Z",
+  "heartbeatAt": "2026-12-12T15:22:54Z",
   "state": "running",
   "phase": "Touch controls and accessibility · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T15:21:28Z",
+  "lastActivityAt": "2026-12-12T15:22:31Z",
   "current": [
     {
       "id": "",
@@ -19,6 +19,13 @@
       "role": "Native engineering",
       "status": "working",
       "updatedAt": "2026-12-12T15:19:42Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "todo",
+      "updatedAt": "2026-12-12T15:21:58Z"
     },
     {
       "id": "",
@@ -55,14 +62,6 @@
       "status": "awaiting_worker",
       "updatedAt": "2026-12-12T15:05:26Z",
       "githubIssue": 4
-    },
-    {
-      "id": "",
-      "title": "Optional rewards and game economy",
-      "role": "Mobile studio",
-      "status": "in_review",
-      "updatedAt": "2026-12-12T09:28:00Z",
-      "githubIssue": 4
     }
   ],
   "upNext": [
@@ -81,7 +80,7 @@
       "role": "Native engineering",
       "status": "todo",
       "updatedAt": "2026-12-12T15:15:20Z",
-      "summary": "All 104 harbor titles and unlock messages fit the chart in source checks. The committed layout is awaiting its independent iPhone comparison."
+      "summary": "The chart uses numbered buoys and one harbor detail card. Source checks cover the names and unlock messages for all 104 stops."
     },
     {
       "id": "",
@@ -129,7 +128,7 @@
       "role": "Game design",
       "status": "in_review",
       "updatedAt": "2026-12-12T15:19:42Z",
-      "summary": "Design is planning how boarding follows the selected ferry, in both normal and Reduce Motion settings."
+      "summary": "Matched iPhone playtests show the last rider and second seat changing together. The public gallery includes normal and Reduce Motion recordings."
     }
   ],
   "completed": [
@@ -201,17 +200,36 @@
   },
   "counts": {
     "active": 2,
-    "queued": 2,
+    "queued": 3,
     "blocked": 29,
     "completed": 54
   },
   "staleAfterSeconds": 900,
   "board": [
     {
+      "title": "A clearer chapter map",
+      "role": "Game design",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T15:22:31Z",
+      "owner": "Game & UX Designer",
+      "key": "709481c43329ccb6",
+      "summary": "The chart uses numbered buoys and one harbor detail card. Source checks cover the names and unlock messages for all 104 stops."
+    },
+    {
+      "title": "Undo the first pickup",
+      "role": "Playtest and QA",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T15:22:27Z",
+      "owner": "QA & Playtest Lead",
+      "key": "bd66cacd23dcf026",
+      "stage": "QA",
+      "summary": "Playtesters verify this change in the game."
+    },
+    {
       "title": "Native mobile production",
       "role": "Mobile interface",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T15:21:28Z",
+      "status": "todo",
+      "updatedAt": "2026-12-12T15:21:58Z",
       "owner": "Mobile UI & Accessibility Developer",
       "key": "a0f3d8f41399a636",
       "stage": "Interface"
@@ -242,15 +260,6 @@
       "stage": "Design"
     },
     {
-      "title": "A clearer chapter map",
-      "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T15:19:42Z",
-      "owner": "Game & UX Designer",
-      "key": "709481c43329ccb6",
-      "summary": "All 104 harbor titles and unlock messages fit the chart in source checks. The committed layout is awaiting its independent iPhone comparison."
-    },
-    {
       "title": "Native mobile production",
       "role": "Native engineering",
       "status": "working",
@@ -266,7 +275,7 @@
       "owner": "Game & UX Designer",
       "key": "58bb734ea1e85e83",
       "stage": "Design",
-      "summary": "Design is planning how boarding follows the selected ferry, in both normal and Reduce Motion settings."
+      "summary": "Matched iPhone playtests show the last rider and second seat changing together. The public gallery includes normal and Reduce Motion recordings."
     },
     {
       "title": "Native mobile production",
@@ -356,7 +365,7 @@
       "updatedAt": "2026-12-12T15:15:20Z",
       "owner": "Unity Developer",
       "key": "da0abc5d717a50f8",
-      "summary": "All 104 harbor titles and unlock messages fit the chart in source checks. The committed layout is awaiting its independent iPhone comparison."
+      "summary": "The chart uses numbered buoys and one harbor detail card. Source checks cover the names and unlock messages for all 104 stops."
     },
     {
       "title": "Undo the first pickup",
