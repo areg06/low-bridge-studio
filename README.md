@@ -5,8 +5,8 @@
 >
 > Native iPhone build · Automatic installs await release QA
 >
-> Last check-in **12 Dec 2026, 14:28 Yerevan**.
-> Next check-in due by **12 Dec 2026, 14:43 Yerevan**.
+> Last check-in **12 Dec 2026, 14:29 Yerevan**.
+> Next check-in due by **12 Dec 2026, 14:44 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -30,12 +30,12 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
   Mobile studio · In review · 12 Dec 2026, 13:28 Yerevan
 - **[Tap the pickup or finish marker](https://github.com/areg06/low-bridge-studio/issues/5)**  
   Game design · In review · 12 Dec 2026, 12:20 Yerevan
-- **Native mobile production**  
-  Mobile interface · Blocked · 12 Dec 2026, 14:28 Yerevan
-- **Native mobile production**  
-  Mobile interface · Blocked · 12 Dec 2026, 14:28 Yerevan
-- **Channel Load Check**  
-  Native engineering · Blocked · 12 Dec 2026, 14:13 Yerevan
+- **Choose the next harbor improvement**  
+  Game design · Blocked · 12 Dec 2026, 14:28 Yerevan
+- **Safe Harbor Browsing**  
+  Native engineering · Blocked · 12 Dec 2026, 14:28 Yerevan
+- **Readable Ferry Load**  
+  Native engineering · Blocked · 12 Dec 2026, 14:28 Yerevan
 
 ## Recently completed
 

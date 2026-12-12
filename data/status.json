@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T10:28:39Z",
+  "heartbeatAt": "2026-12-12T10:29:53Z",
   "state": "running",
   "phase": "Native iPhone build · Automatic installs await release QA",
   "stopReason": null,
@@ -46,24 +46,24 @@
     },
     {
       "id": "",
-      "title": "Native mobile production",
-      "role": "Mobile interface",
+      "title": "Choose the next harbor improvement",
+      "role": "Game design",
       "status": "blocked",
       "updatedAt": "2026-12-12T10:28:39Z"
     },
     {
       "id": "",
-      "title": "Native mobile production",
-      "role": "Mobile interface",
+      "title": "Safe Harbor Browsing",
+      "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-12T10:28:38Z"
+      "updatedAt": "2026-12-12T10:28:39Z"
     },
     {
       "id": "",
-      "title": "Channel Load Check",
+      "title": "Readable Ferry Load",
       "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-12T10:13:38Z"
+      "updatedAt": "2026-12-12T10:28:39Z"
     }
   ],
   "upNext": [
@@ -99,7 +99,7 @@
       "title": "Choose the next harbor improvement",
       "role": "Game design",
       "status": "blocked",
-      "updatedAt": "2026-12-12T10:13:38Z",
+      "updatedAt": "2026-12-12T10:28:39Z",
       "summary": "Game design reviews player friction and prepares one proposal for the next implementation handoff."
     },
     {
