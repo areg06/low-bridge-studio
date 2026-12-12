@@ -1,11 +1,19 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T09:22:28Z",
+  "heartbeatAt": "2026-12-12T09:23:39Z",
   "state": "running",
-  "phase": "Undo the first pickup · Automatic installs await release QA",
+  "phase": "First-player experience · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T09:21:24Z",
+  "lastActivityAt": "2026-12-12T09:23:38Z",
   "current": [
+    {
+      "id": "",
+      "title": "First-player experience",
+      "role": "Production",
+      "status": "working",
+      "updatedAt": "2026-12-12T09:23:38Z",
+      "githubIssue": 4
+    },
     {
       "id": "",
       "title": "Undo the first pickup",
@@ -58,13 +66,6 @@
       "status": "in_review",
       "updatedAt": "2026-12-12T05:09:21Z",
       "githubIssue": 4
-    },
-    {
-      "id": "",
-      "title": "Channel Load Check",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T09:11:24Z"
     }
   ],
   "upNext": [
@@ -200,9 +201,9 @@
     "installedTitle": "See the shortest route"
   },
   "counts": {
-    "active": 3,
+    "active": 4,
     "queued": 1,
-    "blocked": 23,
+    "blocked": 22,
     "completed": 46
   },
   "staleAfterSeconds": 900
