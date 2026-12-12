@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T15:34:26Z",
+  "heartbeatAt": "2026-12-12T15:35:48Z",
   "state": "running",
   "phase": "Native mobile production · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T15:33:40Z",
+  "lastActivityAt": "2026-12-12T15:35:31Z",
   "current": [
     {
       "id": "",
@@ -15,17 +15,10 @@
     },
     {
       "id": "",
-      "title": "A clearer chapter map",
-      "role": "Native engineering",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:30:28Z"
-    },
-    {
-      "id": "",
       "title": "Recovery and saved progress",
       "role": "Mobile studio",
       "status": "todo",
-      "updatedAt": "2026-12-12T15:25:17Z"
+      "updatedAt": "2026-12-12T15:35:16Z"
     },
     {
       "id": "",
@@ -63,6 +56,14 @@
       "status": "in_review",
       "updatedAt": "2026-12-12T09:28:00Z",
       "githubIssue": 4
+    },
+    {
+      "id": "",
+      "title": "Tap the pickup or finish marker",
+      "role": "Game design",
+      "status": "in_review",
+      "updatedAt": "2026-12-12T08:20:11Z",
+      "githubIssue": 5
     }
   ],
   "upNext": [
@@ -78,9 +79,9 @@
     {
       "id": "",
       "title": "A clearer chapter map",
-      "role": "Native engineering",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:30:28Z",
+      "role": "Game design",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T15:24:12Z",
       "summary": "The chart uses numbered buoys and one harbor detail card. Source checks cover the names and unlock messages for all 104 stops."
     },
     {
@@ -135,6 +136,13 @@
   "completed": [
     {
       "id": "",
+      "title": "A clearer chapter map",
+      "role": "Native engineering",
+      "status": "done",
+      "updatedAt": "2026-12-12T15:35:31Z"
+    },
+    {
+      "id": "",
       "title": "Boarding and passenger feedback",
       "role": "Mobile interface",
       "status": "done",
@@ -181,14 +189,6 @@
       "role": "Native engineering",
       "status": "done",
       "updatedAt": "2026-12-12T11:05:46Z"
-    },
-    {
-      "id": "",
-      "title": "Native iPhone build",
-      "role": "Mobile interface",
-      "status": "done",
-      "updatedAt": "2026-12-12T10:34:19Z",
-      "githubIssue": 4
     }
   ],
   "runtime": {
@@ -199,13 +199,30 @@
     "installedAt": "2026-12-12T15:23:19Z"
   },
   "counts": {
-    "active": 2,
+    "active": 1,
     "queued": 2,
     "blocked": 31,
-    "completed": 56
+    "completed": 57
   },
   "staleAfterSeconds": 900,
   "board": [
+    {
+      "title": "A clearer chapter map",
+      "role": "Native engineering",
+      "status": "done",
+      "updatedAt": "2026-12-12T15:35:31Z",
+      "owner": "Unity Developer",
+      "key": "da0abc5d717a50f8",
+      "summary": "The chart uses numbered buoys and one harbor detail card. Source checks cover the names and unlock messages for all 104 stops."
+    },
+    {
+      "title": "Recovery and saved progress",
+      "role": "Mobile studio",
+      "status": "todo",
+      "updatedAt": "2026-12-12T15:35:16Z",
+      "owner": "Studio team",
+      "key": "c11891839a6d285f"
+    },
     {
       "title": "Touch controls and accessibility",
       "role": "Production",
@@ -306,15 +323,6 @@
       "stage": "Design"
     },
     {
-      "title": "A clearer chapter map",
-      "role": "Native engineering",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:30:28Z",
-      "owner": "Unity Developer",
-      "key": "da0abc5d717a50f8",
-      "summary": "The chart uses numbered buoys and one harbor detail card. Source checks cover the names and unlock messages for all 104 stops."
-    },
-    {
       "title": "Boarding and passenger feedback",
       "role": "Mobile interface",
       "status": "done",
@@ -355,14 +363,6 @@
       "key": "47f53540f5b88c8d",
       "stage": "Interface",
       "summary": "Mobile interface engineering implements the on-screen change."
-    },
-    {
-      "title": "Recovery and saved progress",
-      "role": "Mobile studio",
-      "status": "todo",
-      "updatedAt": "2026-12-12T15:25:17Z",
-      "owner": "Studio team",
-      "key": "c11891839a6d285f"
     },
     {
       "title": "Harbor puzzles and level progression",
