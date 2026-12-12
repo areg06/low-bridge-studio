@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T14:55:59Z",
+  "heartbeatAt": "2026-12-12T14:57:02Z",
   "state": "running",
   "phase": "Building the native iPhone app · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T14:54:52Z",
+  "lastActivityAt": "2026-12-12T14:56:55Z",
   "current": [
     {
       "id": "",
@@ -30,17 +30,17 @@
     },
     {
       "id": "",
+      "title": "Ferry boarding and selection motion",
+      "role": "Game design",
+      "status": "awaiting_worker",
+      "updatedAt": "2026-12-12T14:56:54Z"
+    },
+    {
+      "id": "",
       "title": "Undo the first pickup",
       "role": "Mobile interface",
       "status": "awaiting_worker",
       "updatedAt": "2026-12-12T14:54:48Z"
-    },
-    {
-      "id": "",
-      "title": "Choose the next harbor improvement",
-      "role": "Game design",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T14:53:34Z"
     },
     {
       "id": "",
@@ -63,7 +63,7 @@
       "title": "Recover the red ferry",
       "role": "Playtest and QA",
       "status": "blocked",
-      "updatedAt": "2026-12-12T14:54:50Z"
+      "updatedAt": "2026-12-12T14:56:55Z"
     }
   ],
   "upNext": [
@@ -78,15 +78,6 @@
     },
     {
       "id": "",
-      "title": "A replay target on the win screen",
-      "role": "Game design",
-      "status": "handoff_complete",
-      "updatedAt": "2026-12-12T08:12:43Z",
-      "githubIssue": 5,
-      "summary": "After a clear, the win screen gives the player an achievable target for the next voyage."
-    },
-    {
-      "id": "",
       "title": "Which ferry sails next",
       "role": "Production",
       "status": "handoff_complete",
@@ -98,8 +89,8 @@
       "id": "",
       "title": "Choose the next harbor improvement",
       "role": "Game design",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T14:53:34Z",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T14:47:32Z",
       "summary": "Game design reviews player friction and prepares one proposal for the next implementation handoff."
     },
     {
@@ -115,7 +106,7 @@
       "title": "Recover the red ferry",
       "role": "Playtest and QA",
       "status": "blocked",
-      "updatedAt": "2026-12-12T14:54:50Z",
+      "updatedAt": "2026-12-12T14:56:55Z",
       "summary": "Playtesters verify this change in the game."
     },
     {
@@ -133,6 +124,14 @@
       "status": "working",
       "updatedAt": "2026-12-12T14:48:21Z",
       "summary": "Gameplay engineering implements the change to play."
+    },
+    {
+      "id": "",
+      "title": "Ferry boarding and selection motion",
+      "role": "Game design",
+      "status": "awaiting_worker",
+      "updatedAt": "2026-12-12T14:56:54Z",
+      "summary": "Design is planning how boarding follows the selected ferry, in both normal and Reduce Motion settings."
     }
   ],
   "completed": [
