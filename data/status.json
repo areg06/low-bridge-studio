@@ -1,18 +1,32 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T08:07:36Z",
+  "heartbeatAt": "2026-12-12T08:08:55Z",
   "state": "running",
-  "phase": "Building the native iPhone app · Director installations await QA",
+  "phase": "Show one crossing left · Director installations await QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T08:06:31Z",
+  "lastActivityAt": "2026-12-12T08:08:24Z",
   "current": [
     {
       "id": "",
-      "title": "A replay target on the win screen",
+      "title": "Show one crossing left",
       "role": "Mobile interface",
       "status": "working",
-      "updatedAt": "2026-12-12T08:00:46Z",
-      "githubIssue": 5
+      "updatedAt": "2026-12-12T08:08:15Z"
+    },
+    {
+      "id": "",
+      "title": "Choose the next harbor improvement",
+      "role": "Game design",
+      "status": "working",
+      "updatedAt": "2026-12-12T08:08:11Z"
+    },
+    {
+      "id": "",
+      "title": "First-player experience",
+      "role": "Native engineering",
+      "status": "working",
+      "updatedAt": "2026-12-12T07:59:02Z",
+      "githubIssue": 4
     },
     {
       "id": "",
@@ -20,6 +34,14 @@
       "role": "Production",
       "status": "working",
       "updatedAt": "2026-12-12T07:56:26Z",
+      "githubIssue": 4
+    },
+    {
+      "id": "",
+      "title": "Native iPhone build",
+      "role": "Mobile interface",
+      "status": "todo",
+      "updatedAt": "2026-12-12T08:07:47Z",
       "githubIssue": 4
     },
     {
@@ -32,13 +54,6 @@
     },
     {
       "id": "",
-      "title": "Show one crossing left",
-      "role": "Mobile interface",
-      "status": "todo",
-      "updatedAt": "2026-12-12T07:58:11Z"
-    },
-    {
-      "id": "",
       "title": "Harbor puzzles and level progression",
       "role": "Production",
       "status": "todo",
@@ -47,27 +62,11 @@
     },
     {
       "id": "",
-      "title": "First-player experience",
-      "role": "Native engineering",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T07:59:02Z",
-      "githubIssue": 4
-    },
-    {
-      "id": "",
-      "title": "Which ferry sails next",
-      "role": "Production",
+      "title": "A replay target on the win screen",
+      "role": "Game design",
       "status": "in_review",
-      "updatedAt": "2026-12-12T07:54:58Z",
+      "updatedAt": "2026-12-12T08:08:13Z",
       "githubIssue": 5
-    },
-    {
-      "id": "",
-      "title": "Native iPhone build",
-      "role": "Mobile interface",
-      "status": "in_review",
-      "updatedAt": "2026-12-12T06:08:58Z",
-      "githubIssue": 4
     }
   ],
   "upNext": [
@@ -83,9 +82,9 @@
     {
       "id": "",
       "title": "A replay target on the win screen",
-      "role": "Mobile interface",
-      "status": "working",
-      "updatedAt": "2026-12-12T08:00:46Z",
+      "role": "Game design",
+      "status": "in_review",
+      "updatedAt": "2026-12-12T08:08:13Z",
       "githubIssue": 5,
       "summary": "After a clear, the win screen gives the player an achievable target for the next voyage."
     },
@@ -102,16 +101,16 @@
       "id": "",
       "title": "Choose the next harbor improvement",
       "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T07:57:31Z",
+      "status": "working",
+      "updatedAt": "2026-12-12T08:08:11Z",
       "summary": "Game design reviews player friction and prepares one proposal for the next implementation handoff."
     },
     {
       "id": "",
       "title": "Show one crossing left",
       "role": "Mobile interface",
-      "status": "todo",
-      "updatedAt": "2026-12-12T07:58:11Z",
+      "status": "working",
+      "updatedAt": "2026-12-12T08:08:15Z",
       "summary": "Mobile interface engineering implements the on-screen change."
     }
   ],
@@ -181,12 +180,12 @@
   ],
   "runtime": {
     "service": "online",
-    "build": "building",
+    "build": "idle",
     "nativeInput": "reserved",
     "installation": "awaiting_qa"
   },
   "counts": {
-    "active": 2,
+    "active": 4,
     "queued": 3,
     "blocked": 23,
     "completed": 39
