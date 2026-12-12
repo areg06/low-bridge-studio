@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T15:11:46Z",
+  "heartbeatAt": "2026-12-12T15:13:03Z",
   "state": "running",
   "phase": "Building the native iPhone app · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T15:11:47Z",
+  "lastActivityAt": "2026-12-12T15:12:34Z",
   "current": [
     {
       "id": "",
       "title": "Touch controls and accessibility",
       "role": "Production",
       "status": "working",
-      "updatedAt": "2026-12-12T15:10:14Z"
+      "updatedAt": "2026-12-12T15:12:34Z"
     },
     {
       "id": "",
@@ -25,14 +25,14 @@
       "title": "Native mobile production",
       "role": "Production",
       "status": "todo",
-      "updatedAt": "2026-12-12T15:08:52Z"
+      "updatedAt": "2026-12-12T15:12:34Z"
     },
     {
       "id": "",
       "title": "Native mobile production",
       "role": "Native engineering",
       "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T15:11:47Z"
+      "updatedAt": "2026-12-12T15:12:34Z"
     },
     {
       "id": "",
@@ -78,12 +78,11 @@
     },
     {
       "id": "",
-      "title": "Which ferry sails next",
-      "role": "Production",
-      "status": "handoff_complete",
-      "updatedAt": "2026-12-12T08:30:14Z",
-      "githubIssue": 5,
-      "summary": "After one ferry reaches Home, the board identifies the ferry that will take the next turn."
+      "title": "A clearer chapter map",
+      "role": "Game design",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T15:12:33Z",
+      "summary": "All 104 harbor titles and unlock messages fit the chart in source checks. The committed layout is awaiting its independent iPhone comparison."
     },
     {
       "id": "",
@@ -213,9 +212,34 @@
       "title": "Native mobile production",
       "role": "Native engineering",
       "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T15:11:47Z",
+      "updatedAt": "2026-12-12T15:12:34Z",
       "owner": "Unity Developer",
       "key": "8f5bd80856170568"
+    },
+    {
+      "title": "Native mobile production",
+      "role": "Production",
+      "status": "todo",
+      "updatedAt": "2026-12-12T15:12:34Z",
+      "owner": "Studio Producer",
+      "key": "f16027ae8affdfef"
+    },
+    {
+      "title": "Touch controls and accessibility",
+      "role": "Production",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:12:34Z",
+      "owner": "Studio Producer",
+      "key": "f97228271d66f29e"
+    },
+    {
+      "title": "A clearer chapter map",
+      "role": "Game design",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T15:12:33Z",
+      "owner": "Game & UX Designer",
+      "key": "709481c43329ccb6",
+      "summary": "All 104 harbor titles and unlock messages fit the chart in source checks. The committed layout is awaiting its independent iPhone comparison."
     },
     {
       "title": "Undo the first pickup",
@@ -234,14 +258,6 @@
       "updatedAt": "2026-12-12T15:11:14Z",
       "owner": "Studio team",
       "key": "23c3ca0ace0cb75c"
-    },
-    {
-      "title": "Harbor puzzles and level progression",
-      "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T15:10:38Z",
-      "owner": "Game & UX Designer",
-      "key": "709481c43329ccb6"
     },
     {
       "title": "Ferry boarding and selection motion",
@@ -282,14 +298,6 @@
       "stage": "Interface"
     },
     {
-      "title": "Touch controls and accessibility",
-      "role": "Production",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:10:14Z",
-      "owner": "Studio Producer",
-      "key": "f97228271d66f29e"
-    },
-    {
       "title": "Undo the first pickup",
       "role": "Mobile interface",
       "status": "working",
@@ -300,12 +308,13 @@
       "summary": "Mobile interface engineering implements the on-screen change."
     },
     {
-      "title": "Harbor puzzles and level progression",
+      "title": "A clearer chapter map",
       "role": "Native engineering",
       "status": "blocked",
       "updatedAt": "2026-12-12T15:09:54Z",
       "owner": "Unity Developer",
-      "key": "da0abc5d717a50f8"
+      "key": "da0abc5d717a50f8",
+      "summary": "All 104 harbor titles and unlock messages fit the chart in source checks. The committed layout is awaiting its independent iPhone comparison."
     },
     {
       "title": "Native mobile production",
@@ -315,14 +324,6 @@
       "owner": "Game & UX Designer",
       "key": "8290307a86816ccd",
       "stage": "Design"
-    },
-    {
-      "title": "Native mobile production",
-      "role": "Production",
-      "status": "todo",
-      "updatedAt": "2026-12-12T15:08:52Z",
-      "owner": "Studio Producer",
-      "key": "f16027ae8affdfef"
     },
     {
       "title": "Show the shared Island lesson",
