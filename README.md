@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> Native mobile production · Automatic installs await release QA
+> Tap the pickup or finish marker · Automatic installs await release QA
 >
-> Last check-in **12 Dec 2026, 12:15 Yerevan**.
-> Next check-in due by **12 Dec 2026, 12:30 Yerevan**.
+> Last check-in **12 Dec 2026, 12:16 Yerevan**.
+> Next check-in due by **12 Dec 2026, 12:31 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -20,16 +20,16 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 **3** active · **4** queued · **40** completed
 
-- **[Native mobile production](https://github.com/areg06/low-bridge-studio/issues/4)**  
-  Production · Working · 12 Dec 2026, 12:13 Yerevan
+- **[Tap the pickup or finish marker](https://github.com/areg06/low-bridge-studio/issues/5)**  
+  Production · Working · 12 Dec 2026, 12:16 Yerevan
 - **[First-player experience](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Native engineering · Working · 12 Dec 2026, 12:10 Yerevan
 - **Show one crossing left**  
   Mobile interface · Working · 12 Dec 2026, 12:08 Yerevan
+- **[Native mobile production](https://github.com/areg06/low-bridge-studio/issues/4)**  
+  Production · Todo · 12 Dec 2026, 12:16 Yerevan
 - **[Native iPhone build](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Mobile interface · Todo · 12 Dec 2026, 12:14 Yerevan
-- **[Tap the pickup or finish marker](https://github.com/areg06/low-bridge-studio/issues/5)**  
-  Production · Todo · 12 Dec 2026, 12:11 Yerevan
 - **[Recovery and saved progress](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Native engineering · Todo · 12 Dec 2026, 11:59 Yerevan
 - **[Harbor puzzles and level progression](https://github.com/areg06/low-bridge-studio/issues/5)**  
@@ -39,11 +39,11 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 12:15 Yerevan**.
+Latest recorded activity **12 Dec 2026, 12:16 Yerevan**.
 
 - **[A replay target on the win screen](https://github.com/areg06/low-bridge-studio/issues/5)**  
   Game design · Done · 12 Dec 2026, 12:12 Yerevan
-- **Choose the next harbor improvement**  
+- **Undo the first pickup**  
   Game design · Done · 12 Dec 2026, 12:10 Yerevan
 - **Recover the red ferry**  
   Game design · Done · 12 Dec 2026, 12:06 Yerevan

@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T08:15:36Z",
+  "heartbeatAt": "2026-12-12T08:16:57Z",
   "state": "running",
-  "phase": "Native mobile production · Automatic installs await release QA",
+  "phase": "Tap the pickup or finish marker · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T08:15:23Z",
+  "lastActivityAt": "2026-12-12T08:16:44Z",
   "current": [
     {
       "id": "",
-      "title": "Native mobile production",
+      "title": "Tap the pickup or finish marker",
       "role": "Production",
       "status": "working",
-      "updatedAt": "2026-12-12T08:13:49Z",
-      "githubIssue": 4
+      "updatedAt": "2026-12-12T08:16:31Z",
+      "githubIssue": 5
     },
     {
       "id": "",
@@ -31,19 +31,19 @@
     },
     {
       "id": "",
+      "title": "Native mobile production",
+      "role": "Production",
+      "status": "todo",
+      "updatedAt": "2026-12-12T08:16:44Z",
+      "githubIssue": 4
+    },
+    {
+      "id": "",
       "title": "Native iPhone build",
       "role": "Mobile interface",
       "status": "todo",
       "updatedAt": "2026-12-12T08:14:49Z",
       "githubIssue": 4
-    },
-    {
-      "id": "",
-      "title": "Tap the pickup or finish marker",
-      "role": "Production",
-      "status": "todo",
-      "updatedAt": "2026-12-12T08:11:57Z",
-      "githubIssue": 5
     },
     {
       "id": "",
@@ -75,8 +75,8 @@
       "id": "",
       "title": "Tap the pickup or finish marker",
       "role": "Production",
-      "status": "todo",
-      "updatedAt": "2026-12-12T08:11:57Z",
+      "status": "working",
+      "updatedAt": "2026-12-12T08:16:31Z",
       "githubIssue": 5,
       "summary": "Tapping the passenger pointer or the finish flag makes the same crossing as tapping its dock."
     },
@@ -121,6 +121,14 @@
       "status": "handoff_complete",
       "updatedAt": "2026-12-12T08:06:31Z",
       "summary": "The design handoff defines the player experience."
+    },
+    {
+      "id": "",
+      "title": "Undo the first pickup",
+      "role": "Game design",
+      "status": "handoff_complete",
+      "updatedAt": "2026-12-12T08:10:36Z",
+      "summary": "The design handoff defines the player experience."
     }
   ],
   "completed": [
@@ -134,7 +142,7 @@
     },
     {
       "id": "",
-      "title": "Choose the next harbor improvement",
+      "title": "Undo the first pickup",
       "role": "Game design",
       "status": "done",
       "updatedAt": "2026-12-12T08:10:36Z"
