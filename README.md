@@ -5,8 +5,8 @@
 >
 > First-player experience · New features are on hold for release QA
 >
-> Last check-in **12 Dec 2026, 11:33 Yerevan**.
-> Next check-in due by **12 Dec 2026, 11:48 Yerevan**.
+> Last check-in **12 Dec 2026, 11:35 Yerevan**.
+> Next check-in due by **12 Dec 2026, 11:50 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -30,16 +30,16 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
   Mobile interface · In review · 12 Dec 2026, 10:08 Yerevan
 - **Optional rewards and game economy**  
   Mobile studio · In review · 12 Dec 2026, 09:09 Yerevan
-- **Touch controls and accessibility**  
-  Production · Blocked · 12 Dec 2026, 11:33 Yerevan
-- **Bus Jam iPhone interface research**  
-  Production · Blocked · 12 Dec 2026, 11:31 Yerevan
-- **First-player experience**  
-  Playtest and QA · Blocked · 12 Dec 2026, 11:31 Yerevan
+- **Readable Ferry Load**  
+  Native engineering · Blocked · 12 Dec 2026, 11:34 Yerevan
+- **Native mobile production**  
+  Mobile interface · Blocked · 12 Dec 2026, 11:34 Yerevan
+- **Safe Harbor Browsing**  
+  Native engineering · Blocked · 12 Dec 2026, 11:34 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 11:33 Yerevan**.
+Latest recorded activity **12 Dec 2026, 11:34 Yerevan**.
 
 - **Harbor puzzles and level progression**  
   Production · Done · 12 Dec 2026, 10:05 Yerevan

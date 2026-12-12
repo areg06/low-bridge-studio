@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T07:33:47Z",
+  "heartbeatAt": "2026-12-12T07:35:02Z",
   "state": "running",
   "phase": "First-player experience · New features are on hold for release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T07:33:04Z",
+  "lastActivityAt": "2026-12-12T07:34:34Z",
   "current": [
     {
       "id": "",
@@ -43,24 +43,24 @@
     },
     {
       "id": "",
-      "title": "Touch controls and accessibility",
-      "role": "Production",
+      "title": "Readable Ferry Load",
+      "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-12T07:33:03Z"
+      "updatedAt": "2026-12-12T07:34:34Z"
     },
     {
       "id": "",
-      "title": "Bus Jam iPhone interface research",
-      "role": "Production",
+      "title": "Native mobile production",
+      "role": "Mobile interface",
       "status": "blocked",
-      "updatedAt": "2026-12-12T07:31:54Z"
+      "updatedAt": "2026-12-12T07:34:34Z"
     },
     {
       "id": "",
-      "title": "First-player experience",
-      "role": "Playtest and QA",
+      "title": "Safe Harbor Browsing",
+      "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-12T07:31:27Z"
+      "updatedAt": "2026-12-12T07:34:33Z"
     }
   ],
   "completed": [
