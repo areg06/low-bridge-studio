@@ -1,12 +1,12 @@
 # Low Bridge studio
 
-> [!TIP]
-> **Studio is running**
+> [!NOTE]
+> **Studio is idle**
 >
-> Choose the next harbor improvement · Automatic installs await release QA
+> Waiting for release repair or independent iPhone QA
 >
-> Last check-in **12 Dec 2026, 20:33 Yerevan**.
-> Next check-in due by **12 Dec 2026, 20:48 Yerevan**.
+> Last check-in **12 Dec 2026, 20:35 Yerevan**.
+> Next check-in due by **12 Dec 2026, 20:50 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,10 +18,8 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**1** active · **0** queued · **66** completed
+**0** active · **0** queued · **67** completed
 
-- **Choose the next harbor improvement**  
-  Game design · Working · 12 Dec 2026, 20:32 Yerevan
 - **[First-player experience](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Native engineering · Awaiting worker · 12 Dec 2026, 19:05 Yerevan
 - **[Optional rewards and game economy](https://github.com/areg06/low-bridge-studio/issues/4)**  
@@ -36,11 +34,15 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
   Native engineering · Blocked · 12 Dec 2026, 20:20 Yerevan
 - **Channel Load Check**  
   Native engineering · Blocked · 12 Dec 2026, 20:20 Yerevan
+- **Native mobile production**  
+  Mobile interface · Blocked · 12 Dec 2026, 20:20 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 20:32 Yerevan**.
+Latest recorded activity **12 Dec 2026, 20:34 Yerevan**.
 
+- **Choose the next harbor improvement**  
+  Game design · Done · 12 Dec 2026, 20:34 Yerevan
 - **Safe Harbor Browsing**  
   Mobile interface · Done · 12 Dec 2026, 20:25 Yerevan
 - **Native iPhone build**  
@@ -55,8 +57,6 @@ Latest recorded activity **12 Dec 2026, 20:32 Yerevan**.
   Game research · Done · 12 Dec 2026, 19:58 Yerevan
 - **A clearer chapter map**  
   Production · Done · 12 Dec 2026, 19:52 Yerevan
-- **Harbor puzzles and level progression**  
-  Mobile studio · Done · 12 Dec 2026, 19:46 Yerevan
 
 ## Playtesting
 
