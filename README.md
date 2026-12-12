@@ -5,8 +5,8 @@
 >
 > Native iPhone input is reserved; waiting for a release handoff
 >
-> Last check-in **12 Dec 2026, 11:29 Yerevan**.
-> Next check-in due by **12 Dec 2026, 11:44 Yerevan**.
+> Last check-in **12 Dec 2026, 11:30 Yerevan**.
+> Next check-in due by **12 Dec 2026, 11:45 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -20,18 +20,18 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 **0** active · **0** queued · **28** completed
 
-- **Native mobile production**  
-  Mobile interface · Blocked · 12 Dec 2026, 11:28 Yerevan
-- **Readable Ferry Load**  
-  Native engineering · Blocked · 12 Dec 2026, 11:28 Yerevan
-- **Native mobile production**  
-  Mobile interface · Blocked · 12 Dec 2026, 11:28 Yerevan
-- **Safe Harbor Browsing**  
-  Native engineering · Blocked · 12 Dec 2026, 11:28 Yerevan
 - **Channel Load Check**  
-  Native engineering · Blocked · 12 Dec 2026, 11:28 Yerevan
+  Native engineering · Blocked · 12 Dec 2026, 11:30 Yerevan
+- **Safe Harbor Browsing**  
+  Native engineering · Blocked · 12 Dec 2026, 11:30 Yerevan
 - **Native mobile production**  
-  Game design · Blocked · 12 Dec 2026, 11:28 Yerevan
+  Mobile interface · Blocked · 12 Dec 2026, 11:30 Yerevan
+- **Readable Ferry Load**  
+  Native engineering · Blocked · 12 Dec 2026, 11:30 Yerevan
+- **Native mobile production**  
+  Mobile interface · Blocked · 12 Dec 2026, 11:30 Yerevan
+- **Native mobile production**  
+  Game design · Blocked · 12 Dec 2026, 11:30 Yerevan
 - **Readable text after returning to the game**  
   Playtest and QA · Blocked · 12 Dec 2026, 10:09 Yerevan
 - **Touch controls and accessibility**  
@@ -39,7 +39,7 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 11:28 Yerevan**.
+Latest recorded activity **12 Dec 2026, 11:30 Yerevan**.
 
 - **Readable text after returning to the game**  
   Production · Done · 12 Dec 2026, 01:16 Yerevan

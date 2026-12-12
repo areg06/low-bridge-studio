@@ -1,52 +1,52 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T07:29:41Z",
+  "heartbeatAt": "2026-12-12T07:30:50Z",
   "state": "idle",
   "phase": "Native iPhone input is reserved; waiting for a release handoff",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T07:28:31Z",
+  "lastActivityAt": "2026-12-12T07:30:32Z",
   "current": [
     {
       "id": "",
-      "title": "Native mobile production",
-      "role": "Mobile interface",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T07:28:31Z"
-    },
-    {
-      "id": "",
-      "title": "Readable Ferry Load",
+      "title": "Channel Load Check",
       "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-12T07:28:31Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Mobile interface",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T07:28:31Z"
+      "updatedAt": "2026-12-12T07:30:32Z"
     },
     {
       "id": "",
       "title": "Safe Harbor Browsing",
       "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-12T07:28:31Z"
+      "updatedAt": "2026-12-12T07:30:32Z"
     },
     {
       "id": "",
-      "title": "Channel Load Check",
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T07:30:32Z"
+    },
+    {
+      "id": "",
+      "title": "Readable Ferry Load",
       "role": "Native engineering",
       "status": "blocked",
-      "updatedAt": "2026-12-12T07:28:30Z"
+      "updatedAt": "2026-12-12T07:30:32Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T07:30:31Z"
     },
     {
       "id": "",
       "title": "Native mobile production",
       "role": "Game design",
       "status": "blocked",
-      "updatedAt": "2026-12-12T07:28:30Z"
+      "updatedAt": "2026-12-12T07:30:30Z"
     },
     {
       "id": "",
