@@ -1,17 +1,25 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T07:57:50Z",
+  "heartbeatAt": "2026-12-12T07:59:24Z",
   "state": "running",
-  "phase": "Choose the next harbor improvement · Director installations await QA",
+  "phase": "A replay target on the win screen · Director installations await QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T07:57:35Z",
+  "lastActivityAt": "2026-12-12T07:59:23Z",
   "current": [
+    {
+      "id": "",
+      "title": "A replay target on the win screen",
+      "role": "Mobile interface",
+      "status": "working",
+      "updatedAt": "2026-12-12T07:58:27Z",
+      "githubIssue": 5
+    },
     {
       "id": "",
       "title": "Choose the next harbor improvement",
       "role": "Game design",
       "status": "working",
-      "updatedAt": "2026-12-12T07:57:28Z"
+      "updatedAt": "2026-12-12T07:58:12Z"
     },
     {
       "id": "",
@@ -23,11 +31,18 @@
     },
     {
       "id": "",
-      "title": "A replay target on the win screen",
+      "title": "Recovery and saved progress",
+      "role": "Native engineering",
+      "status": "todo",
+      "updatedAt": "2026-12-12T07:59:23Z",
+      "githubIssue": 4
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
       "role": "Mobile interface",
-      "status": "working",
-      "updatedAt": "2026-12-12T07:54:43Z",
-      "githubIssue": 5
+      "status": "todo",
+      "updatedAt": "2026-12-12T07:58:11Z"
     },
     {
       "id": "",
@@ -39,34 +54,19 @@
     },
     {
       "id": "",
-      "title": "Native mobile production",
+      "title": "First-player experience",
+      "role": "Native engineering",
+      "status": "awaiting_worker",
+      "updatedAt": "2026-12-12T07:59:02Z",
+      "githubIssue": 4
+    },
+    {
+      "id": "",
+      "title": "Which ferry sails next",
       "role": "Production",
       "status": "in_review",
       "updatedAt": "2026-12-12T07:54:58Z",
       "githubIssue": 5
-    },
-    {
-      "id": "",
-      "title": "Native iPhone build",
-      "role": "Mobile interface",
-      "status": "in_review",
-      "updatedAt": "2026-12-12T06:08:58Z",
-      "githubIssue": 4
-    },
-    {
-      "id": "",
-      "title": "Optional rewards and game economy",
-      "role": "Mobile studio",
-      "status": "in_review",
-      "updatedAt": "2026-12-12T05:09:21Z",
-      "githubIssue": 4
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Mobile interface",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T07:57:35Z"
     }
   ],
   "upNext": [
@@ -84,20 +84,44 @@
       "title": "A replay target on the win screen",
       "role": "Mobile interface",
       "status": "working",
-      "updatedAt": "2026-12-12T07:54:43Z",
+      "updatedAt": "2026-12-12T07:58:27Z",
       "githubIssue": 5,
       "summary": "After a clear, the win screen gives the player an achievable target for the next voyage."
+    },
+    {
+      "id": "",
+      "title": "Which ferry sails next",
+      "role": "Production",
+      "status": "in_review",
+      "updatedAt": "2026-12-12T07:54:58Z",
+      "githubIssue": 5,
+      "summary": "After one ferry reaches Home, the board identifies the ferry that will take the next turn."
     },
     {
       "id": "",
       "title": "Choose the next harbor improvement",
       "role": "Game design",
       "status": "working",
-      "updatedAt": "2026-12-12T07:57:28Z",
+      "updatedAt": "2026-12-12T07:58:12Z",
       "summary": "Game design reviews player friction and prepares one proposal for the next implementation handoff."
+    },
+    {
+      "id": "",
+      "title": "Show one crossing left",
+      "role": "Game design",
+      "status": "handoff_complete",
+      "updatedAt": "2026-12-12T07:58:02Z",
+      "summary": "Game design is preparing the player experience."
     }
   ],
   "completed": [
+    {
+      "id": "",
+      "title": "Show one crossing left",
+      "role": "Game design",
+      "status": "done",
+      "updatedAt": "2026-12-12T07:58:02Z"
+    },
     {
       "id": "",
       "title": "Tap the pickup or finish marker",
@@ -153,14 +177,6 @@
       "status": "done",
       "updatedAt": "2026-12-12T05:05:05Z",
       "githubIssue": 4
-    },
-    {
-      "id": "",
-      "title": "Harbor puzzles and level progression",
-      "role": "Production",
-      "status": "done",
-      "updatedAt": "2026-12-12T04:59:42Z",
-      "githubIssue": 4
     }
   ],
   "runtime": {
@@ -171,9 +187,9 @@
   },
   "counts": {
     "active": 3,
-    "queued": 1,
-    "blocked": 25,
-    "completed": 37
+    "queued": 3,
+    "blocked": 23,
+    "completed": 38
   },
   "staleAfterSeconds": 900
 }
