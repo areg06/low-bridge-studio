@@ -1,11 +1,53 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T07:28:29Z",
+  "heartbeatAt": "2026-12-12T07:29:41Z",
   "state": "idle",
   "phase": "Native iPhone input is reserved; waiting for a release handoff",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T06:09:08Z",
+  "lastActivityAt": "2026-12-12T07:28:31Z",
   "current": [
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T07:28:31Z"
+    },
+    {
+      "id": "",
+      "title": "Readable Ferry Load",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T07:28:31Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T07:28:31Z"
+    },
+    {
+      "id": "",
+      "title": "Safe Harbor Browsing",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T07:28:31Z"
+    },
+    {
+      "id": "",
+      "title": "Channel Load Check",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T07:28:30Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Game design",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T07:28:30Z"
+    },
     {
       "id": "",
       "title": "Readable text after returning to the game",
@@ -19,49 +61,6 @@
       "role": "Mobile interface",
       "status": "blocked",
       "updatedAt": "2026-12-12T06:08:38Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T06:05:08Z"
-    },
-    {
-      "id": "",
-      "title": "Undo Receipt",
-      "role": "Playtest and QA",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T06:05:07Z"
-    },
-    {
-      "id": "",
-      "title": "Director’s mobile request",
-      "role": "Production",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T05:55:09Z",
-      "githubIssue": 5
-    },
-    {
-      "id": "",
-      "title": "Channel Load Check",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T05:54:35Z"
-    },
-    {
-      "id": "",
-      "title": "Safe Harbor Browsing",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T05:54:33Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Mobile interface",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T05:54:32Z"
     }
   ],
   "completed": [
