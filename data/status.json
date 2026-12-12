@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T10:34:29Z",
+  "heartbeatAt": "2026-12-12T10:36:12Z",
   "state": "running",
   "phase": "Undo the first pickup · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T10:34:19Z",
+  "lastActivityAt": "2026-12-12T10:35:55Z",
   "current": [
     {
       "id": "",
@@ -15,18 +15,18 @@
     },
     {
       "id": "",
-      "title": "First-player experience",
-      "role": "Production",
-      "status": "working",
-      "updatedAt": "2026-12-12T10:31:56Z",
-      "githubIssue": 4
-    },
-    {
-      "id": "",
       "title": "Recover the red ferry",
       "role": "Native engineering",
       "status": "working",
       "updatedAt": "2026-12-12T10:13:40Z"
+    },
+    {
+      "id": "",
+      "title": "First-player experience",
+      "role": "Native engineering",
+      "status": "todo",
+      "updatedAt": "2026-12-12T10:35:55Z",
+      "githubIssue": 4
     },
     {
       "id": "",
@@ -199,8 +199,8 @@
     "installedTitle": "See the shortest route"
   },
   "counts": {
-    "active": 3,
-    "queued": 0,
+    "active": 2,
+    "queued": 1,
     "blocked": 23,
     "completed": 51
   },
