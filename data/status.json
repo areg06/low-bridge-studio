@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T14:54:45Z",
+  "heartbeatAt": "2026-12-12T14:55:59Z",
   "state": "running",
   "phase": "Building the native iPhone app · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T14:54:20Z",
+  "lastActivityAt": "2026-12-12T14:54:52Z",
   "current": [
     {
       "id": "",
       "title": "Undo the first pickup",
       "role": "Native engineering",
       "status": "working",
-      "updatedAt": "2026-12-12T14:54:20Z"
+      "updatedAt": "2026-12-12T14:54:49Z"
     },
     {
       "id": "",
@@ -22,17 +22,25 @@
     },
     {
       "id": "",
-      "title": "Choose the next harbor improvement",
-      "role": "Game design",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T14:53:34Z"
+      "title": "First-player experience",
+      "role": "Native engineering",
+      "status": "todo",
+      "updatedAt": "2026-12-12T14:54:52Z",
+      "githubIssue": 4
     },
     {
       "id": "",
       "title": "Undo the first pickup",
       "role": "Mobile interface",
       "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T14:50:54Z"
+      "updatedAt": "2026-12-12T14:54:48Z"
+    },
+    {
+      "id": "",
+      "title": "Choose the next harbor improvement",
+      "role": "Game design",
+      "status": "awaiting_worker",
+      "updatedAt": "2026-12-12T14:53:34Z"
     },
     {
       "id": "",
@@ -52,17 +60,10 @@
     },
     {
       "id": "",
-      "title": "Native mobile production",
-      "role": "Mobile interface",
+      "title": "Recover the red ferry",
+      "role": "Playtest and QA",
       "status": "blocked",
-      "updatedAt": "2026-12-12T14:47:32Z"
-    },
-    {
-      "id": "",
-      "title": "Choose the next harbor improvement",
-      "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T14:47:32Z"
+      "updatedAt": "2026-12-12T14:54:50Z"
     }
   ],
   "upNext": [
@@ -114,7 +115,7 @@
       "title": "Recover the red ferry",
       "role": "Playtest and QA",
       "status": "blocked",
-      "updatedAt": "2026-12-12T11:06:16Z",
+      "updatedAt": "2026-12-12T14:54:50Z",
       "summary": "Playtesters verify this change in the game."
     },
     {
@@ -122,7 +123,7 @@
       "title": "Undo the first pickup",
       "role": "Native engineering",
       "status": "working",
-      "updatedAt": "2026-12-12T14:54:20Z",
+      "updatedAt": "2026-12-12T14:54:49Z",
       "summary": "Engineering integrates the approved player change."
     },
     {
@@ -205,8 +206,8 @@
   },
   "counts": {
     "active": 2,
-    "queued": 0,
-    "blocked": 25,
+    "queued": 1,
+    "blocked": 24,
     "completed": 52
   },
   "staleAfterSeconds": 900
