@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T15:29:29Z",
+  "heartbeatAt": "2026-12-12T15:30:46Z",
   "state": "running",
-  "phase": "Native mobile production · Automatic installs await release QA",
+  "phase": "Ferry boarding and selection motion · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T15:29:28Z",
+  "lastActivityAt": "2026-12-12T15:30:28Z",
   "current": [
     {
       "id": "",
-      "title": "Native mobile production",
-      "role": "Native engineering",
+      "title": "Ferry boarding and selection motion",
+      "role": "Game design",
       "status": "working",
-      "updatedAt": "2026-12-12T15:28:59Z"
+      "updatedAt": "2026-12-12T15:30:00Z"
     },
     {
       "id": "",
       "title": "Native mobile production",
-      "role": "Production",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:26:36Z"
+      "role": "Native engineering",
+      "status": "todo",
+      "updatedAt": "2026-12-12T15:30:28Z"
     },
     {
       "id": "",
@@ -36,13 +36,6 @@
     },
     {
       "id": "",
-      "title": "A clearer chapter map",
-      "role": "Native engineering",
-      "status": "todo",
-      "updatedAt": "2026-12-12T15:23:43Z"
-    },
-    {
-      "id": "",
       "title": "Native iPhone build",
       "role": "Native engineering",
       "status": "todo",
@@ -50,17 +43,26 @@
     },
     {
       "id": "",
-      "title": "Ferry boarding and selection motion",
-      "role": "Game design",
-      "status": "in_review",
-      "updatedAt": "2026-12-12T15:19:42Z"
+      "title": "A clearer chapter map",
+      "role": "Native engineering",
+      "status": "awaiting_worker",
+      "updatedAt": "2026-12-12T15:30:28Z"
     },
     {
       "id": "",
-      "title": "Undo the first pickup",
-      "role": "Mobile interface",
+      "title": "First-player experience",
+      "role": "Native engineering",
       "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T15:17:37Z"
+      "updatedAt": "2026-12-12T15:05:26Z",
+      "githubIssue": 4
+    },
+    {
+      "id": "",
+      "title": "Optional rewards and game economy",
+      "role": "Mobile studio",
+      "status": "in_review",
+      "updatedAt": "2026-12-12T09:28:00Z",
+      "githubIssue": 4
     }
   ],
   "upNext": [
@@ -77,8 +79,8 @@
       "id": "",
       "title": "A clearer chapter map",
       "role": "Native engineering",
-      "status": "todo",
-      "updatedAt": "2026-12-12T15:23:43Z",
+      "status": "awaiting_worker",
+      "updatedAt": "2026-12-12T15:30:28Z",
       "summary": "The chart uses numbered buoys and one harbor detail card. Source checks cover the names and unlock messages for all 104 stops."
     },
     {
@@ -108,10 +110,10 @@
     {
       "id": "",
       "title": "Undo the first pickup",
-      "role": "Mobile interface",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T15:17:37Z",
-      "summary": "Mobile interface engineering implements the on-screen change."
+      "role": "Playtest and QA",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T15:22:27Z",
+      "summary": "Playtesters verify this change in the game."
     },
     {
       "id": "",
@@ -125,12 +127,40 @@
       "id": "",
       "title": "Ferry boarding and selection motion",
       "role": "Game design",
-      "status": "in_review",
-      "updatedAt": "2026-12-12T15:19:42Z",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:30:00Z",
       "summary": "Matched iPhone playtests show the last rider and second seat changing together. The public gallery includes normal and Reduce Motion recordings."
     }
   ],
   "completed": [
+    {
+      "id": "",
+      "title": "Boarding and passenger feedback",
+      "role": "Mobile interface",
+      "status": "done",
+      "updatedAt": "2026-12-12T15:30:25Z"
+    },
+    {
+      "id": "",
+      "title": "Channel Load Check",
+      "role": "Gameplay engineering",
+      "status": "done",
+      "updatedAt": "2026-12-12T15:30:25Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Production",
+      "status": "done",
+      "updatedAt": "2026-12-12T15:29:47Z"
+    },
+    {
+      "id": "",
+      "title": "Undo the first pickup",
+      "role": "Mobile interface",
+      "status": "done",
+      "updatedAt": "2026-12-12T15:29:36Z"
+    },
     {
       "id": "",
       "title": "Undo the first pickup",
@@ -159,35 +189,6 @@
       "status": "done",
       "updatedAt": "2026-12-12T10:34:19Z",
       "githubIssue": 4
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Gameplay engineering",
-      "status": "done",
-      "updatedAt": "2026-12-12T10:23:26Z"
-    },
-    {
-      "id": "",
-      "title": "Show the shared Island lesson",
-      "role": "Game design",
-      "status": "done",
-      "updatedAt": "2026-12-12T10:16:30Z"
-    },
-    {
-      "id": "",
-      "title": "Recovery and saved progress",
-      "role": "Production",
-      "status": "done",
-      "updatedAt": "2026-12-12T09:27:04Z",
-      "githubIssue": 4
-    },
-    {
-      "id": "",
-      "title": "Choose the next harbor improvement",
-      "role": "Game design",
-      "status": "done",
-      "updatedAt": "2026-12-12T09:23:55Z"
     }
   ],
   "runtime": {
@@ -198,13 +199,82 @@
     "installedAt": "2026-12-12T15:23:19Z"
   },
   "counts": {
-    "active": 2,
+    "active": 1,
     "queued": 4,
     "blocked": 31,
-    "completed": 54
+    "completed": 56
   },
   "staleAfterSeconds": 900,
   "board": [
+    {
+      "title": "A clearer chapter map",
+      "role": "Native engineering",
+      "status": "awaiting_worker",
+      "updatedAt": "2026-12-12T15:30:28Z",
+      "owner": "Unity Developer",
+      "key": "da0abc5d717a50f8",
+      "summary": "The chart uses numbered buoys and one harbor detail card. Source checks cover the names and unlock messages for all 104 stops."
+    },
+    {
+      "title": "Native mobile production",
+      "role": "Native engineering",
+      "status": "todo",
+      "updatedAt": "2026-12-12T15:30:28Z",
+      "owner": "Unity Developer",
+      "key": "8f5bd80856170568"
+    },
+    {
+      "title": "Boarding and passenger feedback",
+      "role": "Mobile interface",
+      "status": "done",
+      "updatedAt": "2026-12-12T15:30:25Z",
+      "owner": "Mobile UI & Accessibility Developer",
+      "key": "79cfa39cbc9443b5"
+    },
+    {
+      "title": "Channel Load Check",
+      "role": "Gameplay engineering",
+      "status": "done",
+      "updatedAt": "2026-12-12T15:30:25Z",
+      "owner": "Mobile Gameplay & Levels Developer",
+      "key": "01963fec7039dbab"
+    },
+    {
+      "title": "Ferry boarding and selection motion",
+      "role": "Game design",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:30:00Z",
+      "owner": "Game & UX Designer",
+      "key": "58bb734ea1e85e83",
+      "stage": "Design",
+      "summary": "Matched iPhone playtests show the last rider and second seat changing together. The public gallery includes normal and Reduce Motion recordings."
+    },
+    {
+      "title": "Recovery and saved progress",
+      "role": "Mobile studio",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T15:29:51Z",
+      "owner": "Unassigned",
+      "key": "dabf27d5ea1f999b"
+    },
+    {
+      "title": "Native mobile production",
+      "role": "Production",
+      "status": "done",
+      "updatedAt": "2026-12-12T15:29:47Z",
+      "owner": "Studio Producer",
+      "key": "f16027ae8affdfef"
+    },
+    {
+      "title": "Undo the first pickup",
+      "role": "Mobile interface",
+      "status": "done",
+      "updatedAt": "2026-12-12T15:29:36Z",
+      "owner": "Mobile UI & Accessibility Developer",
+      "key": "47f53540f5b88c8d",
+      "stage": "Interface",
+      "summary": "Mobile interface engineering implements the on-screen change."
+    },
     {
       "title": "Native mobile production",
       "role": "Game design",
@@ -222,30 +292,6 @@
       "owner": "Mobile UI & Accessibility Developer",
       "key": "a0f3d8f41399a636",
       "stage": "Interface"
-    },
-    {
-      "title": "Recovery and saved progress",
-      "role": "Mobile studio",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T15:29:00Z",
-      "owner": "Unassigned",
-      "key": "dabf27d5ea1f999b"
-    },
-    {
-      "title": "Native mobile production",
-      "role": "Native engineering",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:28:59Z",
-      "owner": "Unity Developer",
-      "key": "8f5bd80856170568"
-    },
-    {
-      "title": "Native mobile production",
-      "role": "Production",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:26:36Z",
-      "owner": "Studio Producer",
-      "key": "f16027ae8affdfef"
     },
     {
       "title": "Touch controls and accessibility",
@@ -281,15 +327,6 @@
       "summary": "The chart uses numbered buoys and one harbor detail card. Source checks cover the names and unlock messages for all 104 stops."
     },
     {
-      "title": "A clearer chapter map",
-      "role": "Native engineering",
-      "status": "todo",
-      "updatedAt": "2026-12-12T15:23:43Z",
-      "owner": "Unity Developer",
-      "key": "da0abc5d717a50f8",
-      "summary": "The chart uses numbered buoys and one harbor detail card. Source checks cover the names and unlock messages for all 104 stops."
-    },
-    {
       "title": "Native iPhone build",
       "role": "Native engineering",
       "status": "todo",
@@ -307,16 +344,6 @@
       "key": "bd66cacd23dcf026",
       "stage": "QA",
       "summary": "Playtesters verify this change in the game."
-    },
-    {
-      "title": "Ferry boarding and selection motion",
-      "role": "Game design",
-      "status": "in_review",
-      "updatedAt": "2026-12-12T15:19:42Z",
-      "owner": "Game & UX Designer",
-      "key": "58bb734ea1e85e83",
-      "stage": "Design",
-      "summary": "Matched iPhone playtests show the last rider and second seat changing together. The public gallery includes normal and Reduce Motion recordings."
     },
     {
       "title": "Native mobile production",
@@ -353,16 +380,6 @@
       "owner": "Mobile UI & Accessibility Developer",
       "key": "4fc69db26b1a42ac",
       "stage": "Interface"
-    },
-    {
-      "title": "Undo the first pickup",
-      "role": "Mobile interface",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T15:17:37Z",
-      "owner": "Mobile UI & Accessibility Developer",
-      "key": "47f53540f5b88c8d",
-      "stage": "Interface",
-      "summary": "Mobile interface engineering implements the on-screen change."
     },
     {
       "title": "Channel Load Check",
@@ -944,14 +961,6 @@
       "stage": "Build"
     },
     {
-      "title": "Boarding and passenger feedback",
-      "role": "Mobile interface",
-      "status": "done",
-      "updatedAt": "2026-12-11T15:29:03Z",
-      "owner": "Mobile UI & Accessibility Developer",
-      "key": "79cfa39cbc9443b5"
-    },
-    {
       "title": "Choose the next harbor improvement",
       "role": "Game design",
       "status": "done",
@@ -960,14 +969,6 @@
       "key": "e4fd6b3ed1345bcc",
       "stage": "Design",
       "summary": "Game design reviews player friction and prepares one proposal for the next implementation handoff."
-    },
-    {
-      "title": "Channel Load Check",
-      "role": "Gameplay engineering",
-      "status": "done",
-      "updatedAt": "2026-12-11T15:26:19Z",
-      "owner": "Mobile Gameplay & Levels Developer",
-      "key": "01963fec7039dbab"
     },
     {
       "title": "Choose the next harbor improvement",
