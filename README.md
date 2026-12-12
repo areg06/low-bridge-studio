@@ -5,8 +5,8 @@
 >
 > Native mobile production · Automatic installs await release QA
 >
-> Last check-in **12 Dec 2026, 19:51 Yerevan**.
-> Next check-in due by **12 Dec 2026, 20:06 Yerevan**.
+> Last check-in **12 Dec 2026, 19:52 Yerevan**.
+> Next check-in due by **12 Dec 2026, 20:07 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,14 +18,12 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**3** active · **0** queued · **61** completed
+**2** active · **0** queued · **62** completed
 
 - **Native mobile production**  
   Mobile interface · Working · 12 Dec 2026, 19:50 Yerevan
 - **Native mobile production**  
   Game research · Working · 12 Dec 2026, 19:50 Yerevan
-- **A clearer chapter map**  
-  Production · Working · 12 Dec 2026, 19:50 Yerevan
 - **Native iPhone build**  
   Native engineering · Awaiting worker · 12 Dec 2026, 19:50 Yerevan
 - **[First-player experience](https://github.com/areg06/low-bridge-studio/issues/4)**  
@@ -36,11 +34,15 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
   Game design · In review · 12 Dec 2026, 12:20 Yerevan
 - **Readable Ferry Load**  
   Native engineering · Blocked · 12 Dec 2026, 19:50 Yerevan
+- **Safe Harbor Browsing**  
+  Native engineering · Blocked · 12 Dec 2026, 19:50 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 19:50 Yerevan**.
+Latest recorded activity **12 Dec 2026, 19:52 Yerevan**.
 
+- **A clearer chapter map**  
+  Production · Done · 12 Dec 2026, 19:52 Yerevan
 - **Harbor puzzles and level progression**  
   Mobile studio · Done · 12 Dec 2026, 19:46 Yerevan
 - **Touch controls and accessibility**  
@@ -55,8 +57,6 @@ Latest recorded activity **12 Dec 2026, 19:50 Yerevan**.
   Mobile interface · Done · 12 Dec 2026, 19:30 Yerevan
 - **Channel Load Check**  
   Gameplay engineering · Done · 12 Dec 2026, 19:30 Yerevan
-- **Native mobile production**  
-  Production · Done · 12 Dec 2026, 19:29 Yerevan
 
 ## Playtesting
 

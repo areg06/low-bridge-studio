@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T15:51:16Z",
+  "heartbeatAt": "2026-12-12T15:52:28Z",
   "state": "running",
   "phase": "Native mobile production · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T15:50:48Z",
+  "lastActivityAt": "2026-12-12T15:52:14Z",
   "current": [
     {
       "id": "",
@@ -19,13 +19,6 @@
       "role": "Game research",
       "status": "working",
       "updatedAt": "2026-12-12T15:50:19Z"
-    },
-    {
-      "id": "",
-      "title": "A clearer chapter map",
-      "role": "Production",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:50:17Z"
     },
     {
       "id": "",
@@ -64,6 +57,13 @@
       "role": "Native engineering",
       "status": "blocked",
       "updatedAt": "2026-12-12T15:50:18Z"
+    },
+    {
+      "id": "",
+      "title": "Safe Harbor Browsing",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T15:50:18Z"
     }
   ],
   "upNext": [
@@ -80,8 +80,8 @@
       "id": "",
       "title": "A clearer chapter map",
       "role": "Production",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:50:17Z",
+      "status": "handoff_complete",
+      "updatedAt": "2026-12-12T15:52:14Z",
       "summary": "The chart uses numbered buoys and one harbor detail card. Source checks cover the names and unlock messages for all 104 stops."
     },
     {
@@ -136,6 +136,13 @@
   "completed": [
     {
       "id": "",
+      "title": "A clearer chapter map",
+      "role": "Production",
+      "status": "done",
+      "updatedAt": "2026-12-12T15:52:14Z"
+    },
+    {
+      "id": "",
       "title": "Harbor puzzles and level progression",
       "role": "Mobile studio",
       "status": "done",
@@ -182,13 +189,6 @@
       "role": "Gameplay engineering",
       "status": "done",
       "updatedAt": "2026-12-12T15:30:25Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Production",
-      "status": "done",
-      "updatedAt": "2026-12-12T15:29:47Z"
     }
   ],
   "runtime": {
@@ -199,13 +199,22 @@
     "installedAt": "2026-12-12T15:23:19Z"
   },
   "counts": {
-    "active": 3,
+    "active": 2,
     "queued": 0,
     "blocked": 28,
-    "completed": 61
+    "completed": 62
   },
   "staleAfterSeconds": 900,
   "board": [
+    {
+      "title": "A clearer chapter map",
+      "role": "Production",
+      "status": "done",
+      "updatedAt": "2026-12-12T15:52:14Z",
+      "owner": "Studio Producer",
+      "key": "709481c43329ccb6",
+      "summary": "The chart uses numbered buoys and one harbor detail card. Source checks cover the names and unlock messages for all 104 stops."
+    },
     {
       "title": "Native mobile production",
       "role": "Mobile interface",
@@ -286,15 +295,6 @@
       "owner": "Unity Developer",
       "key": "632ad6319f0f7b7e",
       "stage": "Build"
-    },
-    {
-      "title": "A clearer chapter map",
-      "role": "Production",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:50:17Z",
-      "owner": "Studio Producer",
-      "key": "709481c43329ccb6",
-      "summary": "The chart uses numbered buoys and one harbor detail card. Source checks cover the names and unlock messages for all 104 stops."
     },
     {
       "title": "Harbor puzzles and level progression",
