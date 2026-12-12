@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T04:57:32Z",
+  "heartbeatAt": "2026-12-12T04:58:44Z",
   "state": "idle",
   "phase": "Native iPhone input is reserved; waiting for a release handoff",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T04:57:31Z",
+  "lastActivityAt": "2026-12-12T04:58:11Z",
   "current": [
-    {
-      "id": "",
-      "title": "Readable text after returning to the game",
-      "role": "Playtest and QA",
-      "status": "todo",
-      "updatedAt": "2026-12-12T04:57:31Z"
-    },
     {
       "id": "",
       "title": "Touch controls and accessibility",
       "role": "Mobile interface",
       "status": "todo",
       "updatedAt": "2026-12-11T22:13:35Z"
+    },
+    {
+      "id": "",
+      "title": "Readable text after returning to the game",
+      "role": "Playtest and QA",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T04:58:11Z"
     },
     {
       "id": "",
@@ -124,8 +124,8 @@
   ],
   "counts": {
     "active": 0,
-    "queued": 2,
-    "blocked": 11,
+    "queued": 1,
+    "blocked": 12,
     "completed": 28
   },
   "staleAfterSeconds": 900
