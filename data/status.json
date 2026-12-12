@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T08:02:46Z",
+  "heartbeatAt": "2026-12-12T08:04:31Z",
   "state": "running",
-  "phase": "A replay target on the win screen · Director installations await QA",
+  "phase": "Building the native iPhone app · Director installations await QA",
   "stopReason": null,
   "lastActivityAt": "2026-12-12T08:00:46Z",
   "current": [
@@ -181,7 +181,7 @@
   ],
   "runtime": {
     "service": "online",
-    "build": "idle",
+    "build": "building",
     "nativeInput": "reserved",
     "installation": "awaiting_qa"
   },

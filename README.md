@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> A replay target on the win screen · Director installations await QA
+> Building the native iPhone app · Director installations await QA
 >
-> Last check-in **12 Dec 2026, 12:02 Yerevan**.
-> Next check-in due by **12 Dec 2026, 12:17 Yerevan**.
+> Last check-in **12 Dec 2026, 12:04 Yerevan**.
+> Next check-in due by **12 Dec 2026, 12:19 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
