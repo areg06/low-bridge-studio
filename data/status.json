@@ -1,11 +1,18 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T15:27:43Z",
+  "heartbeatAt": "2026-12-12T15:29:29Z",
   "state": "running",
   "phase": "Native mobile production · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T15:26:36Z",
+  "lastActivityAt": "2026-12-12T15:29:28Z",
   "current": [
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Native engineering",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:28:59Z"
+    },
     {
       "id": "",
       "title": "Native mobile production",
@@ -16,9 +23,9 @@
     {
       "id": "",
       "title": "Native mobile production",
-      "role": "Native engineering",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:25:42Z"
+      "role": "Mobile interface",
+      "status": "todo",
+      "updatedAt": "2026-12-12T15:29:11Z"
     },
     {
       "id": "",
@@ -40,13 +47,6 @@
       "role": "Native engineering",
       "status": "todo",
       "updatedAt": "2026-12-12T15:23:25Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Mobile interface",
-      "status": "todo",
-      "updatedAt": "2026-12-12T15:21:58Z"
     },
     {
       "id": "",
@@ -207,6 +207,40 @@
   "board": [
     {
       "title": "Native mobile production",
+      "role": "Game design",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T15:29:28Z",
+      "owner": "Game & UX Designer",
+      "key": "8290307a86816ccd",
+      "stage": "Design"
+    },
+    {
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "todo",
+      "updatedAt": "2026-12-12T15:29:11Z",
+      "owner": "Mobile UI & Accessibility Developer",
+      "key": "a0f3d8f41399a636",
+      "stage": "Interface"
+    },
+    {
+      "title": "Recovery and saved progress",
+      "role": "Mobile studio",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T15:29:00Z",
+      "owner": "Unassigned",
+      "key": "dabf27d5ea1f999b"
+    },
+    {
+      "title": "Native mobile production",
+      "role": "Native engineering",
+      "status": "working",
+      "updatedAt": "2026-12-12T15:28:59Z",
+      "owner": "Unity Developer",
+      "key": "8f5bd80856170568"
+    },
+    {
+      "title": "Native mobile production",
       "role": "Production",
       "status": "working",
       "updatedAt": "2026-12-12T15:26:36Z",
@@ -220,22 +254,6 @@
       "updatedAt": "2026-12-12T15:26:36Z",
       "owner": "Studio Producer",
       "key": "f97228271d66f29e"
-    },
-    {
-      "title": "Native mobile production",
-      "role": "Native engineering",
-      "status": "working",
-      "updatedAt": "2026-12-12T15:25:42Z",
-      "owner": "Unity Developer",
-      "key": "8f5bd80856170568"
-    },
-    {
-      "title": "Recovery and saved progress",
-      "role": "Mobile studio",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T15:25:42Z",
-      "owner": "Unassigned",
-      "key": "dabf27d5ea1f999b"
     },
     {
       "title": "Recovery and saved progress",
@@ -289,24 +307,6 @@
       "key": "bd66cacd23dcf026",
       "stage": "QA",
       "summary": "Playtesters verify this change in the game."
-    },
-    {
-      "title": "Native mobile production",
-      "role": "Mobile interface",
-      "status": "todo",
-      "updatedAt": "2026-12-12T15:21:58Z",
-      "owner": "Mobile UI & Accessibility Developer",
-      "key": "a0f3d8f41399a636",
-      "stage": "Interface"
-    },
-    {
-      "title": "Native mobile production",
-      "role": "Game design",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T15:20:28Z",
-      "owner": "Game & UX Designer",
-      "key": "8290307a86816ccd",
-      "stage": "Design"
     },
     {
       "title": "Ferry boarding and selection motion",
