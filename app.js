@@ -117,7 +117,7 @@ function render(data, tasksChanged) {
   if (runtime.service === "offline") signals.push("Production service offline");
   if (runtime.build === "building") signals.push("iPhone build compiling");
   if (runtime.nativeInput === "reserved") signals.push("iPhone test lane reserved");
-  if (runtime.installation === "awaiting_qa") signals.push("installation awaits QA");
+  if (runtime.installation === "awaiting_qa") signals.push("Automatic installs await release QA");
   const installed = timestamp(runtime.installedAt);
   if (installed !== null) {
     const releaseTitle = typeof runtime.installedTitle === "string" ? " · "+runtime.installedTitle : "";
