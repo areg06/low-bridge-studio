@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T10:23:45Z",
+  "heartbeatAt": "2026-12-12T10:28:39Z",
   "state": "running",
   "phase": "Native iPhone build · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T10:23:26Z",
+  "lastActivityAt": "2026-12-12T10:28:39Z",
   "current": [
     {
       "id": "",
@@ -49,18 +49,18 @@
       "title": "Native mobile production",
       "role": "Mobile interface",
       "status": "blocked",
-      "updatedAt": "2026-12-12T10:13:38Z"
+      "updatedAt": "2026-12-12T10:28:39Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T10:28:38Z"
     },
     {
       "id": "",
       "title": "Channel Load Check",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T10:13:38Z"
-    },
-    {
-      "id": "",
-      "title": "Readable Ferry Load",
       "role": "Native engineering",
       "status": "blocked",
       "updatedAt": "2026-12-12T10:13:38Z"
