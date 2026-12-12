@@ -1,19 +1,11 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T08:28:47Z",
+  "heartbeatAt": "2026-12-12T08:30:28Z",
   "state": "running",
-  "phase": "Which ferry sails next · Automatic installs await release QA",
+  "phase": "Building the native iPhone app · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T08:28:36Z",
+  "lastActivityAt": "2026-12-12T08:30:14Z",
   "current": [
-    {
-      "id": "",
-      "title": "Which ferry sails next",
-      "role": "Production",
-      "status": "working",
-      "updatedAt": "2026-12-12T08:28:10Z",
-      "githubIssue": 5
-    },
     {
       "id": "",
       "title": "Native iPhone build",
@@ -67,6 +59,13 @@
       "status": "in_review",
       "updatedAt": "2026-12-12T05:09:21Z",
       "githubIssue": 4
+    },
+    {
+      "id": "",
+      "title": "Channel Load Check",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T08:28:36Z"
     }
   ],
   "upNext": [
@@ -92,8 +91,8 @@
       "id": "",
       "title": "Which ferry sails next",
       "role": "Production",
-      "status": "working",
-      "updatedAt": "2026-12-12T08:28:10Z",
+      "status": "handoff_complete",
+      "updatedAt": "2026-12-12T08:30:14Z",
       "githubIssue": 5,
       "summary": "After one ferry reaches Home, the board identifies the ferry that will take the next turn."
     },
@@ -131,6 +130,14 @@
     }
   ],
   "completed": [
+    {
+      "id": "",
+      "title": "Which ferry sails next",
+      "role": "Production",
+      "status": "done",
+      "updatedAt": "2026-12-12T08:30:14Z",
+      "githubIssue": 5
+    },
     {
       "id": "",
       "title": "Harbor puzzles and level progression",
@@ -182,29 +189,21 @@
       "role": "Game design",
       "status": "done",
       "updatedAt": "2026-12-12T07:58:02Z"
-    },
-    {
-      "id": "",
-      "title": "Dogleg Reach",
-      "role": "Mobile interface",
-      "status": "done",
-      "updatedAt": "2026-12-12T07:44:11Z",
-      "githubIssue": 5
     }
   ],
   "runtime": {
     "service": "online",
-    "build": "idle",
+    "build": "building",
     "nativeInput": "available",
     "installation": "awaiting_qa",
     "installedAt": "2026-12-12T08:12:54Z",
     "installedTitle": "See the shortest route"
   },
   "counts": {
-    "active": 2,
+    "active": 1,
     "queued": 0,
     "blocked": 23,
-    "completed": 43
+    "completed": 44
   },
   "staleAfterSeconds": 900
 }
