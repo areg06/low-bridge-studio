@@ -5,8 +5,8 @@
 >
 > Show one crossing left · Automatic installs await release QA
 >
-> Last check-in **12 Dec 2026, 13:24 Yerevan**.
-> Next check-in due by **12 Dec 2026, 13:39 Yerevan**.
+> Last check-in **12 Dec 2026, 13:26 Yerevan**.
+> Next check-in due by **12 Dec 2026, 13:41 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -34,12 +34,12 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
   Game design · In review · 12 Dec 2026, 12:20 Yerevan
 - **[Optional rewards and game economy](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Mobile studio · In review · 12 Dec 2026, 09:09 Yerevan
-- **[First-player experience](https://github.com/areg06/low-bridge-studio/issues/4)**  
-  Playtest and QA · Blocked · 12 Dec 2026, 13:23 Yerevan
+- **Native mobile production**  
+  Mobile interface · Blocked · 12 Dec 2026, 13:26 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 13:24 Yerevan**.
+Latest recorded activity **12 Dec 2026, 13:26 Yerevan**.
 
 - **Choose the next harbor improvement**  
   Game design · Done · 12 Dec 2026, 13:23 Yerevan

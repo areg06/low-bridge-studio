@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T09:24:50Z",
+  "heartbeatAt": "2026-12-12T09:26:32Z",
   "state": "running",
   "phase": "Show one crossing left · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T09:24:24Z",
+  "lastActivityAt": "2026-12-12T09:26:25Z",
   "current": [
     {
       "id": "",
@@ -62,11 +62,10 @@
     },
     {
       "id": "",
-      "title": "First-player experience",
-      "role": "Playtest and QA",
+      "title": "Native mobile production",
+      "role": "Mobile interface",
       "status": "blocked",
-      "updatedAt": "2026-12-12T09:23:52Z",
-      "githubIssue": 4
+      "updatedAt": "2026-12-12T09:26:25Z"
     }
   ],
   "upNext": [
@@ -102,7 +101,7 @@
       "title": "Choose the next harbor improvement",
       "role": "Game design",
       "status": "blocked",
-      "updatedAt": "2026-12-12T09:11:24Z",
+      "updatedAt": "2026-12-12T09:26:25Z",
       "summary": "Game design reviews player friction and prepares one proposal for the next implementation handoff."
     },
     {
