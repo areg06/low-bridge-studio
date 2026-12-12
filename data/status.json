@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T05:57:07Z",
+  "heartbeatAt": "2026-12-12T06:07:41Z",
   "state": "running",
   "phase": "Director’s mobile request · New features are on hold for release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T05:55:09Z",
+  "lastActivityAt": "2026-12-12T06:05:08Z",
   "current": [
     {
       "id": "",
@@ -20,6 +20,20 @@
       "role": "Mobile interface",
       "status": "todo",
       "updatedAt": "2026-12-11T22:13:35Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Game design",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T06:05:08Z"
+    },
+    {
+      "id": "",
+      "title": "Undo Receipt",
+      "role": "Playtest and QA",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T06:05:07Z"
     },
     {
       "id": "",
@@ -48,20 +62,6 @@
       "role": "Native engineering",
       "status": "blocked",
       "updatedAt": "2026-12-12T05:54:30Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Mobile interface",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T05:54:30Z"
-    },
-    {
-      "id": "",
-      "title": "Channel Load Check",
-      "role": "Playtest and QA",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T05:54:26Z"
     }
   ],
   "completed": [
