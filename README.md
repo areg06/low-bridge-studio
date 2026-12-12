@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> First-player experience · New features are on hold for release QA
+> Touch controls and accessibility · New features are on hold for release QA
 >
-> Last check-in **12 Dec 2026, 11:42 Yerevan**.
-> Next check-in due by **12 Dec 2026, 11:57 Yerevan**.
+> Last check-in **12 Dec 2026, 11:44 Yerevan**.
+> Next check-in due by **12 Dec 2026, 11:59 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -20,8 +20,8 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 **2** active · **0** queued · **36** completed
 
-- **First-player experience**  
-  Production · Working · 12 Dec 2026, 11:42 Yerevan
+- **Touch controls and accessibility**  
+  Production · Working · 12 Dec 2026, 11:43 Yerevan
 - **Dogleg Reach**  
   Mobile interface · Working · 12 Dec 2026, 11:41 Yerevan
 - **Native iPhone build**  
@@ -29,17 +29,17 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 - **Optional rewards and game economy**  
   Mobile studio · In review · 12 Dec 2026, 09:09 Yerevan
 - **First-player experience**  
+  Production · Blocked · 12 Dec 2026, 11:43 Yerevan
+- **First-player experience**  
   Production · Blocked · 12 Dec 2026, 11:42 Yerevan
 - **Native mobile production**  
   Mobile interface · Blocked · 12 Dec 2026, 11:42 Yerevan
 - **Readable Ferry Load**  
   Native engineering · Blocked · 12 Dec 2026, 11:42 Yerevan
-- **Channel Load Check**  
-  Native engineering · Blocked · 12 Dec 2026, 11:42 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 11:42 Yerevan**.
+Latest recorded activity **12 Dec 2026, 11:43 Yerevan**.
 
 - **Harbor puzzles and level progression**  
   Production · Done · 12 Dec 2026, 11:41 Yerevan

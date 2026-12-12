@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T07:42:50Z",
+  "heartbeatAt": "2026-12-12T07:44:02Z",
   "state": "running",
-  "phase": "First-player experience · New features are on hold for release QA",
+  "phase": "Touch controls and accessibility · New features are on hold for release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T07:42:47Z",
+  "lastActivityAt": "2026-12-12T07:43:37Z",
   "current": [
     {
       "id": "",
-      "title": "First-player experience",
+      "title": "Touch controls and accessibility",
       "role": "Production",
       "status": "working",
-      "updatedAt": "2026-12-12T07:42:20Z"
+      "updatedAt": "2026-12-12T07:43:37Z"
     },
     {
       "id": "",
@@ -39,6 +39,13 @@
       "title": "First-player experience",
       "role": "Production",
       "status": "blocked",
+      "updatedAt": "2026-12-12T07:43:37Z"
+    },
+    {
+      "id": "",
+      "title": "First-player experience",
+      "role": "Production",
+      "status": "blocked",
       "updatedAt": "2026-12-12T07:42:47Z"
     },
     {
@@ -51,13 +58,6 @@
     {
       "id": "",
       "title": "Readable Ferry Load",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T07:42:34Z"
-    },
-    {
-      "id": "",
-      "title": "Channel Load Check",
       "role": "Native engineering",
       "status": "blocked",
       "updatedAt": "2026-12-12T07:42:34Z"
