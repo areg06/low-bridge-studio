@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T08:14:11Z",
+  "heartbeatAt": "2026-12-12T08:15:36Z",
   "state": "running",
   "phase": "Native mobile production · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T08:14:06Z",
+  "lastActivityAt": "2026-12-12T08:15:23Z",
   "current": [
     {
       "id": "",
@@ -31,19 +31,19 @@
     },
     {
       "id": "",
+      "title": "Native iPhone build",
+      "role": "Mobile interface",
+      "status": "todo",
+      "updatedAt": "2026-12-12T08:14:49Z",
+      "githubIssue": 4
+    },
+    {
+      "id": "",
       "title": "Tap the pickup or finish marker",
       "role": "Production",
       "status": "todo",
       "updatedAt": "2026-12-12T08:11:57Z",
       "githubIssue": 5
-    },
-    {
-      "id": "",
-      "title": "Native iPhone build",
-      "role": "Mobile interface",
-      "status": "todo",
-      "updatedAt": "2026-12-12T08:07:47Z",
-      "githubIssue": 4
     },
     {
       "id": "",
