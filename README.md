@@ -5,8 +5,8 @@
 >
 > Building the native iPhone app · Automatic installs await release QA
 >
-> Last check-in **12 Dec 2026, 14:50 Yerevan**.
-> Next check-in due by **12 Dec 2026, 15:05 Yerevan**.
+> Last check-in **12 Dec 2026, 14:51 Yerevan**.
+> Next check-in due by **12 Dec 2026, 15:06 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,12 +18,12 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**1** active · **0** queued · **51** completed
+**2** active · **0** queued · **51** completed
 
+- **Undo the first pickup**  
+  Mobile interface · Working · 12 Dec 2026, 14:50 Yerevan
 - **Recover the red ferry**  
   Native engineering · Working · 12 Dec 2026, 14:50 Yerevan
-- **Undo the first pickup**  
-  Mobile interface · Awaiting worker · 12 Dec 2026, 14:50 Yerevan
 - **[First-player experience](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Native engineering · Awaiting worker · 12 Dec 2026, 14:50 Yerevan
 - **[Optional rewards and game economy](https://github.com/areg06/low-bridge-studio/issues/4)**  

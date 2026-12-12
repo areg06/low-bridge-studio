@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T10:50:16Z",
+  "heartbeatAt": "2026-12-12T10:51:31Z",
   "state": "running",
   "phase": "Building the native iPhone app · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T10:50:09Z",
+  "lastActivityAt": "2026-12-12T10:50:43Z",
   "current": [
+    {
+      "id": "",
+      "title": "Undo the first pickup",
+      "role": "Mobile interface",
+      "status": "working",
+      "updatedAt": "2026-12-12T10:50:43Z"
+    },
     {
       "id": "",
       "title": "Recover the red ferry",
       "role": "Native engineering",
       "status": "working",
       "updatedAt": "2026-12-12T10:50:09Z"
-    },
-    {
-      "id": "",
-      "title": "Undo the first pickup",
-      "role": "Mobile interface",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T10:50:07Z"
     },
     {
       "id": "",
@@ -122,8 +122,8 @@
       "id": "",
       "title": "Undo the first pickup",
       "role": "Mobile interface",
-      "status": "awaiting_worker",
-      "updatedAt": "2026-12-12T10:50:07Z",
+      "status": "working",
+      "updatedAt": "2026-12-12T10:50:43Z",
       "summary": "Mobile interface engineering implements the on-screen change."
     }
   ],
@@ -198,7 +198,7 @@
     "installedTitle": "See the shortest route"
   },
   "counts": {
-    "active": 1,
+    "active": 2,
     "queued": 0,
     "blocked": 23,
     "completed": 51
