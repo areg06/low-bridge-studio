@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T05:12:23Z",
+  "heartbeatAt": "2026-12-12T05:15:41Z",
   "state": "idle",
   "phase": "Native iPhone input is reserved; waiting for a release handoff",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T05:12:17Z",
+  "lastActivityAt": "2026-12-12T05:15:26Z",
   "current": [
     {
       "id": "",
@@ -12,6 +12,13 @@
       "role": "Mobile interface",
       "status": "todo",
       "updatedAt": "2026-12-11T22:13:35Z"
+    },
+    {
+      "id": "",
+      "title": "Undo Receipt",
+      "role": "Playtest and QA",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T05:15:26Z"
     },
     {
       "id": "",
@@ -34,13 +41,6 @@
       "role": "Game design",
       "status": "blocked",
       "updatedAt": "2026-12-12T05:01:37Z"
-    },
-    {
-      "id": "",
-      "title": "Undo Receipt",
-      "role": "Playtest and QA",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T05:00:26Z"
     },
     {
       "id": "",
