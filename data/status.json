@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T08:25:11Z",
+  "heartbeatAt": "2026-12-12T08:26:28Z",
   "state": "running",
   "phase": "Building the native iPhone app · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T08:24:45Z",
+  "lastActivityAt": "2026-12-12T08:26:20Z",
   "current": [
     {
       "id": "",
