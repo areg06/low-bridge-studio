@@ -1,129 +1,178 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T07:54:08Z",
+  "heartbeatAt": "2026-12-12T07:55:17Z",
   "state": "running",
-  "phase": "Native mobile production · New features are on hold for release QA",
+  "phase": "Building the native iPhone app · Director installations await QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T07:53:33Z",
+  "lastActivityAt": "2026-12-12T07:55:05Z",
   "current": [
     {
       "id": "",
-      "title": "Native mobile production",
+      "title": "Choose the next harbor improvement",
       "role": "Game design",
       "status": "working",
-      "updatedAt": "2026-12-12T07:53:32Z"
+      "updatedAt": "2026-12-12T07:54:59Z"
+    },
+    {
+      "id": "",
+      "title": "A replay target on the win screen",
+      "role": "Mobile interface",
+      "status": "working",
+      "updatedAt": "2026-12-12T07:54:43Z",
+      "githubIssue": 5
     },
     {
       "id": "",
       "title": "Bus Jam iPhone interface research",
       "role": "Production",
       "status": "working",
-      "updatedAt": "2026-12-12T07:49:47Z"
-    },
-    {
-      "id": "",
-      "title": "Touch controls and accessibility",
-      "role": "Mobile interface",
-      "status": "working",
-      "updatedAt": "2026-12-12T07:49:47Z"
-    },
-    {
-      "id": "",
-      "title": "Native mobile production",
-      "role": "Game design",
-      "status": "todo",
-      "updatedAt": "2026-12-12T07:53:33Z"
+      "updatedAt": "2026-12-12T07:49:47Z",
+      "githubIssue": 5
     },
     {
       "id": "",
       "title": "Harbor puzzles and level progression",
       "role": "Production",
       "status": "todo",
-      "updatedAt": "2026-12-12T07:50:17Z"
+      "updatedAt": "2026-12-12T07:50:17Z",
+      "githubIssue": 5
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Production",
+      "status": "in_review",
+      "updatedAt": "2026-12-12T07:54:58Z",
+      "githubIssue": 5
     },
     {
       "id": "",
       "title": "Native iPhone build",
       "role": "Mobile interface",
       "status": "in_review",
-      "updatedAt": "2026-12-12T06:08:58Z"
+      "updatedAt": "2026-12-12T06:08:58Z",
+      "githubIssue": 4
     },
     {
       "id": "",
       "title": "Optional rewards and game economy",
       "role": "Mobile studio",
       "status": "in_review",
-      "updatedAt": "2026-12-12T05:09:21Z"
+      "updatedAt": "2026-12-12T05:09:21Z",
+      "githubIssue": 4
     },
     {
       "id": "",
       "title": "First-player experience",
-      "role": "Playtest and QA",
+      "role": "Production",
       "status": "blocked",
-      "updatedAt": "2026-12-12T07:52:46Z"
+      "updatedAt": "2026-12-12T07:55:05Z",
+      "githubIssue": 5
+    }
+  ],
+  "upNext": [
+    {
+      "id": "",
+      "title": "Tap the pickup or finish marker",
+      "role": "Production",
+      "status": "handoff_complete",
+      "updatedAt": "2026-12-12T07:51:28Z",
+      "githubIssue": 5,
+      "summary": "Tapping the passenger pointer or the finish flag makes the same crossing as tapping its dock."
+    },
+    {
+      "id": "",
+      "title": "A replay target on the win screen",
+      "role": "Mobile interface",
+      "status": "working",
+      "updatedAt": "2026-12-12T07:54:43Z",
+      "githubIssue": 5,
+      "summary": "After a clear, the win screen gives the player an achievable target for the next voyage."
+    },
+    {
+      "id": "",
+      "title": "Choose the next harbor improvement",
+      "role": "Game design",
+      "status": "working",
+      "updatedAt": "2026-12-12T07:54:59Z",
+      "summary": "Game design reviews player friction and prepares one proposal for the next implementation handoff."
     }
   ],
   "completed": [
     {
       "id": "",
-      "title": "Native mobile production",
+      "title": "Tap the pickup or finish marker",
       "role": "Production",
       "status": "done",
-      "updatedAt": "2026-12-12T07:51:28Z"
+      "updatedAt": "2026-12-12T07:51:28Z",
+      "githubIssue": 5
     },
     {
       "id": "",
       "title": "Dogleg Reach",
       "role": "Mobile interface",
       "status": "done",
-      "updatedAt": "2026-12-12T07:44:11Z"
+      "updatedAt": "2026-12-12T07:44:11Z",
+      "githubIssue": 5
     },
     {
       "id": "",
       "title": "Touch controls and accessibility",
       "role": "Game research",
       "status": "done",
-      "updatedAt": "2026-12-12T07:41:07Z"
+      "updatedAt": "2026-12-12T07:41:07Z",
+      "githubIssue": 5
     },
     {
       "id": "",
       "title": "Recovery and saved progress",
       "role": "Mobile interface",
       "status": "done",
-      "updatedAt": "2026-12-12T05:48:02Z"
+      "updatedAt": "2026-12-12T05:48:02Z",
+      "githubIssue": 4
     },
     {
       "id": "",
       "title": "Harbor puzzles and level progression",
       "role": "Gameplay engineering",
       "status": "done",
-      "updatedAt": "2026-12-12T05:47:56Z"
+      "updatedAt": "2026-12-12T05:47:56Z",
+      "githubIssue": 4
     },
     {
       "id": "",
       "title": "Harbor puzzles and level progression",
       "role": "Production",
       "status": "done",
-      "updatedAt": "2026-12-12T05:12:17Z"
+      "updatedAt": "2026-12-12T05:12:17Z",
+      "githubIssue": 4
     },
     {
       "id": "",
       "title": "Native mobile production",
       "role": "Game research",
       "status": "done",
-      "updatedAt": "2026-12-12T05:05:05Z"
+      "updatedAt": "2026-12-12T05:05:05Z",
+      "githubIssue": 4
     },
     {
       "id": "",
       "title": "Harbor puzzles and level progression",
       "role": "Production",
       "status": "done",
-      "updatedAt": "2026-12-12T04:59:42Z"
+      "updatedAt": "2026-12-12T04:59:42Z",
+      "githubIssue": 4
     }
   ],
+  "runtime": {
+    "service": "online",
+    "build": "building",
+    "nativeInput": "reserved",
+    "installation": "awaiting_qa"
+  },
   "counts": {
     "active": 3,
-    "queued": 2,
+    "queued": 1,
     "blocked": 24,
     "completed": 37
   },

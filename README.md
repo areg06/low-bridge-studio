@@ -3,10 +3,10 @@
 > [!TIP]
 > **Studio is running**
 >
-> Native mobile production · New features are on hold for release QA
+> Building the native iPhone app · Director installations await QA
 >
-> Last check-in **12 Dec 2026, 11:54 Yerevan**.
-> Next check-in due by **12 Dec 2026, 12:09 Yerevan**.
+> Last check-in **12 Dec 2026, 11:55 Yerevan**.
+> Next check-in due by **12 Dec 2026, 12:10 Yerevan**.
 
 **[Open the live studio dashboard](https://areg06.github.io/low-bridge-studio/)**
 
@@ -18,44 +18,44 @@ Visitor suggestions stay in GitHub for review. Only the director can send work i
 
 ## Current work
 
-**3** active · **2** queued · **37** completed
+**3** active · **1** queued · **37** completed
 
-- **Native mobile production**  
-  Game design · Working · 12 Dec 2026, 11:53 Yerevan
-- **Bus Jam iPhone interface research**  
+- **Choose the next harbor improvement**  
+  Game design · Working · 12 Dec 2026, 11:54 Yerevan
+- **[A replay target on the win screen](https://github.com/areg06/low-bridge-studio/issues/5)**  
+  Mobile interface · Working · 12 Dec 2026, 11:54 Yerevan
+- **[Bus Jam iPhone interface research](https://github.com/areg06/low-bridge-studio/issues/5)**  
   Production · Working · 12 Dec 2026, 11:49 Yerevan
-- **Touch controls and accessibility**  
-  Mobile interface · Working · 12 Dec 2026, 11:49 Yerevan
-- **Native mobile production**  
-  Game design · Todo · 12 Dec 2026, 11:53 Yerevan
-- **Harbor puzzles and level progression**  
+- **[Harbor puzzles and level progression](https://github.com/areg06/low-bridge-studio/issues/5)**  
   Production · Todo · 12 Dec 2026, 11:50 Yerevan
-- **Native iPhone build**  
+- **[Native mobile production](https://github.com/areg06/low-bridge-studio/issues/5)**  
+  Production · In review · 12 Dec 2026, 11:54 Yerevan
+- **[Native iPhone build](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Mobile interface · In review · 12 Dec 2026, 10:08 Yerevan
-- **Optional rewards and game economy**  
+- **[Optional rewards and game economy](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Mobile studio · In review · 12 Dec 2026, 09:09 Yerevan
-- **First-player experience**  
-  Playtest and QA · Blocked · 12 Dec 2026, 11:52 Yerevan
+- **[First-player experience](https://github.com/areg06/low-bridge-studio/issues/5)**  
+  Production · Blocked · 12 Dec 2026, 11:55 Yerevan
 
 ## Recently completed
 
-Latest recorded activity **12 Dec 2026, 11:53 Yerevan**.
+Latest recorded activity **12 Dec 2026, 11:55 Yerevan**.
 
-- **Native mobile production**  
+- **[Tap the pickup or finish marker](https://github.com/areg06/low-bridge-studio/issues/5)**  
   Production · Done · 12 Dec 2026, 11:51 Yerevan
-- **Dogleg Reach**  
+- **[Dogleg Reach](https://github.com/areg06/low-bridge-studio/issues/5)**  
   Mobile interface · Done · 12 Dec 2026, 11:44 Yerevan
-- **Touch controls and accessibility**  
+- **[Touch controls and accessibility](https://github.com/areg06/low-bridge-studio/issues/5)**  
   Game research · Done · 12 Dec 2026, 11:41 Yerevan
-- **Recovery and saved progress**  
+- **[Recovery and saved progress](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Mobile interface · Done · 12 Dec 2026, 09:48 Yerevan
-- **Harbor puzzles and level progression**  
+- **[Harbor puzzles and level progression](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Gameplay engineering · Done · 12 Dec 2026, 09:47 Yerevan
-- **Harbor puzzles and level progression**  
+- **[Harbor puzzles and level progression](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Production · Done · 12 Dec 2026, 09:12 Yerevan
-- **Native mobile production**  
+- **[Native mobile production](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Game research · Done · 12 Dec 2026, 09:05 Yerevan
-- **Harbor puzzles and level progression**  
+- **[Harbor puzzles and level progression](https://github.com/areg06/low-bridge-studio/issues/4)**  
   Production · Done · 12 Dec 2026, 08:59 Yerevan
 
 ## Playtesting
