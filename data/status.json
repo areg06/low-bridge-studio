@@ -1,18 +1,11 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T00:27:12Z",
-  "state": "running",
-  "phase": "Readable text after returning to the game · New features are on hold for release QA",
+  "heartbeatAt": "2026-12-12T01:27:43Z",
+  "state": "idle",
+  "phase": "Waiting for release repair or independent iPhone QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T00:26:42Z",
+  "lastActivityAt": "2026-12-12T01:27:42Z",
   "current": [
-    {
-      "id": "",
-      "title": "Readable text after returning to the game",
-      "role": "Playtest and QA",
-      "status": "working",
-      "updatedAt": "2026-12-12T00:26:42Z"
-    },
     {
       "id": "",
       "title": "Touch controls and accessibility",
@@ -22,45 +15,52 @@
     },
     {
       "id": "",
-      "title": "Safe Harbor Browsing",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T00:26:42Z"
-    },
-    {
-      "id": "",
-      "title": "Channel Load Check",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T00:26:42Z"
-    },
-    {
-      "id": "",
-      "title": "Readable Ferry Load",
-      "role": "Native engineering",
-      "status": "blocked",
-      "updatedAt": "2026-12-12T00:26:42Z"
-    },
-    {
-      "id": "",
       "title": "Channel Load Check",
       "role": "Playtest and QA",
       "status": "blocked",
-      "updatedAt": "2026-12-12T00:12:29Z"
+      "updatedAt": "2026-12-12T01:27:42Z"
     },
     {
       "id": "",
       "title": "Undo Receipt",
       "role": "Playtest and QA",
       "status": "blocked",
-      "updatedAt": "2026-12-12T00:12:29Z"
+      "updatedAt": "2026-12-12T01:27:42Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Game design",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T01:15:36Z"
     },
     {
       "id": "",
       "title": "Native mobile production",
       "role": "Mobile interface",
       "status": "blocked",
-      "updatedAt": "2026-12-11T23:57:02Z"
+      "updatedAt": "2026-12-12T01:15:36Z"
+    },
+    {
+      "id": "",
+      "title": "Native mobile production",
+      "role": "Mobile interface",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T01:15:36Z"
+    },
+    {
+      "id": "",
+      "title": "Readable text after returning to the game",
+      "role": "Playtest and QA",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T01:00:29Z"
+    },
+    {
+      "id": "",
+      "title": "Safe Harbor Browsing",
+      "role": "Native engineering",
+      "status": "blocked",
+      "updatedAt": "2026-12-12T00:26:42Z"
     }
   ],
   "completed": [
@@ -122,9 +122,9 @@
     }
   ],
   "counts": {
-    "active": 1,
+    "active": 0,
     "queued": 1,
-    "blocked": 10,
+    "blocked": 11,
     "completed": 28
   },
   "staleAfterSeconds": 900
