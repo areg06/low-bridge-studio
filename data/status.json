@@ -1,19 +1,11 @@
 {
   "schemaVersion": 1,
-  "heartbeatAt": "2026-12-12T08:11:43Z",
+  "heartbeatAt": "2026-12-12T08:13:02Z",
   "state": "running",
-  "phase": "A replay target on the win screen · Automatic installs await release QA",
+  "phase": "First-player experience · Automatic installs await release QA",
   "stopReason": null,
-  "lastActivityAt": "2026-12-12T08:11:42Z",
+  "lastActivityAt": "2026-12-12T08:12:43Z",
   "current": [
-    {
-      "id": "",
-      "title": "A replay target on the win screen",
-      "role": "Game design",
-      "status": "working",
-      "updatedAt": "2026-12-12T08:11:12Z",
-      "githubIssue": 5
-    },
     {
       "id": "",
       "title": "First-player experience",
@@ -42,7 +34,7 @@
       "title": "Tap the pickup or finish marker",
       "role": "Production",
       "status": "todo",
-      "updatedAt": "2026-12-12T08:10:54Z",
+      "updatedAt": "2026-12-12T08:11:57Z",
       "githubIssue": 5
     },
     {
@@ -68,6 +60,14 @@
       "status": "todo",
       "updatedAt": "2026-12-12T07:50:17Z",
       "githubIssue": 5
+    },
+    {
+      "id": "",
+      "title": "Which ferry sails next",
+      "role": "Production",
+      "status": "in_review",
+      "updatedAt": "2026-12-12T07:54:58Z",
+      "githubIssue": 5
     }
   ],
   "upNext": [
@@ -76,7 +76,7 @@
       "title": "Tap the pickup or finish marker",
       "role": "Production",
       "status": "todo",
-      "updatedAt": "2026-12-12T08:10:54Z",
+      "updatedAt": "2026-12-12T08:11:57Z",
       "githubIssue": 5,
       "summary": "Tapping the passenger pointer or the finish flag makes the same crossing as tapping its dock."
     },
@@ -84,8 +84,8 @@
       "id": "",
       "title": "A replay target on the win screen",
       "role": "Game design",
-      "status": "working",
-      "updatedAt": "2026-12-12T08:11:12Z",
+      "status": "handoff_complete",
+      "updatedAt": "2026-12-12T08:12:43Z",
       "githubIssue": 5,
       "summary": "After a clear, the win screen gives the player an achievable target for the next voyage."
     },
@@ -103,7 +103,7 @@
       "title": "Choose the next harbor improvement",
       "role": "Game design",
       "status": "blocked",
-      "updatedAt": "2026-12-12T07:57:31Z",
+      "updatedAt": "2026-12-12T08:12:31Z",
       "summary": "Game design reviews player friction and prepares one proposal for the next implementation handoff."
     },
     {
@@ -124,6 +124,14 @@
     }
   ],
   "completed": [
+    {
+      "id": "",
+      "title": "A replay target on the win screen",
+      "role": "Game design",
+      "status": "done",
+      "updatedAt": "2026-12-12T08:12:43Z",
+      "githubIssue": 5
+    },
     {
       "id": "",
       "title": "Choose the next harbor improvement",
@@ -176,27 +184,20 @@
       "status": "done",
       "updatedAt": "2026-12-12T05:47:56Z",
       "githubIssue": 4
-    },
-    {
-      "id": "",
-      "title": "Harbor puzzles and level progression",
-      "role": "Production",
-      "status": "done",
-      "updatedAt": "2026-12-12T05:12:17Z",
-      "githubIssue": 4
     }
   ],
   "runtime": {
     "service": "online",
     "build": "idle",
     "nativeInput": "reserved",
-    "installation": "awaiting_qa"
+    "installation": "awaiting_qa",
+    "installedAt": "2026-12-12T08:12:54Z"
   },
   "counts": {
-    "active": 4,
+    "active": 3,
     "queued": 4,
     "blocked": 23,
-    "completed": 39
+    "completed": 40
   },
   "staleAfterSeconds": 900
 }
